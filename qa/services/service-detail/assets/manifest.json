@@ -1,0 +1,98 @@
+[
+  {
+    "path": "assets/flight-booking/editorial-1.webp",
+    "width": 826,
+    "height": 458,
+    "role": "editorial",
+    "description": "flight booking",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/flight-booking/editorial-2.webp",
+    "width": 826,
+    "height": 458,
+    "role": "editorial",
+    "description": "flight booking",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/flight-booking/hero.webp",
+    "width": 1672,
+    "height": 941,
+    "role": "hero",
+    "description": "flight booking",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/truck-dispatch/editorial-1.webp",
+    "width": 826,
+    "height": 458,
+    "role": "editorial",
+    "description": "truck dispatch",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/truck-dispatch/editorial-2.webp",
+    "width": 826,
+    "height": 458,
+    "role": "editorial",
+    "description": "truck dispatch",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/truck-dispatch/hero.webp",
+    "width": 1672,
+    "height": 941,
+    "role": "hero",
+    "description": "truck dispatch",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/web-hosting/editorial-1.webp",
+    "width": 826,
+    "height": 459,
+    "role": "editorial",
+    "description": "web hosting",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/web-hosting/editorial-2.webp",
+    "width": 826,
+    "height": 459,
+    "role": "editorial",
+    "description": "web hosting",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/web-hosting/hero.webp",
+    "width": 826,
+    "height": 459,
+    "role": "hero (limited native resolution)",
+    "description": "web hosting",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/technology-services/editorial-1.webp",
+    "width": 826,
+    "height": 459,
+    "role": "editorial",
+    "description": "technology services",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/technology-services/editorial-2.webp",
+    "width": 826,
+    "height": 459,
+    "role": "editorial",
+    "description": "technology services",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  },
+  {
+    "path": "assets/technology-services/hero.webp",
+    "width": 826,
+    "height": 459,
+    "role": "hero (limited native resolution)",
+    "description": "technology services",
+    "source": "AI-generated illustrative image; not a real company facility or customer."
+  }
+]

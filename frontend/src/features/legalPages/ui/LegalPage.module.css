@@ -1,0 +1,261 @@
+.page {
+  --legal-bg: #0f1322;
+  --legal-heading: #f1efe8;
+  --legal-text: #c5c9d8;
+  --legal-muted: #8a8fa3;
+  --legal-accent: var(--signal);
+  --legal-line: #2a3048;
+  --legal-gutter: clamp(24px, 3.83vw, 76px);
+  background: var(--legal-bg);
+  color: var(--legal-text);
+  font-family: var(--font-body);
+  padding-top: 96px;
+  min-height: 100svh;
+}
+
+.gutter {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding:
+    clamp(48px, 8vh, 110px)
+    var(--legal-gutter)
+    clamp(64px, 8vh, 120px);
+}
+
+.hero {
+  max-width: 52rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  font-size: clamp(0.875rem, 1.05vw, 1rem);
+  font-weight: 500;
+  color: var(--legal-heading);
+}
+
+.eyebrowSq {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  background: var(--legal-accent);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.625rem, 8vw, 8.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--legal-heading);
+}
+
+.titleAccent {
+  color: var(--legal-accent);
+}
+
+.intro {
+  margin: clamp(24px, 3vh, 32px) 0 0;
+  max-width: 720px;
+  font-size: clamp(1rem, 1.15vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--legal-heading);
+}
+
+.dates {
+  margin: 16px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--legal-muted);
+}
+
+.rule {
+  margin: clamp(48px, 6vh, 64px) 0;
+  border: 0;
+  border-top: 1px solid var(--legal-line);
+}
+
+.grid {
+  display: grid;
+  gap: clamp(32px, 5vw, 88px);
+  align-items: stretch;
+}
+
+.contents {
+  min-width: 0;
+}
+
+.contentsHeading {
+  margin: 0 0 16px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--legal-muted);
+}
+
+.contentsMobile {
+  display: block;
+}
+
+.contentsMobile summary {
+  cursor: pointer;
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--legal-heading);
+  list-style: none;
+  padding: 8px 0;
+}
+
+.contentsMobile summary::-webkit-details-marker {
+  display: none;
+}
+
+.contentsDesktop {
+  display: none;
+}
+
+.contentsList {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.contentsLink {
+  display: block;
+  padding: 4px 0 4px 10px;
+  border-left: 2px solid transparent;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--legal-muted);
+  text-decoration: none;
+  transition:
+    color 180ms ease-out,
+    border-color 180ms ease-out;
+}
+
+.contentsLink:hover,
+.contentsLink[aria-current="location"] {
+  color: var(--legal-accent);
+  border-left-color: var(--legal-accent);
+}
+
+.contentsNum {
+  font-variant-numeric: tabular-nums;
+}
+
+.article {
+  min-width: 0;
+  max-width: 760px;
+}
+
+.section {
+  scroll-margin-top: 120px;
+  margin-top: clamp(32px, 4vw, 48px);
+}
+
+.section:first-child {
+  margin-top: 0;
+}
+
+.sectionTitle {
+  margin: 0 0 14px;
+  font-family: var(--font-body);
+  font-size: clamp(1.4375rem, 2vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--legal-heading);
+}
+
+.sectionNum {
+  color: var(--legal-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.paragraph {
+  margin: 0 0 14px;
+  font-size: clamp(1rem, 1.05vw, 1.125rem);
+  line-height: 1.72;
+}
+
+.list {
+  margin: 0 0 14px;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 8px;
+  font-size: clamp(1rem, 1.05vw, 1.125rem);
+  line-height: 1.72;
+}
+
+.inlineLink {
+  color: var(--legal-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.inlineLink:hover {
+  color: var(--legal-heading);
+}
+
+.endNav {
+  margin-top: 48px;
+}
+
+.endNav .rule {
+  margin: 0 0 24px;
+}
+
+.endLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.endLinks a {
+  color: var(--legal-heading);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 180ms ease-out;
+}
+
+.endLinks a:hover {
+  color: var(--legal-accent);
+}
+
+.page :is(a, summary, details):focus-visible {
+  outline: 2px solid var(--legal-accent);
+  outline-offset: 4px;
+}
+
+@media (min-width: 1100px) {
+  .grid {
+    grid-template-columns: minmax(200px, 260px) minmax(0, 760px);
+  }
+
+  .contentsMobile {
+    display: none;
+  }
+
+  .contentsDesktop {
+    display: block;
+    position: sticky;
+    top: 108px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contentsLink,
+  .endLinks a,
+  .inlineLink {
+    transition: none;
+  }
+}

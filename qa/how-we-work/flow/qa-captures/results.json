@@ -1,0 +1,605 @@
+{
+  "browser": "Chromium headless / device scale factor 1",
+  "pageErrors": [],
+  "checks": [
+    {
+      "scroll": 0,
+      "viewport": [
+        1440,
+        771
+      ],
+      "wrap": [
+        200,
+        1040
+      ],
+      "feature": [
+        200,
+        335,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 1547,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 0,
+      "railLength": 1236,
+      "railFront": 1506,
+      "overflow": false,
+      "assets": true,
+      "name": "A-opening"
+    },
+    {
+      "scroll": 687,
+      "viewport": [
+        1440,
+        771
+      ],
+      "wrap": [
+        200,
+        1040
+      ],
+      "feature": [
+        200,
+        -352,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 860,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 0,
+      "railLength": 1236,
+      "railFront": 819,
+      "overflow": false,
+      "assets": true,
+      "name": "B-row-transition"
+    },
+    {
+      "scroll": 1199,
+      "viewport": [
+        1440,
+        771
+      ],
+      "wrap": [
+        200,
+        1040
+      ],
+      "feature": [
+        200,
+        -864,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 348,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 5.259999999999991,
+      "railLength": 1236,
+      "railFront": 312.260009765625,
+      "overflow": false,
+      "assets": true,
+      "name": "C-merge"
+    },
+    {
+      "scroll": 1593,
+      "viewport": [
+        1440,
+        771
+      ],
+      "wrap": [
+        200,
+        1040
+      ],
+      "feature": [
+        200,
+        -1258,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 86,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 399.255,
+      "railLength": 1236,
+      "railFront": 312.2550048828125,
+      "overflow": false,
+      "assets": true,
+      "name": "D-sticky-middle"
+    },
+    {
+      "scroll": 2191,
+      "viewport": [
+        1440,
+        771
+      ],
+      "wrap": [
+        200,
+        1040
+      ],
+      "feature": [
+        200,
+        -1856,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 86,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 997.255,
+      "railLength": 1236,
+      "railFront": 312.2548828125,
+      "overflow": false,
+      "assets": true,
+      "name": "E-sticky-late"
+    },
+    {
+      "scroll": 2542,
+      "viewport": [
+        1440,
+        771
+      ],
+      "wrap": [
+        200,
+        1040
+      ],
+      "feature": [
+        200,
+        -2207,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 86,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 1236,
+      "railLength": 1236,
+      "railFront": 200,
+      "overflow": false,
+      "assets": true,
+      "name": "F-exit"
+    },
+    {
+      "scroll": 1593,
+      "viewport": [
+        1440,
+        771
+      ],
+      "wrap": [
+        200,
+        1040
+      ],
+      "feature": [
+        200,
+        -1258,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 86,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 399.255,
+      "railLength": 1236,
+      "railFront": 312.2550048828125,
+      "overflow": false,
+      "assets": true,
+      "name": "G-reverse"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "wrap": [
+        440,
+        1040
+      ],
+      "feature": [
+        440,
+        335,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 1547,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 0,
+      "railLength": 1236,
+      "railFront": 1506,
+      "overflow": false,
+      "assets": true,
+      "name": "1920x1080"
+    },
+    {
+      "scroll": 1510,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "wrap": [
+        440,
+        1040
+      ],
+      "feature": [
+        440,
+        -1175,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 86,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 441.4,
+      "railLength": 1236,
+      "railFront": 437.4000244140625,
+      "overflow": false,
+      "assets": true,
+      "name": "1920x1080-timeline"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        1280,
+        800
+      ],
+      "wrap": [
+        120,
+        1040
+      ],
+      "feature": [
+        120,
+        335,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 1547,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 0,
+      "railLength": 1236,
+      "railFront": 1506,
+      "overflow": false,
+      "assets": true,
+      "name": "1280x800"
+    },
+    {
+      "scroll": 1650,
+      "viewport": [
+        1280,
+        800
+      ],
+      "wrap": [
+        120,
+        1040
+      ],
+      "feature": [
+        120,
+        -1315,
+        508,
+        480
+      ],
+      "gap": 24,
+      "sticky": 86,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 468,
+      "railLength": 1236,
+      "railFront": 324,
+      "overflow": false,
+      "assets": true,
+      "name": "1280x800-timeline"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        1024,
+        768
+      ],
+      "wrap": [
+        48,
+        928
+      ],
+      "feature": [
+        48,
+        335,
+        452,
+        463.109375
+      ],
+      "gap": 24,
+      "sticky": 1513.21875,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 0,
+      "railLength": 1245,
+      "railFront": 1472.21875,
+      "overflow": false,
+      "assets": true,
+      "name": "1024x768"
+    },
+    {
+      "scroll": 1641,
+      "viewport": [
+        1024,
+        768
+      ],
+      "wrap": [
+        48,
+        928
+      ],
+      "feature": [
+        48,
+        -1306,
+        452,
+        463.109375
+      ],
+      "gap": 24,
+      "sticky": 86,
+      "markerError": 0,
+      "railXError": 0,
+      "railVisible": 479.821,
+      "railLength": 1245,
+      "railFront": 311.039794921875,
+      "overflow": false,
+      "assets": true,
+      "name": "1024x768-timeline"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        768,
+        1024
+      ],
+      "wrap": [
+        24,
+        720
+      ],
+      "feature": [
+        24,
+        327,
+        352,
+        382.265625
+      ],
+      "gap": 16,
+      "sticky": 1275.53125,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": -0.0012500000000272848,
+      "railLength": 1144.46875,
+      "railFront": 1251.53125,
+      "overflow": false,
+      "assets": true,
+      "name": "768x1024"
+    },
+    {
+      "scroll": 1359,
+      "viewport": [
+        768,
+        1024
+      ],
+      "wrap": [
+        24,
+        720
+      ],
+      "feature": [
+        24,
+        -1032,
+        352,
+        382.265625
+      ],
+      "gap": 16,
+      "sticky": -83.46875,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": 522.18875,
+      "railLength": 1144.46875,
+      "railFront": 414.719970703125,
+      "overflow": false,
+      "assets": true,
+      "name": "768x1024-timeline"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        390,
+        844
+      ],
+      "wrap": [
+        20,
+        350
+      ],
+      "feature": [
+        20,
+        263,
+        350,
+        372.578125
+      ],
+      "gap": -350,
+      "sticky": 1925.3125,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": 0.00437499999998181,
+      "railLength": 1323.234375,
+      "railFront": 1901.31689453125,
+      "overflow": false,
+      "assets": true,
+      "name": "390x844"
+    },
+    {
+      "scroll": 2186,
+      "viewport": [
+        390,
+        844
+      ],
+      "wrap": [
+        20,
+        350
+      ],
+      "feature": [
+        20,
+        -1923,
+        350,
+        372.578125
+      ],
+      "gap": -350,
+      "sticky": -260.6875,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": 626.507375,
+      "railLength": 1323.234375,
+      "railFront": 341.81982421875,
+      "overflow": false,
+      "assets": true,
+      "name": "390x844-timeline"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        360,
+        800
+      ],
+      "wrap": [
+        20,
+        320
+      ],
+      "feature": [
+        20,
+        263,
+        320,
+        352.828125
+      ],
+      "gap": -320,
+      "sticky": 1846.3125,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": 0.00437499999998181,
+      "railLength": 1392.234375,
+      "railFront": 1822.31689453125,
+      "overflow": false,
+      "assets": true,
+      "name": "360x800"
+    },
+    {
+      "scroll": 2164,
+      "viewport": [
+        360,
+        800
+      ],
+      "wrap": [
+        20,
+        320
+      ],
+      "feature": [
+        20,
+        -1901,
+        320,
+        352.828125
+      ],
+      "gap": -320,
+      "sticky": -317.6875,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": 665.687375,
+      "railLength": 1392.234375,
+      "railFront": 324,
+      "overflow": false,
+      "assets": true,
+      "name": "360x800-timeline"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        844,
+        390
+      ],
+      "wrap": [
+        24,
+        796
+      ],
+      "feature": [
+        24,
+        327,
+        390,
+        407.28125
+      ],
+      "gap": 16,
+      "sticky": 1325.5625,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": -0.0012500000000272848,
+      "railLength": 1144.46875,
+      "railFront": 1301.5625,
+      "overflow": false,
+      "assets": true,
+      "name": "844x390"
+    },
+    {
+      "scroll": 1727,
+      "viewport": [
+        844,
+        390
+      ],
+      "wrap": [
+        24,
+        796
+      ],
+      "feature": [
+        24,
+        -1400,
+        390,
+        407.28125
+      ],
+      "gap": 16,
+      "sticky": -401.4375,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": 583.38775,
+      "railLength": 1144.46875,
+      "railFront": 157.9501953125,
+      "overflow": false,
+      "assets": true,
+      "name": "844x390-timeline"
+    },
+    {
+      "scroll": 0,
+      "viewport": [
+        844,
+        390
+      ],
+      "wrap": [
+        24,
+        796
+      ],
+      "feature": [
+        24,
+        327,
+        390,
+        407.28125
+      ],
+      "gap": 16,
+      "sticky": 1325.5625,
+      "markerError": 0.0078125,
+      "railXError": 0,
+      "railVisible": 1144.46875,
+      "railLength": 1144.46875,
+      "railFront": 2446.03125,
+      "overflow": false,
+      "assets": true,
+      "name": "reduced-motion"
+    }
+  ],
+  "limitations": [
+    "No actual VORDECH repo, rules fonts, or brand tokens supplied.",
+    "No live reference playback or performance trace comparison.",
+    "Automated scroll positions and visual checkpoint screenshots, not real trackpad/touch or 200% zoom testing."
+  ]
+}

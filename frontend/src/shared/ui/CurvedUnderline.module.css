@@ -1,0 +1,25 @@
+.underline {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 0;
+  height: 8px;
+  width: calc(100% - 16px);
+  overflow: visible;
+  color: var(--signal);
+  pointer-events: none;
+}
+
+.path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.underline:global(
+  :is(a:hover, a:focus-visible, button:hover, button:focus-visible)
+)
+  .path,
+.active .path {
+  stroke-dashoffset: 0;
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "href": "https://mkvision.studio/projecten/",
+    "classes": " button button-2 button--icon-right",
+    "outer": "<a href=\"/projecten/\" class=\" button button-2 button--icon-right\" target=\"_self\" data-btnx=\"swoosh\" data-bicon=\"spark\" title=\"Bekijk projecten\" aria-label=\"\" data-native-icon-hidden=\"\" data-mk-btn=\"1\"><span class=\"mk-swo\" aria-hidden=\"true\"><i></i><i></i></span> <span class=\"button__text text-slide-link\"><span data-text-container=\"\"><span data-text=\"Bekijk projecten\">Bekijk projecten</span></span></span> <span class=\"button__background\"><span></span></span> <span class=\"button__pill\"><span class=\"button__pill-gradient\"><span style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px) rotate(310.92deg);\"></span></span></span> <span class=\"mk-bic\" aria-hidden=\"true\"><svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"roun",
+    "rect": {
+      "x": 1158.15625,
+      "y": 7821.8125,
+      "width": 201.84375,
+      "height": 55,
+      "top": 7821.8125,
+      "right": 1360,
+      "bottom": 7876.8125,
+      "left": 1158.15625
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/harsveld/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/harsveld/\" title=\"Harsveld Apparatenbouw\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/media/projects/harsveld/logo-symbool.svg\" alt=\"Harsveld Apparatenbouw\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/media/projects/harsveld/logo-symbool.svg\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--circle-fill\"></div><div class=\"shape shape--circle-stroke\"></div></div></a>",
+    "rect": {
+      "x": 78.36666107177734,
+      "y": 7945.17919921875,
+      "width": 214.45416259765625,
+      "height": 214.4541015625,
+      "top": 7945.17919921875,
+      "right": 292.8208236694336,
+      "bottom": 8159.63330078125,
+      "left": 78.36666107177734
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/sina-voetballab/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/sina-voetballab/\" title=\"SINA Voetballab\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/sina-voetballab.webp\" alt=\"SINA Voetballab\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/sina-voetballab.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--square-fill\"></div><div class=\"shape shape--square-stroke\"></div></div></a>",
+    "rect": {
+      "x": 344.68084716796875,
+      "y": 7944.3056640625,
+      "width": 216.2164306640625,
+      "height": 216.216796875,
+      "top": 7944.3056640625,
+      "right": 560.8972778320312,
+      "bottom": 8160.5224609375,
+      "left": 344.68084716796875
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/van-lieshout-co/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/van-lieshout-co/\" title=\"Van Lieshout &amp; Co\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/van-lieshout-co.webp\" alt=\"Van Lieshout &amp; Co\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/van-lieshout-co.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--hexagon-fill\"></div><div class=\"shape shape--hexagon-stroke\"></div></div></a>",
+    "rect": {
+      "x": 610.655029296875,
+      "y": 7943.07666015625,
+      "width": 218.67437744140625,
+      "height": 218.6748046875,
+      "top": 7943.07666015625,
+      "right": 829.3294067382812,
+      "bottom": 8161.75146484375,
+      "left": 610.655029296875
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/mommyfriends/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/mommyfriends/\" title=\"Mommy Friends\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/mommyfriends.webp\" alt=\"Mommy Friends\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/mommyfriends.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--diamond-fill\"></div><div class=\"shape shape--diamond-stroke\"></div></div></a>",
+    "rect": {
+      "x": 876.2578735351562,
+      "y": 7941.4765625,
+      "width": 221.87481689453125,
+      "height": 221.875,
+      "top": 7941.4765625,
+      "right": 1098.1326904296875,
+      "bottom": 8163.3515625,
+      "left": 876.2578735351562
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/coach-portal/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/coach-portal/\" title=\"MK Vision Coach Portal\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/coach-portal.webp\" alt=\"MK Vision Coach Portal\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/coach-portal.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--circle-fill\"></div><div class=\"shape shape--circle-stroke\"></div></div></a>",
+    "rect": {
+      "x": 1142.4613037109375,
+      "y": 7940.47705078125,
+      "width": 223.8587646484375,
+      "height": 223.8583984375,
+      "top": 7940.47705078125,
+      "right": 1366.320068359375,
+      "bottom": 8164.33544921875,
+      "left": 1142.4613037109375
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/mom-events/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/mom-events/\" title=\"MOM Events\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/mom-events.webp\" alt=\"MOM Events\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/mom-events.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--pentagon-fill\"></div><div class=\"shape shape--pentagon-stroke\"></div></div></a>",
+    "rect": {
+      "x": 73.66438293457031,
+      "y": 8207.6796875,
+      "width": 223.85874938964844,
+      "height": 223.859375,
+      "top": 8207.6796875,
+      "right": 297.52313232421875,
+      "bottom": 8431.5390625,
+      "left": 73.66438293457031
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/mkvision-studio/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/mkvision-studio/\" title=\"MK Vision Studio\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/mkvision-studio.webp\" alt=\"MK Vision Studio\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/mkvision-studio.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--circle-fill\"></div><div class=\"shape shape--circle-stroke\"></div></div></a>",
+    "rect": {
+      "x": 340.8514099121094,
+      "y": 8207.6796875,
+      "width": 223.87527465820312,
+      "height": 223.875,
+      "top": 8207.6796875,
+      "right": 564.7266845703125,
+      "bottom": 8431.5546875,
+      "left": 340.8514099121094
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/freezanz/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/freezanz/\" title=\"Freezanz\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/freezanz.webp\" alt=\"Freezanz\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/freezanz.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--square-fill\"></div><div class=\"shape shape--square-stroke\"></div></div></a>",
+    "rect": {
+      "x": 608.0545654296875,
+      "y": 8207.6796875,
+      "width": 223.87530517578125,
+      "height": 223.875,
+      "top": 8207.6796875,
+      "right": 831.9298706054688,
+      "bottom": 8431.5546875,
+      "left": 608.0545654296875
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/uptime-monitor/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/uptime-monitor/\" title=\"Uptime Monitor App\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/uptime-monitor.svg\" alt=\"Uptime Monitor App\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/uptime-monitor.svg\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--hexagon-fill\"></div><div class=\"shape shape--hexagon-stroke\"></div></div></a>",
+    "rect": {
+      "x": 875.2576904296875,
+      "y": 8207.6796875,
+      "width": 223.8753662109375,
+      "height": 223.875,
+      "top": 8207.6796875,
+      "right": 1099.133056640625,
+      "bottom": 8431.5546875,
+      "left": 875.2576904296875
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/gellekom-gevelwerken/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/gellekom-gevelwerken/\" title=\"Gellekom Gevelwerken\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/gellekom-gevelwerken.svg\" alt=\"Gellekom Gevelwerken\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/gellekom-gevelwerken.svg\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--diamond-fill\"></div><div class=\"shape shape--diamond-stroke\"></div></div></a>",
+    "rect": {
+      "x": 1142.4613037109375,
+      "y": 8207.6796875,
+      "width": 223.8587646484375,
+      "height": 223.859375,
+      "top": 8207.6796875,
+      "right": 1366.320068359375,
+      "bottom": 8431.5390625,
+      "left": 1142.4613037109375
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/impregneerspecialist/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/impregneerspecialist/\" title=\"Impregneerspecialist\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/impregneerspecialist.webp\" alt=\"Impregneerspecialist\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/impregneerspecialist.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--circle-fill\"></div><div class=\"shape shape--circle-stroke\"></div></div></a>",
+    "rect": {
+      "x": 80,
+      "y": 8481.21875,
+      "width": 211.1875,
+      "height": 211.1875,
+      "top": 8481.21875,
+      "right": 291.1875,
+      "bottom": 8692.40625,
+      "left": 80
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/narang-film/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/narang-film/\" title=\"Narang Film\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/narang-film.webp\" alt=\"Narang Film\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/narang-film.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--square-fill\"></div><div class=\"shape shape--square-stroke\"></div></div></a>",
+    "rect": {
+      "x": 347.1875,
+      "y": 8481.21875,
+      "width": 211.203125,
+      "height": 211.203125,
+      "top": 8481.21875,
+      "right": 558.390625,
+      "bottom": 8692.421875,
+      "left": 347.1875
+    }
+  },
+  {
+    "href": "https://mkvision.studio/projecten/geendatastress/",
+    "classes": "partners-block__item mk-plogos__item",
+    "outer": "<a class=\"partners-block__item mk-plogos__item\" href=\"/projecten/geendatastress/\" title=\"GeenDataStress\" data-element-fx=\"blurin\" data-mk-rv=\"element\"><div><picture class=\"picture picture--eager\"><img src=\"../assets/mkv/brand/client-logos/geendatastress.webp\" alt=\"GeenDataStress\" loading=\"lazy\"></picture> <picture class=\"picture picture--eager picture--white\" aria-hidden=\"true\"><img src=\"../assets/mkv/brand/client-logos/geendatastress.webp\" alt=\"\" loading=\"lazy\"></picture><div class=\"shape shape--hexagon-fill\"></div><div class=\"shape shape--hexagon-stroke\"></div></div></a>",
+    "rect": {
+      "x": 614.390625,
+      "y": 8481.21875,
+      "width": 211.203125,
+      "height": 211.203125,
+      "top": 8481.21875,
+      "right": 825.59375,
+      "bottom": 8692.421875,
+      "left": 614.390625
+    }
+  }
+]

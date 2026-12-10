@@ -1,0 +1,249 @@
+.root {
+  --tf-navy: #0f1322;
+  --tf-depth: #1e2a5c;
+  --tf-ink: #0a0c12;
+  --tf-lime: #9cc41c;
+  --tf-lime-deep: #7fa314;
+  --tf-cream: #f1efe8;
+  --tf-glitch-a: #f1efe8;
+  --tf-glitch-b: #7f8dd6;
+  --tf-glitch: 450ms;
+  --tf-page: clamp(22px, 5vw, 92px);
+  --tf-band: clamp(85px, 8.2vw, 160px);
+  --tf-fs-cta: calc(
+    clamp(42px, max(21.6928px + 6.3462vw, 9.6vw), 176px) * 0.8842105263
+  );
+  --tf-fs-label: clamp(12px, 0.76vw, 12.8px);
+  --tf-fs-lead: clamp(18.4px, 1.65vw, 24.8px);
+  --tf-mono: var(--font-mono), ui-monospace, monospace;
+  --tf-display: var(--font-display), ui-serif, Georgia, serif;
+  position: relative;
+  display: grid;
+  gap: 32px;
+  padding: 90px var(--tf-page);
+  overflow: clip;
+  background: var(--tf-lime);
+  color: var(--tf-ink);
+}
+
+.root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--tf-navy);
+  pointer-events: none;
+  transform-origin: right center;
+  scale: 0 1;
+}
+
+.root::after {
+  content: "";
+  position: absolute;
+  top: 68px;
+  right: -68px;
+  z-index: 0;
+  width: 300px;
+  height: 300px;
+  background: var(--tf-navy);
+  opacity: 0.07;
+  pointer-events: none;
+  clip-path: polygon(
+    41% 0,
+    59% 0,
+    59% 41%,
+    100% 41%,
+    100% 59%,
+    59% 59%,
+    59% 100%,
+    41% 100%,
+    41% 59%,
+    0 59%,
+    0 41%,
+    41% 41%
+  );
+}
+
+.copy,
+.side {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.eyebrow {
+  margin: 0 0 clamp(16px, 1.7vw, 24px);
+  font-family: var(--tf-mono);
+  font-size: var(--tf-fs-label);
+  line-height: 1.45;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--tf-display);
+  font-weight: 560;
+  font-size: var(--tf-fs-cta);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.line {
+  display: block;
+}
+
+.first {
+  color: var(--tf-ink);
+}
+
+.second {
+  position: relative;
+  color: var(--tf-depth);
+}
+
+.body {
+  margin: 0;
+  max-width: 364px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: var(--tf-fs-lead);
+  line-height: 1.45;
+  color: var(--tf-ink);
+}
+
+.cta {
+  --wave-rest-bg: var(--tf-lime-deep);
+  --wave-fg: var(--tf-ink);
+  --wave-reveal-bg: var(--tf-navy);
+  --wave-fg-reveal: var(--tf-cream);
+  --wave-focus: var(--tf-navy);
+  color: var(--wave-fg);
+  margin-top: 36px;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+@keyframes tfCoverRetract {
+  from {
+    scale: 1 1;
+  }
+
+  to {
+    scale: 0 1;
+  }
+}
+
+@keyframes tfPlusDrift {
+  from {
+    translate: 0 48px;
+  }
+
+  to {
+    translate: 0 -48px;
+  }
+}
+
+@keyframes tfTextGlitch {
+  0% {
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+    clip-path: inset(8% 0 62%);
+    translate: -0.05em 0;
+  }
+
+  35% {
+    clip-path: inset(48% 0 28%);
+    translate: 0.06em 0;
+  }
+
+  60% {
+    clip-path: inset(70% 0 6%);
+    translate: -0.03em 0;
+  }
+
+  80%,
+  100% {
+    opacity: 0;
+    clip-path: inset(0 0 100%);
+    translate: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .second[data-seen]::before,
+  .second[data-seen]::after {
+    content: attr(data-text);
+    content: attr(data-text) / "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    animation: tfTextGlitch var(--tf-glitch) steps(1, end) both;
+  }
+
+  .second[data-seen]::before {
+    color: var(--tf-glitch-a);
+  }
+
+  .second[data-seen]::after {
+    color: var(--tf-glitch-b);
+    animation-direction: reverse;
+    animation-delay: 60ms;
+  }
+
+  @supports (animation-timeline: view()) and (animation-range: entry) {
+    .root {
+      view-timeline: --tf-band;
+    }
+
+    .root::before {
+      animation: tfCoverRetract linear both;
+      animation-duration: auto;
+      animation-timeline: --tf-band;
+      animation-range: entry 0% entry 80%;
+    }
+
+    .root::after {
+      animation: tfPlusDrift linear both;
+      animation-duration: auto;
+      animation-timeline: --tf-band;
+    }
+
+    /*
+      GSAP ScrollSmoother stalls CSS view-timeline progress, which leaves the
+      navy cover stuck over the lime band. Keep the Insights settled look.
+    */
+    :global([data-home-root]) .root::before {
+      animation: none;
+      scale: 0 1;
+    }
+
+    :global([data-home-root]) .root::after {
+      animation: none;
+    }
+  }
+}
+
+@media (min-width: 621px) {
+  .root {
+    padding-block: var(--tf-band);
+  }
+}
+
+@media (min-width: 851px) {
+  .root {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 32px 56px;
+  }
+
+  .side {
+    flex: 0 1 448px;
+    margin-left: auto;
+  }
+}

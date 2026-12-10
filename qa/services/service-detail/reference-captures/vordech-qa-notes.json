@@ -1,0 +1,38 @@
+{
+  "routes": {
+    "flight-booking": {
+      "cta": "/contact?service=travel",
+      "overflow": false,
+      "title": "Flight booking · VORDECH"
+    },
+    "truck-dispatch": {
+      "cta": "/contact?service=dispatch",
+      "overflow": false,
+      "title": "Dispatch · VORDECH"
+    },
+    "finance-accounting": {
+      "cta": "/contact?service=finance",
+      "overflow": false,
+      "title": "Finance & Accounting · VORDECH"
+    },
+    "technology-services": {
+      "cta": "/contact?service=technology",
+      "overflow": false,
+      "title": "Tech services · VORDECH"
+    }
+  },
+  "selection": {
+    "color": "rgb(20, 23, 10)",
+    "background": "rgb(156, 196, 28)"
+  },
+  "reducedMotion": {
+    "animating": 0,
+    "parallaxShift": ""
+  },
+  "pickerHrefs": [
+    "/services/flight-booking",
+    "/services/truck-dispatch",
+    "/services/finance-accounting",
+    "/services/technology-services"
+  ]
+}

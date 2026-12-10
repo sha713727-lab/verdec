@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="vd-art v3-flight" viewBox="0 0 256 256" color="#27346B" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><style>.v3-flight .panel{fill:color-mix(in srgb,currentColor 7.5%,var(--v3-paper,#F8F6F0))} .v3-flight .shade{fill:color-mix(in srgb,currentColor 13%,var(--v3-paper,#F8F6F0))} .v3-flight .detail{stroke-width:1.8} .v3-flight .fine{stroke-width:1.1} .v3-flight .muted{opacity:.38} .v3-flight .solid{fill:currentColor;stroke:none}
+.v3-flight .motion{transform-box:fill-box;transform-origin:center;transition:transform 680ms cubic-bezier(.22,1,.36,1),opacity 420ms ease,stroke-dashoffset 680ms cubic-bezier(.22,1,.36,1)}
+.v3-flight .signal{animation:v3-flight-signal 1800ms linear infinite paused;opacity:0;transition:opacity 280ms ease;transform-box:fill-box;transform-origin:center}
+@keyframes v3-flight-signal{to{stroke-dashoffset:-34}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.v3-flight:hover .aircraft,.service-card:hover .v3-flight .aircraft{transform:translate(7px,-12px) rotate(-5deg)}}
+@media(prefers-reduced-motion:no-preference){.service-card:focus-visible .v3-flight .aircraft{transform:translate(7px,-12px) rotate(-5deg)}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.v3-flight:hover .pass,.service-card:hover .v3-flight .pass{transform:translate(-5px,7px) rotate(-3deg)}}
+@media(prefers-reduced-motion:no-preference){.service-card:focus-visible .v3-flight .pass{transform:translate(-5px,7px) rotate(-3deg)}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.v3-flight:hover .trail,.service-card:hover .v3-flight .trail{stroke-dashoffset:-22}}
+@media(prefers-reduced-motion:no-preference){.service-card:focus-visible .v3-flight .trail{stroke-dashoffset:-22}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.v3-flight:hover .signal,.service-card:hover .v3-flight .signal{animation-play-state:running;opacity:1}}
+@media(prefers-reduced-motion:no-preference){.service-card:focus-visible .v3-flight .signal{animation-play-state:running;opacity:1}}
+@media(prefers-reduced-motion:reduce){.v3-flight .motion{animation:none!important;transition:none!important} .v3-flight .signal{animation:none!important;opacity:0!important}}</style>
+<g class="muted fine"><circle cx="135" cy="135" r="102" stroke-dasharray="2 9"/><ellipse cx="135" cy="135" rx="111" ry="43" transform="rotate(-42 135 135)"/><path d="M28 166h18m-9-9v18M225 48h12m-6-6v12"/></g>
+<g class="motion pass"><g transform="rotate(-13 90 166)"><path class="panel" d="M25 120H130Q137 120 137 127V143A11 11 0 0 0 137 165V193Q137 200 130 200H25Q18 200 18 193V165A11 11 0 0 0 18 143V127Q18 120 25 120Z"/><path class="detail" stroke-dasharray="3 5" d="M107 125V195"/><path class="detail" d="M34 139H65M34 150H85M34 181H73M78 181h6"/><path class="fine" d="M35 160v10m5-10v10m5-10v10m7-10v10m4-10v10m7-10v10m5-10v10m7-10v10m6-10v10"/><path class="detail" d="M119 137v18m6-18v18"/></g></g>
+<path class="motion trail detail" stroke-dasharray="4 7" d="M25 229C37 211 61 222 81 207S115 169 132 157"/><path class="signal detail" stroke-dasharray="7 10" d="M25 229C37 211 61 222 81 207S115 169 132 157"/>
+<g class="motion aircraft"><path class="panel" d="M91 149 119 122 105 78 112 70 148 99 183 64Q203 44 214 51Q222 60 203 80L169 114 196 152 187 161 144 145 117 170 121 189 114 196 96 172 72 155 79 148Z"/><path class="detail" d="M119 122 144 145M148 99 169 114M96 172 108 160M195 64q6-6 12-1m-25 19 5-5m-15 15 5-5"/><path class="fine" d="M113 91 130 111M170 133 188 152"/></g>
+<circle class="solid" cx="39" cy="221" r="3"/><circle class="solid" cx="222" cy="49" r="3"/>
+</svg>

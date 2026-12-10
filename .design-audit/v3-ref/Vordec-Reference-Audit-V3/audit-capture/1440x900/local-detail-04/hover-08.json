@@ -1,0 +1,338 @@
+{
+  "before": [
+    {
+      "tag": "A",
+      "classes": "",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "padding 0.4s",
+      "rect": {
+        "x": 86.390625,
+        "y": 776.171875,
+        "width": 1267.21875,
+        "height": 111.21875,
+        "top": 776.171875,
+        "right": 1353.609375,
+        "bottom": 887.390625,
+        "left": 86.390625
+      }
+    },
+    {
+      "tag": "SECTION",
+      "classes": "vd-section vd-discover",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 0,
+        "y": 608.578125,
+        "width": 1440,
+        "height": 770.0625,
+        "top": 608.578125,
+        "right": 1440,
+        "bottom": 1378.640625,
+        "left": 0
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 1313.75,
+        "y": 798.171875,
+        "width": 39.859375,
+        "height": 66.21875,
+        "top": 798.171875,
+        "right": 1353.609375,
+        "bottom": 864.390625,
+        "left": 1313.75
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 776.171875,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 776.171875,
+            "right": 1353.609375,
+            "bottom": 887.390625,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 608.578125,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 608.578125,
+            "right": 1440,
+            "bottom": 1378.640625,
+            "left": 0
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 1313.75,
+            "y": 798.171875,
+            "width": 39.859375,
+            "height": 66.21875,
+            "top": 798.171875,
+            "right": 1353.609375,
+            "bottom": 864.390625,
+            "left": 1313.75
+          }
+        }
+      ]
+    },
+    {
+      "ms": 106,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 776.171875,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 776.171875,
+            "right": 1353.609375,
+            "bottom": 887.390625,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 608.578125,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 608.578125,
+            "right": 1440,
+            "bottom": 1378.640625,
+            "left": 0
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 1306.796875,
+            "y": 798.171875,
+            "width": 39.859375,
+            "height": 66.21875,
+            "top": 798.171875,
+            "right": 1346.65625,
+            "bottom": 864.390625,
+            "left": 1306.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 216,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 776.171875,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 776.171875,
+            "right": 1353.609375,
+            "bottom": 887.390625,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 608.578125,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 608.578125,
+            "right": 1440,
+            "bottom": 1378.640625,
+            "left": 0
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 1301.984375,
+            "y": 798.171875,
+            "width": 39.859375,
+            "height": 66.21875,
+            "top": 798.171875,
+            "right": 1341.84375,
+            "bottom": 864.390625,
+            "left": 1301.984375
+          }
+        }
+      ]
+    },
+    {
+      "ms": 401,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 776.171875,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 776.171875,
+            "right": 1353.609375,
+            "bottom": 887.390625,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 608.578125,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 608.578125,
+            "right": 1440,
+            "bottom": 1378.640625,
+            "left": 0
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 1299.75,
+            "y": 798.171875,
+            "width": 39.859375,
+            "height": 66.21875,
+            "top": 798.171875,
+            "right": 1339.609375,
+            "bottom": 864.390625,
+            "left": 1299.75
+          }
+        }
+      ]
+    },
+    {
+      "ms": 803,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 776.171875,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 776.171875,
+            "right": 1353.609375,
+            "bottom": 887.390625,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 608.578125,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 608.578125,
+            "right": 1440,
+            "bottom": 1378.640625,
+            "left": 0
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 1299.75,
+            "y": 798.171875,
+            "width": 39.859375,
+            "height": 66.21875,
+            "top": 798.171875,
+            "right": 1339.609375,
+            "bottom": 864.390625,
+            "left": 1299.75
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Flight booking\n↗"
+}

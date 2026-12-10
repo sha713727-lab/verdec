@@ -1,0 +1,236 @@
+{
+  "before": [
+    {
+      "tag": "IMG",
+      "classes": "",
+      "transform": "matrix(1.08, 0, 0, 1.08, 0, -0.00474526)",
+      "opacity": "1",
+      "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+      "rect": {
+        "x": 31.13751220703125,
+        "y": 95.74368286132812,
+        "width": 1217.72509765625,
+        "height": 608.862548828125,
+        "top": 95.74368286132812,
+        "right": 1248.8626098632812,
+        "bottom": 704.6062316894531,
+        "left": 31.13751220703125
+      }
+    },
+    {
+      "tag": "FIGURE",
+      "classes": "vd-media",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 76.796875,
+        "y": 118.578125,
+        "width": 1126.40625,
+        "height": 563.203125,
+        "top": 118.578125,
+        "right": 1203.203125,
+        "bottom": 681.78125,
+        "left": 76.796875
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -0.00474526)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 31.7406005859375,
+            "y": 96.04525756835938,
+            "width": 1216.518798828125,
+            "height": 608.2593994140625,
+            "top": 96.04525756835938,
+            "right": 1248.2593994140625,
+            "bottom": 704.3046569824219,
+            "left": 31.7406005859375
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 118.578125,
+            "width": 1126.40625,
+            "height": 563.203125,
+            "top": 118.578125,
+            "right": 1203.203125,
+            "bottom": 681.78125,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 105,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -0.00474526)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 16.88507080078125,
+            "y": 88.61737060546875,
+            "width": 1246.22998046875,
+            "height": 623.1149291992188,
+            "top": 88.61737060546875,
+            "right": 1263.1150512695312,
+            "bottom": 711.7322998046875,
+            "left": 16.88507080078125
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 118.578125,
+            "width": 1126.40625,
+            "height": 563.203125,
+            "top": 118.578125,
+            "right": 1203.203125,
+            "bottom": 681.78125,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 203,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -0.00474526)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 10.802490234375,
+            "y": 85.57601928710938,
+            "width": 1258.39501953125,
+            "height": 629.197509765625,
+            "top": 85.57601928710938,
+            "right": 1269.197509765625,
+            "bottom": 714.7735290527344,
+            "left": 10.802490234375
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 118.578125,
+            "width": 1126.40625,
+            "height": 563.203125,
+            "top": 118.578125,
+            "right": 1203.203125,
+            "bottom": 681.78125,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 408,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -0.00474526)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 5.26171875,
+            "y": 82.80560302734375,
+            "width": 1269.4765625,
+            "height": 634.73828125,
+            "top": 82.80560302734375,
+            "right": 1274.73828125,
+            "bottom": 717.5438842773438,
+            "left": 5.26171875
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 118.578125,
+            "width": 1126.40625,
+            "height": 563.203125,
+            "top": 118.578125,
+            "right": 1203.203125,
+            "bottom": 681.78125,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 808,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -0.00474526)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 4.36895751953125,
+            "y": 82.35922241210938,
+            "width": 1271.26220703125,
+            "height": 635.6309814453125,
+            "top": 82.35922241210938,
+            "right": 1275.6311645507812,
+            "bottom": 717.9902038574219,
+            "left": 4.36895751953125
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 118.578125,
+            "width": 1126.40625,
+            "height": 563.203125,
+            "top": 118.578125,
+            "right": 1203.203125,
+            "bottom": 681.78125,
+            "left": 76.796875
+          }
+        }
+      ]
+    }
+  ],
+  "text": ""
+}

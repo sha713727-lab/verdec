@@ -1,0 +1,3 @@
+/* Install once in app-root CSS AFTER Rules tokens. No runtime selection manipulation. */
+::selection{background-color:var(--site-selection-bg);color:var(--site-selection-fg);text-shadow:none}
+::-moz-selection{background-color:var(--site-selection-bg);color:var(--site-selection-fg);text-shadow:none}

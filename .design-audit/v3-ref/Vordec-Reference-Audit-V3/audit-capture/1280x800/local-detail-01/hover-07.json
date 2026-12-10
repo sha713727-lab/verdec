@@ -1,0 +1,440 @@
+{
+  "before": [
+    {
+      "tag": "A",
+      "classes": "BoWbiW_root BoWbiW_geometryAboutBtn",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+      "rect": {
+        "x": 76.796875,
+        "y": 372.90625,
+        "width": 307.125,
+        "height": 56,
+        "top": 372.90625,
+        "right": 383.921875,
+        "bottom": 428.90625,
+        "left": 76.796875
+      }
+    },
+    {
+      "tag": "SECTION",
+      "classes": "vd-section vd-cta",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 0,
+        "y": 67.125,
+        "width": 1280,
+        "height": 476.96875,
+        "top": 67.125,
+        "right": 1280,
+        "bottom": 544.09375,
+        "left": 0
+      }
+    },
+    {
+      "tag": "svg",
+      "classes": "[object SVGAnimatedString]",
+      "transform": "matrix(1, 0, 0, 1, 0, 84)",
+      "opacity": "1",
+      "transition": "transform 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+      "rect": {
+        "x": 76.796875,
+        "y": 428.90625,
+        "width": 307.125,
+        "height": 84,
+        "top": 428.90625,
+        "right": 383.921875,
+        "bottom": 512.90625,
+        "left": 76.796875
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "BoWbiW_content",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+      "rect": {
+        "x": 98.796875,
+        "y": 389.65625,
+        "width": 267.125,
+        "height": 22.5,
+        "top": 389.65625,
+        "right": 365.921875,
+        "bottom": 412.15625,
+        "left": 98.796875
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "BoWbiW_root BoWbiW_geometryAboutBtn",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 372.90625,
+            "width": 307.125,
+            "height": 56,
+            "top": 372.90625,
+            "right": 383.921875,
+            "bottom": 428.90625,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-cta",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 67.125,
+            "width": 1280,
+            "height": 476.96875,
+            "top": 67.125,
+            "right": 1280,
+            "bottom": 544.09375,
+            "left": 0
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "matrix(1, 0, 0, 1, 0, 84)",
+          "opacity": "1",
+          "transition": "transform 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 428.90625,
+            "width": 307.125,
+            "height": 84,
+            "top": 428.90625,
+            "right": 383.921875,
+            "bottom": 512.90625,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "BoWbiW_content",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 98.796875,
+            "y": 389.65625,
+            "width": 267.125,
+            "height": 22.5,
+            "top": 389.65625,
+            "right": 365.921875,
+            "bottom": 412.15625,
+            "left": 98.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 101,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "BoWbiW_root BoWbiW_geometryAboutBtn",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 372.90625,
+            "width": 307.125,
+            "height": 56,
+            "top": 372.90625,
+            "right": 383.921875,
+            "bottom": 428.90625,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-cta",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 67.125,
+            "width": 1280,
+            "height": 476.96875,
+            "top": 67.125,
+            "right": 1280,
+            "bottom": 544.09375,
+            "left": 0
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "matrix(1, 0, 0, 1, 0, 47.9126)",
+          "opacity": "1",
+          "transition": "transform 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 392.81884765625,
+            "width": 307.125,
+            "height": 84,
+            "top": 392.81884765625,
+            "right": 383.921875,
+            "bottom": 476.81884765625,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "BoWbiW_content",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 98.796875,
+            "y": 389.65625,
+            "width": 267.125,
+            "height": 22.5,
+            "top": 389.65625,
+            "right": 365.921875,
+            "bottom": 412.15625,
+            "left": 98.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 216,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "BoWbiW_root BoWbiW_geometryAboutBtn",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 372.90625,
+            "width": 307.125,
+            "height": 56,
+            "top": 372.90625,
+            "right": 383.921875,
+            "bottom": 428.90625,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-cta",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 67.125,
+            "width": 1280,
+            "height": 476.96875,
+            "top": 67.125,
+            "right": 1280,
+            "bottom": 544.09375,
+            "left": 0
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "matrix(1, 0, 0, 1, 0, 29.9656)",
+          "opacity": "1",
+          "transition": "transform 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 374.871826171875,
+            "width": 307.125,
+            "height": 84,
+            "top": 374.871826171875,
+            "right": 383.921875,
+            "bottom": 458.871826171875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "BoWbiW_content",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 98.796875,
+            "y": 389.65625,
+            "width": 267.125,
+            "height": 22.5,
+            "top": 389.65625,
+            "right": 365.921875,
+            "bottom": 412.15625,
+            "left": 98.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 403,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "BoWbiW_root BoWbiW_geometryAboutBtn",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 372.90625,
+            "width": 307.125,
+            "height": 56,
+            "top": 372.90625,
+            "right": 383.921875,
+            "bottom": 428.90625,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-cta",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 67.125,
+            "width": 1280,
+            "height": 476.96875,
+            "top": 67.125,
+            "right": 1280,
+            "bottom": 544.09375,
+            "left": 0
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "matrix(1, 0, 0, 1, 0, 11.3144)",
+          "opacity": "1",
+          "transition": "transform 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 356.220703125,
+            "width": 307.125,
+            "height": 84,
+            "top": 356.220703125,
+            "right": 383.921875,
+            "bottom": 440.220703125,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "BoWbiW_content",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 98.796875,
+            "y": 389.65625,
+            "width": 267.125,
+            "height": 22.5,
+            "top": 389.65625,
+            "right": 365.921875,
+            "bottom": 412.15625,
+            "left": 98.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 816,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "BoWbiW_root BoWbiW_geometryAboutBtn",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 372.90625,
+            "width": 307.125,
+            "height": 56,
+            "top": 372.90625,
+            "right": 383.921875,
+            "bottom": 428.90625,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-cta",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 67.125,
+            "width": 1280,
+            "height": 476.96875,
+            "top": 67.125,
+            "right": 1280,
+            "bottom": 544.09375,
+            "left": 0
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.49282)",
+          "opacity": "1",
+          "transition": "transform 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 76.796875,
+            "y": 345.3990783691406,
+            "width": 307.125,
+            "height": 84,
+            "top": 345.3990783691406,
+            "right": 383.921875,
+            "bottom": 429.3990783691406,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "BoWbiW_content",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "color 1s cubic-bezier(0.17, 0.84, 0.44, 1)",
+          "rect": {
+            "x": 98.796875,
+            "y": 389.65625,
+            "width": 267.125,
+            "height": 22.5,
+            "top": 389.65625,
+            "right": 365.921875,
+            "bottom": 412.15625,
+            "left": 98.796875
+          }
+        }
+      ]
+    }
+  ],
+  "text": "CONTACT ABOUT FLIGHT BOOKING"
+}

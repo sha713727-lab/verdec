@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.local
+**/Backend/.setup-complete.json
+
+# Admin-uploaded images (keep folders via .gitkeep)
+frontend/public/images/brands/uploads/*
+!frontend/public/images/brands/uploads/.gitkeep
+frontend/public/images/uploads/**
+!frontend/public/images/uploads/.gitkeep
+!frontend/public/images/uploads/**/.gitkeep
+
+# Dependencies / build
+node_modules/
+dist/
+.next/
+out/
+coverage/
+*.log
+.DS_Store

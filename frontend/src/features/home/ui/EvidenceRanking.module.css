@@ -1,0 +1,126 @@
+.ranking {
+  --evidence-ink: #191a1e;
+  --evidence-muted: #77756b;
+  --evidence-track: #e7e4da;
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.title {
+  margin: 0 auto;
+  max-width: 1100px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.eyebrow {
+  margin: 7px auto 0;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 15px;
+  color: var(--evidence-muted);
+  text-transform: uppercase;
+  letter-spacing: 1.9px;
+}
+
+.rows {
+  width: min(100%, 775px);
+  margin: 27px auto 0;
+  display: grid;
+  gap: 22px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 236px) minmax(0, 436px) 63px;
+  align-items: center;
+  gap: 20px;
+  min-height: 25px;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--evidence-muted);
+}
+
+.value {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.track {
+  height: 25px;
+  background: var(--evidence-track);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 8px;
+  transform-origin: left center;
+}
+
+.row[data-highlight] .label {
+  color: var(--evidence-ink);
+  font-weight: 700;
+}
+
+.row[data-highlight] .value {
+  color: #506b00;
+}
+
+@media (max-width: 1023px) {
+  .title {
+    font-size: 26px;
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 2.2fr) 54px;
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .rows {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .title {
+    font-size: 24px;
+    line-height: 1.18;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+  }
+
+  .rows {
+    gap: 14px;
+    margin-top: 24px;
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 105px) minmax(0, 1fr) 46px;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .label {
+    overflow-wrap: anywhere;
+  }
+
+  .track {
+    height: 18px;
+    border-radius: 6px;
+  }
+}

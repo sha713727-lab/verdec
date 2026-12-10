@@ -1,0 +1,38 @@
+{
+  "status": "DRAFT — not pixel-verified",
+  "spec": "VORDECH-ABOUT-DESIGN-V2 / implementation-pack/DESIGN.md",
+  "referenceUrl": "https://mkvision.studio/over-ons/",
+  "screenshots": [
+    "qa/about/implementation-pack/reference/01-hero.webp",
+    "qa/about/implementation-pack/reference/02-story.webp",
+    "qa/about/implementation-pack/reference/03-values-row-1.webp",
+    "qa/about/implementation-pack/reference/04-values-row-2.webp",
+    "qa/about/implementation-pack/reference/05-team-hover.webp",
+    "qa/about/implementation-pack/reference/06-advantages.webp",
+    "qa/about/implementation-pack/reference/07-metrics-gallery.webp",
+    "qa/about/implementation-pack/reference/08-portfolio.webp",
+    "qa/about/implementation-pack/reference/09-reviews-state-a.webp",
+    "qa/about/implementation-pack/reference/10-reviews-state-b.webp"
+  ],
+  "svgs": [
+    "frontend/public/images/about/svg/01-collaboration.svg",
+    "frontend/public/images/about/svg/02-efficiency.svg",
+    "frontend/public/images/about/svg/03-improvement.svg",
+    "frontend/public/images/about/svg/04-quality.svg",
+    "frontend/public/images/about/svg/05-detail.svg",
+    "frontend/public/images/about/svg/06-enjoyment.svg",
+    "frontend/public/images/about/svg/07-network.svg",
+    "frontend/public/images/about/svg/08-concentric-rings.svg"
+  ],
+  "palette": {
+    "navy": "#0b1423",
+    "deepCard": "#101929",
+    "reviewCard": "#141b2b",
+    "accent": "#ff5401",
+    "paper": "#f4f0ed",
+    "white": "#fdfdfd",
+    "source": "S/P from DESIGN.md"
+  },
+  "liveCapture": null,
+  "note": "Provisional P geometry until Playwright capture completes. Do not claim pixel-perfect."
+}

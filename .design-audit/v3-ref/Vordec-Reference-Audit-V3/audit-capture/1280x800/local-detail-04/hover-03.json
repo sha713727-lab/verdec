@@ -1,0 +1,338 @@
+{
+  "before": [
+    {
+      "tag": "A",
+      "classes": "vd-link",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 76.796875,
+        "y": 386.46875,
+        "width": 156.25,
+        "height": 27.5,
+        "top": 386.46875,
+        "right": 233.046875,
+        "bottom": 413.96875,
+        "left": 76.796875
+      }
+    },
+    {
+      "tag": "DIV",
+      "classes": "vd-copy vd-revealed",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 76.796875,
+        "y": 103.28125,
+        "width": 518.40625,
+        "height": 310.6875,
+        "top": 103.28125,
+        "right": 595.203125,
+        "bottom": 413.96875,
+        "left": 76.796875
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+      "rect": {
+        "x": 222.046875,
+        "y": 386.46875,
+        "width": 11,
+        "height": 22.5,
+        "top": 386.46875,
+        "right": 233.046875,
+        "bottom": 408.96875,
+        "left": 222.046875
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-link",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 386.46875,
+            "width": 156.25,
+            "height": 27.5,
+            "top": 386.46875,
+            "right": 233.046875,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 103.28125,
+            "width": 518.40625,
+            "height": 310.6875,
+            "top": 103.28125,
+            "right": 595.203125,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 222.046875,
+            "y": 386.46875,
+            "width": 11,
+            "height": 22.5,
+            "top": 386.46875,
+            "right": 233.046875,
+            "bottom": 408.96875,
+            "left": 222.046875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 113,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-link",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 386.46875,
+            "width": 156.25,
+            "height": 27.5,
+            "top": 386.46875,
+            "right": 233.046875,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 103.28125,
+            "width": 518.40625,
+            "height": 310.6875,
+            "top": 103.28125,
+            "right": 595.203125,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "matrix(1, 0, 0, 1, 2.46743, -2.46743)",
+          "opacity": "1",
+          "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 224.51429748535156,
+            "y": 384.0013122558594,
+            "width": 11,
+            "height": 22.5,
+            "top": 384.0013122558594,
+            "right": 235.51429748535156,
+            "bottom": 406.5013122558594,
+            "left": 224.51429748535156
+          }
+        }
+      ]
+    },
+    {
+      "ms": 207,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-link",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 386.46875,
+            "width": 156.25,
+            "height": 27.5,
+            "top": 386.46875,
+            "right": 233.046875,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 103.28125,
+            "width": 518.40625,
+            "height": 310.6875,
+            "top": 103.28125,
+            "right": 595.203125,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "matrix(1, 0, 0, 1, 2.91785, -2.91785)",
+          "opacity": "1",
+          "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 224.9647216796875,
+            "y": 383.5509033203125,
+            "width": 11,
+            "height": 22.5,
+            "top": 383.5509033203125,
+            "right": 235.9647216796875,
+            "bottom": 406.0509033203125,
+            "left": 224.9647216796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 411,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-link",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 386.46875,
+            "width": 156.25,
+            "height": 27.5,
+            "top": 386.46875,
+            "right": 233.046875,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 103.28125,
+            "width": 518.40625,
+            "height": 310.6875,
+            "top": 103.28125,
+            "right": 595.203125,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "matrix(1, 0, 0, 1, 3, -3)",
+          "opacity": "1",
+          "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 225.046875,
+            "y": 383.46875,
+            "width": 11,
+            "height": 22.5,
+            "top": 383.46875,
+            "right": 236.046875,
+            "bottom": 405.96875,
+            "left": 225.046875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 801,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-link",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 386.46875,
+            "width": 156.25,
+            "height": 27.5,
+            "top": 386.46875,
+            "right": 233.046875,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 103.28125,
+            "width": 518.40625,
+            "height": 310.6875,
+            "top": 103.28125,
+            "right": 595.203125,
+            "bottom": 413.96875,
+            "left": 76.796875
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "matrix(1, 0, 0, 1, 3, -3)",
+          "opacity": "1",
+          "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 225.046875,
+            "y": 383.46875,
+            "width": 11,
+            "height": 22.5,
+            "top": 383.46875,
+            "right": 236.046875,
+            "bottom": 405.96875,
+            "left": 225.046875
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Explore capabilities\n↘"
+}

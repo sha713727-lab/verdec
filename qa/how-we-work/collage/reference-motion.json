@@ -1,0 +1,41 @@
+{
+  "referenceUrl": "https://theothersideoftruth.com/",
+  "viewport": { "width": 1426, "height": 770 },
+  "status": "REFERENCE_MOTION_UNVERIFIED",
+  "checkpoint": {
+    "scrollY": null,
+    "sectionTop": null,
+    "stageTop": null
+  },
+  "scroll": {
+    "pinned": false,
+    "startPx": null,
+    "endPx": null,
+    "scrubSeconds": 0.65,
+    "settleMs": null,
+    "authoredStart": "top top",
+    "authoredEnd": "+=1.6 * viewportHeight",
+    "note": "Pin left false until live reference proves pin. Authored scrub range from DESIGN §7.2."
+  },
+  "messageTracks": [],
+  "headlineTracks": [],
+  "hover": {
+    "observed": null,
+    "target": null,
+    "enterMs": null,
+    "leaveMs": null,
+    "samples": [],
+    "implementation": "No decorative hover until reference proves hover (DESIGN §7.6)."
+  },
+  "media": {
+    "autoplay": null,
+    "loop": null,
+    "muteBehavior": null,
+    "localState": "Poster still shipped; mp4/webm not supplied yet."
+  },
+  "responsiveCaptures": [],
+  "limitations": [
+    "Live reference DevTools capture blocked in this environment; acceptance status remains REFERENCE_MOTION_UNVERIFIED.",
+    "Homepage ProcessScene left untouched; collage lives only on /how-we-work."
+  ]
+}

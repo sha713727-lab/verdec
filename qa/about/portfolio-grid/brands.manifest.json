@@ -1,0 +1,116 @@
+[
+  {
+    "slot": 1,
+    "shape": "circle",
+    "enabled": false,
+    "status": "candidate from VORDECH project scope; confirm relationship, destination and artwork before enabling",
+    "name": "Quantara Financial",
+    "slug": "quantara",
+    "source": "https://quantarafinancial.info/",
+    "department": "Finance & Accounting",
+    "logo": "/images/brands/quantara.svg",
+    "hoverLogo": "/images/brands/quantara-mono.svg"
+  },
+  {
+    "slot": 2,
+    "shape": "square",
+    "enabled": false,
+    "status": "candidate from VORDECH project scope; confirm relationship, destination and artwork before enabling",
+    "name": "Jump If Zero",
+    "slug": "jump-if-zero",
+    "source": "https://jumpifzero.com/",
+    "department": "Technology",
+    "logo": "/images/brands/jump-if-zero.svg",
+    "hoverLogo": "/images/brands/jump-if-zero-mono.svg"
+  },
+  {
+    "slot": 3,
+    "shape": "hexagon",
+    "enabled": false,
+    "status": "candidate from VORDECH project scope; confirm relationship, destination and artwork before enabling",
+    "name": "FlightBugs",
+    "slug": "flightbugs",
+    "source": "https://flightbugs.com/en",
+    "department": "Travel",
+    "logo": "/images/brands/flightbugs.svg",
+    "hoverLogo": "/images/brands/flightbugs-mono.svg"
+  },
+  {
+    "slot": 4,
+    "shape": "diamond",
+    "enabled": false,
+    "status": "candidate from VORDECH project scope; confirm relationship, destination and artwork before enabling",
+    "name": "AvioSupportDesk",
+    "slug": "aviosupportdesk",
+    "source": "https://aviosupportdesk.com/",
+    "department": "Travel",
+    "logo": "/images/brands/aviosupportdesk.svg",
+    "hoverLogo": "/images/brands/aviosupportdesk-mono.svg"
+  },
+  {
+    "slot": 5,
+    "shape": "circle",
+    "enabled": false,
+    "status": "candidate from VORDECH project scope; confirm relationship, destination and artwork before enabling",
+    "name": "Pressure Pathway",
+    "slug": "pressure-pathway",
+    "source": "https://pressurepathwayinc.com/",
+    "department": "Dispatch",
+    "logo": "/images/brands/pressure-pathway.svg",
+    "hoverLogo": "/images/brands/pressure-pathway-mono.svg"
+  },
+  {
+    "slot": 6,
+    "shape": "pentagon",
+    "enabled": false,
+    "status": "candidate from VORDECH project scope; confirm relationship, destination and artwork before enabling",
+    "name": "RunRacks",
+    "slug": "runracks",
+    "source": "https://run-racks-ho8d.vercel.app/",
+    "department": "Hosting",
+    "logo": "/images/brands/runracks.svg",
+    "hoverLogo": "/images/brands/runracks-mono.svg"
+  },
+  {
+    "slot": 7,
+    "shape": "circle",
+    "enabled": false,
+    "status": "awaiting approved brand and official artwork"
+  },
+  {
+    "slot": 8,
+    "shape": "square",
+    "enabled": false,
+    "status": "awaiting approved brand and official artwork"
+  },
+  {
+    "slot": 9,
+    "shape": "hexagon",
+    "enabled": false,
+    "status": "awaiting approved brand and official artwork"
+  },
+  {
+    "slot": 10,
+    "shape": "diamond",
+    "enabled": false,
+    "status": "awaiting approved brand and official artwork"
+  },
+  {
+    "slot": 11,
+    "shape": "circle",
+    "enabled": false,
+    "status": "awaiting approved brand and official artwork"
+  },
+  {
+    "slot": 12,
+    "shape": "square",
+    "enabled": false,
+    "status": "awaiting approved brand and official artwork"
+  },
+  {
+    "slot": 13,
+    "shape": "hexagon",
+    "enabled": false,
+    "status": "awaiting approved brand and official artwork"
+  }
+]

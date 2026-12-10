@@ -1,0 +1,236 @@
+{
+  "before": [
+    {
+      "tag": "A",
+      "classes": "vd-back",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "padding 0.4s",
+      "rect": {
+        "x": 86.390625,
+        "y": 534.140625,
+        "width": 1267.21875,
+        "height": 111.21875,
+        "top": 534.140625,
+        "right": 1353.609375,
+        "bottom": 645.359375,
+        "left": 86.390625
+      }
+    },
+    {
+      "tag": "SECTION",
+      "classes": "vd-section vd-discover",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 0,
+        "y": 4.890625,
+        "width": 1440,
+        "height": 770.0625,
+        "top": 4.890625,
+        "right": 1440,
+        "bottom": 774.953125,
+        "left": 0
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-back",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 534.140625,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 534.140625,
+            "right": 1353.609375,
+            "bottom": 645.359375,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 4.890625,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 4.890625,
+            "right": 1440,
+            "bottom": 774.953125,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 107,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-back",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 534.140625,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 534.140625,
+            "right": 1353.609375,
+            "bottom": 645.359375,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 4.890625,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 4.890625,
+            "right": 1440,
+            "bottom": 774.953125,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 201,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-back",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 534.140625,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 534.140625,
+            "right": 1353.609375,
+            "bottom": 645.359375,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 4.890625,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 4.890625,
+            "right": 1440,
+            "bottom": 774.953125,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 438,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-back",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 534.140625,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 534.140625,
+            "right": 1353.609375,
+            "bottom": 645.359375,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 4.890625,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 4.890625,
+            "right": 1440,
+            "bottom": 774.953125,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 816,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "vd-back",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "padding 0.4s",
+          "rect": {
+            "x": 86.390625,
+            "y": 534.140625,
+            "width": 1267.21875,
+            "height": 111.21875,
+            "top": 534.140625,
+            "right": 1353.609375,
+            "bottom": 645.359375,
+            "left": 86.390625
+          }
+        },
+        {
+          "tag": "SECTION",
+          "classes": "vd-section vd-discover",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 4.890625,
+            "width": 1440,
+            "height": 770.0625,
+            "top": 4.890625,
+            "right": 1440,
+            "bottom": 774.953125,
+            "left": 0
+          }
+        }
+      ]
+    }
+  ],
+  "text": "← ALL SERVICES"
+}

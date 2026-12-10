@@ -1,0 +1,236 @@
+{
+  "before": [
+    {
+      "tag": "IMG",
+      "classes": "",
+      "transform": "matrix(1.08, 0, 0, 1.08, 0, 3.30173)",
+      "opacity": "1",
+      "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+      "rect": {
+        "x": 821.8319091796875,
+        "y": -20.904541015625,
+        "width": 535.679931640625,
+        "height": 669.6000366210938,
+        "top": -20.904541015625,
+        "right": 1357.5118408203125,
+        "bottom": 648.6954956054688,
+        "left": 821.8319091796875
+      }
+    },
+    {
+      "tag": "FIGURE",
+      "classes": "vd-media vd-flight-portrait",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 841.671875,
+        "y": 0.59375,
+        "width": 496,
+        "height": 620,
+        "top": 0.59375,
+        "right": 1337.671875,
+        "bottom": 620.59375,
+        "left": 841.671875
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, 3.30173)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 821.8319091796875,
+            "y": -20.904541015625,
+            "width": 535.679931640625,
+            "height": 669.6000366210938,
+            "top": -20.904541015625,
+            "right": 1357.5118408203125,
+            "bottom": 648.6954956054688,
+            "left": 821.8319091796875
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-flight-portrait",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 841.671875,
+            "y": 0.59375,
+            "width": 496,
+            "height": 620,
+            "top": 0.59375,
+            "right": 1337.671875,
+            "bottom": 620.59375,
+            "left": 841.671875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 116,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, 3.30173)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 815.2950439453125,
+            "y": -28.994964599609375,
+            "width": 548.753662109375,
+            "height": 685.9420166015625,
+            "top": -28.994964599609375,
+            "right": 1364.0487060546875,
+            "bottom": 656.9470520019531,
+            "left": 815.2950439453125
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-flight-portrait",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 841.671875,
+            "y": 0.59375,
+            "width": 496,
+            "height": 620,
+            "top": 0.59375,
+            "right": 1337.671875,
+            "bottom": 620.59375,
+            "left": 841.671875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 209,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, 3.30173)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 812.2435913085938,
+            "y": -32.771697998046875,
+            "width": 554.8565063476562,
+            "height": 693.57080078125,
+            "top": -32.771697998046875,
+            "right": 1367.10009765625,
+            "bottom": 660.7991027832031,
+            "left": 812.2435913085938
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-flight-portrait",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 841.671875,
+            "y": 0.59375,
+            "width": 496,
+            "height": 620,
+            "top": 0.59375,
+            "right": 1337.671875,
+            "bottom": 620.59375,
+            "left": 841.671875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 410,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, 3.30173)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 810.1720581054688,
+            "y": -35.335540771484375,
+            "width": 558.9995727539062,
+            "height": 698.74951171875,
+            "top": -35.335540771484375,
+            "right": 1369.171630859375,
+            "bottom": 663.4139709472656,
+            "left": 810.1720581054688
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-flight-portrait",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 841.671875,
+            "y": 0.59375,
+            "width": 496,
+            "height": 620,
+            "top": 0.59375,
+            "right": 1337.671875,
+            "bottom": 620.59375,
+            "left": 841.671875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 801,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, 3.30173)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 809.779052734375,
+            "y": -35.821929931640625,
+            "width": 559.78564453125,
+            "height": 699.73193359375,
+            "top": -35.821929931640625,
+            "right": 1369.564697265625,
+            "bottom": 663.9100036621094,
+            "left": 809.779052734375
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-flight-portrait",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 841.671875,
+            "y": 0.59375,
+            "width": 496,
+            "height": 620,
+            "top": 0.59375,
+            "right": 1337.671875,
+            "bottom": 620.59375,
+            "left": 841.671875
+          }
+        }
+      ]
+    }
+  ],
+  "text": ""
+}

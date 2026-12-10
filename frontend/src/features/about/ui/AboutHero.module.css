@@ -1,0 +1,87 @@
+.hero {
+  padding: var(--about-hero-gutter, clamp(20px, 4.05vw, 96px));
+  padding-top: clamp(88px, 12vw, 124px);
+  background: var(--about-dark, #0f1322);
+}
+
+.frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  min-height: clamp(500px, 84svh, 820px);
+  isolation: isolate;
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+}
+
+.photoImage {
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.photoShade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(15, 19, 34, 0.72) 0%,
+      rgba(15, 19, 34, 0.48) 42%,
+      rgba(15, 19, 34, 0.14) 100%
+    ),
+    linear-gradient(0deg, rgba(15, 19, 34, 0.7) 0%, rgba(15, 19, 34, 0.15) 45%, transparent 70%);
+  pointer-events: none;
+}
+
+.overlay {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: inherit;
+  padding: 0 0 clamp(48px, 6vw, 78px) clamp(28px, 4vw, 57px);
+  max-width: min(100%, 1060px);
+}
+
+.eyebrow {
+  font-family: var(--font-mono, var(--font-heading));
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--about-accent, #9cc41c);
+  margin: 0 0 18px;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--about-hero-type, clamp(58px, 7.2vw, 106px));
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+  color: var(--about-on-dark, #f1efe8);
+  margin: 0;
+}
+
+.accentPhrase {
+  color: var(--about-accent, #9cc41c);
+}
+
+@media (max-width: 767px) {
+  .hero {
+    padding-inline: clamp(16px, 4vw, 20px);
+    padding-top: clamp(88px, 18vw, 100px);
+  }
+
+  .frame {
+    min-height: 68svh;
+  }
+
+  .heading {
+    font-size: clamp(38px, 11vw, 56px);
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="vd-art vd-art--dispatch" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--dispatch .vd-plane,.vd-art--dispatch .vd-slash,.vd-art--dispatch .vd-wheel{transform-box:fill-box;transform-origin:center}
+.vd-art--dispatch .vd-truck{transform:translate(0,0);transition:transform 560ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-road{opacity:.5;stroke-dashoffset:0;transition:opacity 760ms cubic-bezier(.22,1,.36,1),stroke-dashoffset 760ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-wheel{transform:rotate(0deg);transition:transform 760ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-accent{opacity:0;transition:opacity 300ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-loop{animation:vd-dispatch-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-dispatch-signal{0%{transform:translate(9px,0);opacity:.1} 45%{opacity:1} 100%{transform:translate(-12px,0);opacity:.1}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--dispatch:hover .vd-truck,.service-card:hover .vd-art--dispatch .vd-truck{transform:translate(7px,-5px);}
+.vd-art--dispatch:hover .vd-road,.service-card:hover .vd-art--dispatch .vd-road{opacity:1;stroke-dashoffset:35;}
+.vd-art--dispatch:hover .vd-wheel,.service-card:hover .vd-art--dispatch .vd-wheel{transform:rotate(135deg);}
+.vd-art--dispatch:hover .vd-accent,.service-card:hover .vd-art--dispatch .vd-accent{opacity:1;}
+.vd-art--dispatch:hover .vd-loop,.service-card:hover .vd-art--dispatch .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+.service-card:focus-visible .vd-art--dispatch .vd-truck{transform:translate(7px,-5px);}
+.service-card:focus-visible .vd-art--dispatch .vd-road{opacity:1;stroke-dashoffset:35;}
+.service-card:focus-visible .vd-art--dispatch .vd-wheel{transform:rotate(135deg);}
+.service-card:focus-visible .vd-art--dispatch .vd-accent{opacity:1;}
+.service-card:focus-visible .vd-art--dispatch .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--dispatch *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-road" stroke-width="4"><path d="M7 181H201" stroke-dasharray="16 11"/></g>
+<g class="vd-truck"><path d="M31 151H12V43H125V151H69M125 77H162L195 115V151H181M125 151H143M158 77V115H195"/><path d="M29 66H105M29 82H83" stroke-width="4"/>
+<g class="vd-wheel vd-wheel-a"><circle cx="50" cy="151" r="19"/><path d="M50 140v22M39 151h22" stroke-width="4"/></g><g class="vd-wheel vd-wheel-b"><circle cx="162" cy="151" r="19"/><path d="M162 140v22M151 151h22" stroke-width="4"/></g></g>
+<g class="vd-accent" stroke-width="4"><g class="vd-loop"><path d="M3 103h21M2 119h12"/></g></g>
+</svg>

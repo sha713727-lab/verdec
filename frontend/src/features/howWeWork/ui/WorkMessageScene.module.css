@@ -1,0 +1,218 @@
+.collage {
+  --work-lime: #b4de2c;
+  --work-ink: #0f1322;
+  --work-paper: #f8f6f0;
+  --work-accent: #27346b;
+  --work-muted: #6d6a60;
+  --work-display: var(--font-display);
+  --work-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --work-mono: var(--font-titling), ui-monospace, monospace;
+  width: 100%;
+  background: var(--work-lime);
+  color: var(--work-ink);
+}
+
+.stage {
+  --u: 1px;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  width: 100%;
+  min-height: calc(820 * var(--u));
+}
+
+.divider {
+  position: absolute;
+  left: 50.42%;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 1px;
+  pointer-events: none;
+  background: rgb(15 19 34 / 0.08);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.heroBlock,
+.bodyBlock {
+  display: contents;
+}
+
+.readableTitle {
+  display: none;
+  margin: 0;
+  color: var(--work-ink);
+  font-family: var(--work-display);
+  font-weight: 400;
+  font-size: clamp(1.6rem, 6vw, 2.4rem);
+  letter-spacing: -0.01em;
+  line-height: 1.12;
+  text-transform: uppercase;
+}
+
+.bubbleField {
+  display: contents;
+}
+
+.fragment {
+  position: absolute;
+  left: calc(var(--x) * var(--u));
+  top: calc(var(--y) * var(--u));
+  z-index: var(--z);
+  display: block;
+  margin: 0;
+  background: transparent;
+  color: var(--work-ink);
+  font-family: var(--work-display);
+  font-weight: 400;
+  font-size: calc(var(--fs, 51.6) * var(--u));
+  font-synthesis: none;
+  letter-spacing: -0.01em;
+  line-height: calc(49 * var(--u));
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.prose {
+  position: absolute;
+  left: calc(792 * var(--u));
+  top: calc(465 * var(--u));
+  z-index: 4;
+  width: calc(575 * var(--u));
+  margin: 0;
+  color: var(--work-ink);
+  font: 400 calc(20 * var(--u)) / calc(24 * var(--u)) var(--work-body);
+  pointer-events: auto;
+}
+
+.prose p {
+  margin: 0;
+}
+
+.prose p + p {
+  max-width: calc(425 * var(--u));
+  margin: calc(10 * var(--u)) 0 0 calc(144 * var(--u));
+}
+
+@media (max-width: 767px) {
+  .stage {
+    --u: 1px;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: visible;
+    padding: 0 0 56px;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .heroBlock {
+    display: block;
+    position: relative;
+    z-index: 2;
+    min-height: min(145vw, 620px);
+    padding: 88px 12px 24px;
+    overflow: visible;
+  }
+
+  .bubbleField {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    overflow: visible;
+  }
+
+  .fragment {
+    display: none;
+  }
+
+  .readableTitle {
+    display: block;
+    position: relative;
+    z-index: 4;
+    max-width: 12.5em;
+    font-size: clamp(1.65rem, 7.6vw, 2.35rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  .bodyBlock {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    position: relative;
+    z-index: 4;
+    width: 100%;
+    padding: 8px 18px 0;
+  }
+
+  .prose {
+    position: relative;
+    left: auto;
+    top: auto;
+    z-index: 4;
+    width: auto;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .prose p + p {
+    max-width: none;
+    margin: 14px 0 0;
+  }
+}
+
+@media (min-width: 560px) and (max-width: 767px) {
+  .bodyBlock {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: start;
+    gap: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fragment {
+    display: none;
+  }
+
+  .readableTitle {
+    display: block;
+    position: relative;
+    z-index: 5;
+    max-width: 42rem;
+    padding: 48px 24px 24px;
+  }
+
+  .prose {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    max-width: 42rem;
+    margin: 0 24px 48px;
+    font-size: 1.05rem;
+    line-height: 1.45;
+  }
+
+  .prose p + p {
+    max-width: none;
+    margin: 12px 0 0;
+  }
+}

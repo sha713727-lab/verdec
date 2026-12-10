@@ -1,0 +1,36 @@
+.project-privacy-notice {
+  margin: 4px 0 0;
+  max-width: 52ch;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--project-muted);
+}
+
+.project-privacy-notice a {
+  color: var(--project-lime);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.project-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 18px;
+  padding-inline: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--project-muted);
+}
+
+.project-legal a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.project-legal a:hover {
+  color: var(--project-lime);
+}

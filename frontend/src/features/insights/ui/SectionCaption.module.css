@@ -1,0 +1,56 @@
+.caption {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 15px;
+  margin-bottom: 45px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--vi-rule);
+  font-family: var(--vi-mono);
+  font-size: var(--vi-fs-label);
+  line-height: 1.45;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.caption::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 1px;
+  background: var(--vi-rule-lit);
+  transform-origin: left center;
+}
+
+.right {
+  color: var(--vi-muted);
+}
+
+@keyframes rule-draw {
+  from {
+    scale: 0 1;
+  }
+
+  to {
+    scale: 1 1;
+  }
+}
+
+@media (min-width: 621px) {
+  .caption {
+    margin-bottom: 65px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: entry) {
+    .caption::after {
+      animation: rule-draw linear both;
+      animation-duration: auto;
+      animation-timeline: view();
+      animation-range: entry 100% cover 57%;
+    }
+  }
+}

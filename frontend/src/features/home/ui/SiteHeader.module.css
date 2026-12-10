@@ -1,0 +1,209 @@
+.header {
+  position: fixed;
+  top: 14px;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  padding: 0 16px;
+  transition:
+    top var(--dur-base) var(--ease-out),
+    padding var(--dur-base) var(--ease-out);
+}
+
+.inner {
+  margin: 0 auto;
+  max-width: var(--header-max);
+  height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px 0 26px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 34px #1f1d1a1f;
+  transition:
+    height var(--dur-base) var(--ease-out),
+    padding var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    background var(--dur-base) var(--ease-out);
+}
+
+.collapsed .inner {
+  height: 54px;
+  padding: 0 8px 0 20px;
+  box-shadow: 0 8px 24px #1f1d1a24;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  line-height: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.brandLogo {
+  display: block;
+  width: auto;
+  height: 42px;
+}
+
+.collapsed .brandLogo {
+  height: 34px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  /* underline SVG is absolutely positioned against this link */
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  font-size: 1.02rem;
+  color: var(--ink-soft);
+  transition:
+    color var(--dur-fast) var(--ease-out),
+    font-weight var(--dur-fast) var(--ease-out),
+    padding var(--dur-base) var(--ease-out),
+    font-size var(--dur-base) var(--ease-out);
+}
+
+.collapsed .link {
+  font-size: 0.9rem;
+  padding: 7px 11px;
+}
+
+.link:hover,
+.link:focus-visible,
+.linkActive {
+  color: var(--signal-ink);
+  font-weight: 600;
+  /* Nav uses curved underline — not the global lime focus ring. */
+  box-shadow: none;
+}
+
+.consult {
+  flex-shrink: 0;
+}
+
+.menuButton {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.menuIcon {
+  width: 18px;
+  height: 12px;
+  position: relative;
+}
+
+.menuIcon span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition:
+    transform 0.28s var(--ease-out),
+    opacity 0.2s var(--ease-out);
+}
+
+.menuIcon span:nth-child(1) {
+  top: 0;
+}
+
+.menuIcon span:nth-child(2) {
+  top: 5px;
+}
+
+.menuIcon span:nth-child(3) {
+  top: 10px;
+}
+
+.menuOpen span:nth-child(1) {
+  transform: translateY(5px) rotate(45deg);
+}
+
+.menuOpen span:nth-child(2) {
+  opacity: 0;
+}
+
+.menuOpen span:nth-child(3) {
+  transform: translateY(-5px) rotate(-45deg);
+}
+
+@media (max-width: 1539px) {
+  .link {
+    font-size: 0.88rem;
+    padding: 7px 8px;
+  }
+}
+
+@media (max-width: 1439px) {
+  .consult {
+    display: none;
+  }
+
+  .inner {
+    gap: 8px;
+    padding: 0 8px 0 18px;
+  }
+
+  .nav {
+    gap: 2px;
+  }
+
+  .link {
+    font-size: 0.82rem;
+    padding: 7px 7px;
+  }
+}
+
+@media (max-width: 1239px) {
+  .nav,
+  .consult {
+    display: none;
+  }
+
+  .menuButton {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 700px) {
+  .header {
+    top: 10px;
+    padding-inline: 12px;
+  }
+
+  .inner {
+    height: 52px;
+    padding: 0 7px 0 16px;
+  }
+
+  .brandLogo {
+    height: 30px;
+  }
+}

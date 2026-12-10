@@ -1,0 +1,222 @@
+[
+  {
+    "id": "quantara-financial",
+    "name": "Quantara Financial",
+    "shape": "circle",
+    "url": "https://quantarafinancial.info/",
+    "assets": {
+      "color": {
+        "png": "assets/brands/quantara-financial-color.png",
+        "webp": "assets/brands/quantara-financial-color.webp",
+        "source": "quantara-financial-logo-transparent.webp",
+        "sourcePixels": [
+          126,
+          46
+        ],
+        "cropPixels": [
+          123,
+          43
+        ],
+        "outputPixels": [
+          1600,
+          640
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; conservative sharpening for small inputs"
+      },
+      "white": {
+        "png": "assets/brands/quantara-financial-white.png",
+        "webp": "assets/brands/quantara-financial-white.webp",
+        "source": "Quantara Financial White Logo.webp",
+        "sourcePixels": [
+          1536,
+          1024
+        ],
+        "cropPixels": [
+          1008,
+          311
+        ],
+        "outputPixels": [
+          1600,
+          640
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; white RGB normalized"
+      }
+    }
+  },
+  {
+    "id": "flightbugs",
+    "name": "FlightBugs",
+    "shape": "square",
+    "url": "https://flightbugs.com/en",
+    "assets": {
+      "color": {
+        "png": "assets/brands/flightbugs-color.png",
+        "webp": "assets/brands/flightbugs-color.webp",
+        "source": "flightbugs-logo-transparent.webp",
+        "sourcePixels": [
+          108,
+          121
+        ],
+        "cropPixels": [
+          105,
+          118
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; conservative sharpening for small inputs"
+      },
+      "white": {
+        "png": "assets/brands/flightbugs-white.png",
+        "webp": "assets/brands/flightbugs-white.webp",
+        "source": "White Airplane Location Pin Logo.webp",
+        "sourcePixels": [
+          1262,
+          1246
+        ],
+        "cropPixels": [
+          766,
+          879
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; white RGB normalized"
+      }
+    }
+  },
+  {
+    "id": "avio-support-desk",
+    "name": "AvioSupportDesk",
+    "shape": "hexagon",
+    "url": "https://aviosupportdesk.com/",
+    "assets": {
+      "color": {
+        "png": "assets/brands/avio-support-desk-color.png",
+        "webp": "assets/brands/avio-support-desk-color.webp",
+        "source": "avio-logo-transparent.webp",
+        "sourcePixels": [
+          476,
+          412
+        ],
+        "cropPixels": [
+          409,
+          369
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; conservative sharpening for small inputs"
+      },
+      "white": {
+        "png": "assets/brands/avio-support-desk-white.png",
+        "webp": "assets/brands/avio-support-desk-white.webp",
+        "source": "White A Logo with Airplane Swoosh.webp",
+        "sourcePixels": [
+          1333,
+          1180
+        ],
+        "cropPixels": [
+          761,
+          658
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; white RGB normalized"
+      }
+    }
+  },
+  {
+    "id": "oak-rein",
+    "name": "Oak & Rein",
+    "shape": "diamond",
+    "url": "https://oakrein.com/",
+    "assets": {
+      "color": {
+        "png": "assets/brands/oak-rein-color.png",
+        "webp": "assets/brands/oak-rein-color.webp",
+        "source": "oak-rein-logo-transparent.webp",
+        "sourcePixels": [
+          1020,
+          1020
+        ],
+        "cropPixels": [
+          1011,
+          875
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; conservative sharpening for small inputs"
+      },
+      "white": {
+        "png": "assets/brands/oak-rein-white.png",
+        "webp": "assets/brands/oak-rein-white.webp",
+        "source": "b77b76ca-ad74-45d7-8caa-dac600c79753.webp",
+        "sourcePixels": [
+          1262,
+          1246
+        ],
+        "cropPixels": [
+          1115,
+          1054
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; white RGB normalized"
+      }
+    }
+  },
+  {
+    "id": "jump-if-zero",
+    "name": "Jump If Zero",
+    "shape": "circle",
+    "url": "https://jumpifzero.com/",
+    "assets": {
+      "color": {
+        "png": "assets/brands/jump-if-zero-color.png",
+        "webp": "assets/brands/jump-if-zero-color.webp",
+        "source": "gold-logo-transparent.webp",
+        "sourcePixels": [
+          163,
+          163
+        ],
+        "cropPixels": [
+          163,
+          163
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; conservative sharpening for small inputs"
+      },
+      "white": {
+        "png": "assets/brands/jump-if-zero-white.png",
+        "webp": "assets/brands/jump-if-zero-white.webp",
+        "source": "White Geometric Diamond Knot Logo.webp",
+        "sourcePixels": [
+          1346,
+          1169
+        ],
+        "cropPixels": [
+          1019,
+          1062
+        ],
+        "outputPixels": [
+          1200,
+          1200
+        ],
+        "method": "alpha cleanup, proportional Lanczos scaling, matched canvas; white RGB normalized"
+      }
+    }
+  }
+]

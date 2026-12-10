@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="vd-art vd-art--tech" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--tech .vd-plane,.vd-art--tech .vd-slash,.vd-art--tech .vd-wheel{transform-box:fill-box;transform-origin:center}
+.vd-art--tech .vd-left{transform:translate(0,0);transition:transform 520ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-right{transform:translate(0,0);transition:transform 520ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-slash{transform:rotate(0deg);transition:transform 600ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-circuit{opacity:.3;stroke-dashoffset:0;transition:opacity 700ms cubic-bezier(.22,1,.36,1),stroke-dashoffset 700ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-accent{opacity:0;transition:opacity 320ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-loop{animation:vd-tech-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-tech-signal{0%,100%{opacity:.1} 50%{opacity:1}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--tech:hover .vd-left,.service-card:hover .vd-art--tech .vd-left{transform:translate(-9px,0);}
+.vd-art--tech:hover .vd-right,.service-card:hover .vd-art--tech .vd-right{transform:translate(9px,0);}
+.vd-art--tech:hover .vd-slash,.service-card:hover .vd-art--tech .vd-slash{transform:rotate(12deg);}
+.vd-art--tech:hover .vd-circuit,.service-card:hover .vd-art--tech .vd-circuit{opacity:1;stroke-dashoffset:-24;}
+.vd-art--tech:hover .vd-accent,.service-card:hover .vd-art--tech .vd-accent{opacity:1;}
+.vd-art--tech:hover .vd-loop,.service-card:hover .vd-art--tech .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+.service-card:focus-visible .vd-art--tech .vd-left{transform:translate(-9px,0);}
+.service-card:focus-visible .vd-art--tech .vd-right{transform:translate(9px,0);}
+.service-card:focus-visible .vd-art--tech .vd-slash{transform:rotate(12deg);}
+.service-card:focus-visible .vd-art--tech .vd-circuit{opacity:1;stroke-dashoffset:-24;}
+.service-card:focus-visible .vd-art--tech .vd-accent{opacity:1;}
+.service-card:focus-visible .vd-art--tech .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--tech *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-left"><path d="M76 43 16 104 76 165"/></g><g class="vd-right"><path d="M132 43 192 104 132 165"/></g><g class="vd-slash"><path d="M124 23 84 185"/></g>
+<g class="vd-circuit" stroke-width="3.5" stroke-dasharray="5 7"><path d="M17 36H45L64 17H87M123 191h23l19-19h25"/><circle cx="17" cy="36" r="3" fill="currentColor" stroke="none"/><circle cx="190" cy="172" r="3" fill="currentColor" stroke="none"/></g>
+<g class="vd-accent" stroke-width="4"><g class="vd-loop"><path d="M96 104h17"/></g></g>
+</svg>

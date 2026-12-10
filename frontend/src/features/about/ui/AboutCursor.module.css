@@ -1,0 +1,62 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  width: 29px;
+  height: 29px;
+  margin: -14.5px 0 0 -14.5px;
+  border: 1.5px solid #f1efe8;
+  box-shadow: 0 0 0 1px rgba(15, 19, 34, 0.45);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  transition: width 0.25s ease, height 0.25s ease, margin 0.25s ease,
+    background-color 0.25s ease, border-color 0.25s ease, opacity 0.2s ease,
+    box-shadow 0.25s ease;
+  display: grid;
+  place-items: center;
+  will-change: transform;
+}
+
+.visible {
+  opacity: 1;
+}
+
+.drag {
+  width: 114px;
+  height: 114px;
+  margin: -57px 0 0 -57px;
+  border: 0;
+  box-shadow: none;
+  background: #0f1322;
+  color: #f1efe8;
+}
+
+.dragLabel {
+  font-family: var(--font-mono, var(--font-heading));
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+  text-align: center;
+  transform: rotate(-45deg);
+}
+
+:global(html.about-custom-cursor),
+:global(html.about-custom-cursor body),
+:global(html.about-custom-cursor body *) {
+  cursor: none !important;
+}
+
+@media (hover: none), (any-pointer: coarse) {
+  .cursor {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    display: none;
+  }
+}

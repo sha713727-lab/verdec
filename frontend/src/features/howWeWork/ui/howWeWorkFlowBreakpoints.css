@@ -1,0 +1,184 @@
+/* Responsive overrides for [data-ww-flow] — pairs with HowWeWorkFlowSection.module.css */
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  [data-ww-flow] {
+    --ww-rail-gap: 96px;
+  }
+
+  [data-ww-flow] [data-ww-feature-card] {
+    min-height: 420px;
+  }
+
+  [data-ww-flow] [data-ww-step-card] {
+    padding: 24px;
+  }
+
+  [data-ww-flow] [data-ww-sticky-title] {
+    font-size: 36px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  [data-ww-flow] {
+    --ww-gutter: 24px;
+  }
+
+  [data-ww-flow] [data-ww-title] {
+    font-size: 36px;
+    line-height: 40px;
+  }
+
+  [data-ww-flow] [data-ww-feature-grid] {
+    gap: 16px;
+  }
+
+  [data-ww-flow] [data-ww-feature-card] {
+    min-height: 0;
+    border-radius: 24px;
+  }
+
+  [data-ww-flow] [data-ww-feature-copy] {
+    padding: 24px 16px 0;
+  }
+
+  [data-ww-flow] [data-ww-feature-copy] h3 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  [data-ww-flow] [data-ww-feature-copy] p {
+    font-size: 15px;
+    line-height: 21px;
+  }
+
+  [data-ww-flow] [data-ww-merge-space] {
+    height: 168px;
+  }
+}
+
+@media (max-width: 1023px) {
+  [data-ww-flow] [data-ww-process] {
+    display: block;
+    padding-left: 48px;
+  }
+
+  [data-ww-flow] [data-ww-sticky] {
+    position: static;
+    margin-bottom: 32px;
+  }
+
+  [data-ww-flow] [data-ww-sticky-title] {
+    font-size: 32px;
+  }
+
+  [data-ww-flow] [data-ww-cta] {
+    margin-top: 24px;
+  }
+
+  [data-ww-flow] [data-ww-step-list] {
+    gap: 20px;
+  }
+
+  [data-ww-flow] [data-ww-marker] {
+    left: -31px;
+    width: 30px;
+    height: 30px;
+  }
+
+  [data-ww-flow] [data-ww-step-card] {
+    min-height: 0;
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  [data-ww-flow] [data-ww-step-art] {
+    max-width: 210px;
+  }
+
+  [data-ww-flow] [data-ww-step-card] h3 {
+    font-size: 22px;
+    line-height: 27px;
+  }
+
+  [data-ww-flow] [data-ww-step-card] p {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  [data-ww-flow] [data-ww-ribbon] path {
+    stroke-width: 4;
+  }
+}
+
+@media (max-width: 767px) {
+  [data-ww-flow] {
+    --ww-gutter: 20px;
+    padding-block: 56px 80px;
+  }
+
+  [data-ww-flow] [data-ww-title] {
+    font-size: 30px;
+    line-height: 34px;
+  }
+
+  [data-ww-flow] [data-ww-title] br {
+    display: none;
+  }
+
+  [data-ww-flow] [data-ww-feature-grid] {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-auto-rows: auto;
+  }
+
+  [data-ww-flow] [data-ww-feature-card] {
+    min-height: 0;
+    padding: 6px 6px 26px;
+    border-radius: 24px;
+  }
+
+  [data-ww-flow] [data-ww-feature-art] {
+    border-radius: 18px 18px 0 0;
+  }
+
+  [data-ww-flow] [data-ww-feature-copy] {
+    padding: 22px 14px 0;
+  }
+
+  [data-ww-flow] [data-ww-feature-copy] h3 {
+    font-size: 24px;
+    line-height: 29px;
+  }
+
+  [data-ww-flow] [data-ww-feature-copy] p {
+    font-size: 15px;
+    line-height: 21px;
+  }
+
+  [data-ww-flow] [data-ww-branch-space] {
+    height: 105px;
+  }
+
+  [data-ww-flow] [data-ww-merge-space] {
+    height: 112px;
+  }
+
+  [data-ww-flow] [data-ww-sticky-title] {
+    font-size: 28px;
+  }
+
+  [data-ww-flow] [data-ww-sticky-title] br {
+    display: none;
+  }
+
+  [data-ww-flow] [data-ww-cta] {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 359px) {
+  [data-ww-flow] {
+    --ww-gutter: 16px;
+  }
+}
+

@@ -1,0 +1,950 @@
+{
+  "before": [
+    {
+      "tag": "A",
+      "classes": "_4nY56G_card",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "background-color 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+      "rect": {
+        "x": 43.078125,
+        "y": 230.453125,
+        "width": 289.453125,
+        "height": 368,
+        "top": 230.453125,
+        "right": 332.53125,
+        "bottom": 598.453125,
+        "left": 43.078125
+      }
+    },
+    {
+      "tag": "LI",
+      "classes": "_4nY56G_item",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 43.078125,
+        "y": 230.453125,
+        "width": 289.453125,
+        "height": 368,
+        "top": 230.453125,
+        "right": 332.53125,
+        "bottom": 598.453125,
+        "left": 43.078125
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "_4nY56G_art",
+      "transform": "none",
+      "opacity": "0.3",
+      "transition": "opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+      "rect": {
+        "x": 132.625,
+        "y": 391.546875,
+        "width": 209.90625,
+        "height": 209.90625,
+        "top": 391.546875,
+        "right": 342.53125,
+        "bottom": 601.453125,
+        "left": 132.625
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 132.625,
+        "y": 391.546875,
+        "width": 209.90625,
+        "height": 209.90625,
+        "top": 391.546875,
+        "right": 342.53125,
+        "bottom": 601.453125,
+        "left": 132.625
+      }
+    },
+    {
+      "tag": "svg",
+      "classes": "[object SVGAnimatedString]",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 132.625,
+        "y": 391.546875,
+        "width": 209.90625,
+        "height": 209.90625,
+        "top": 391.546875,
+        "right": 342.53125,
+        "bottom": 601.453125,
+        "left": 132.625
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "_4nY56G_bottom",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 71.078125,
+        "y": 550.15625,
+        "width": 233.453125,
+        "height": 20.296875,
+        "top": 550.15625,
+        "right": 304.53125,
+        "bottom": 570.453125,
+        "left": 71.078125
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "_4nY56G_description",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 71.078125,
+        "y": 550.15625,
+        "width": 163.984375,
+        "height": 20.296875,
+        "top": 550.15625,
+        "right": 235.0625,
+        "bottom": 570.453125,
+        "left": 71.078125
+      }
+    },
+    {
+      "tag": "SPAN",
+      "classes": "_4nY56G_arrow",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "transform 0.36s cubic-bezier(0.22, 1, 0.36, 1)",
+      "rect": {
+        "x": 288.53125,
+        "y": 552.296875,
+        "width": 16,
+        "height": 16,
+        "top": 552.296875,
+        "right": 304.53125,
+        "bottom": 568.296875,
+        "left": 288.53125
+      }
+    },
+    {
+      "tag": "svg",
+      "classes": "[object SVGAnimatedString]",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 288.53125,
+        "y": 552.296875,
+        "width": 16,
+        "height": 16,
+        "top": 552.296875,
+        "right": 304.53125,
+        "bottom": 568.296875,
+        "left": 288.53125
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "_4nY56G_card",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "background-color 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "LI",
+          "classes": "_4nY56G_item",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_art",
+          "transform": "none",
+          "opacity": "0.3",
+          "transition": "opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_bottom",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 233.453125,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 304.53125,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_description",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 163.984375,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 235.0625,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_arrow",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 288.53125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 304.53125,
+            "bottom": 568.296875,
+            "left": 288.53125
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 288.53125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 304.53125,
+            "bottom": 568.296875,
+            "left": 288.53125
+          }
+        }
+      ]
+    },
+    {
+      "ms": 101,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "_4nY56G_card",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "background-color 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "LI",
+          "classes": "_4nY56G_item",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_art",
+          "transform": "none",
+          "opacity": "0.523314",
+          "transition": "opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_bottom",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 233.453125,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 304.53125,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_description",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 163.984375,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 235.0625,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_arrow",
+          "transform": "matrix(1, 0, 0, 1, 4.29037, 0)",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 292.82159423828125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 308.82159423828125,
+            "bottom": 568.296875,
+            "left": 292.82159423828125
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 292.82159423828125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 308.82159423828125,
+            "bottom": 568.296875,
+            "left": 292.82159423828125
+          }
+        }
+      ]
+    },
+    {
+      "ms": 208,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "_4nY56G_card",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "background-color 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "LI",
+          "classes": "_4nY56G_item",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_art",
+          "transform": "none",
+          "opacity": "0.548126",
+          "transition": "opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_bottom",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 233.453125,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 304.53125,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_description",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 163.984375,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 235.0625,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_arrow",
+          "transform": "matrix(1, 0, 0, 1, 4.91994, 0)",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 293.451171875,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 309.451171875,
+            "bottom": 568.296875,
+            "left": 293.451171875
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 293.451171875,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 309.451171875,
+            "bottom": 568.296875,
+            "left": 293.451171875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 410,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "_4nY56G_card",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "background-color 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "LI",
+          "classes": "_4nY56G_item",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_art",
+          "transform": "none",
+          "opacity": "0.55",
+          "transition": "opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_bottom",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 233.453125,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 304.53125,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_description",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 163.984375,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 235.0625,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_arrow",
+          "transform": "matrix(1, 0, 0, 1, 5, 0)",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 293.53125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 309.53125,
+            "bottom": 568.296875,
+            "left": 293.53125
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 293.53125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 309.53125,
+            "bottom": 568.296875,
+            "left": 293.53125
+          }
+        }
+      ]
+    },
+    {
+      "ms": 815,
+      "state": [
+        {
+          "tag": "A",
+          "classes": "_4nY56G_card",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "background-color 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "LI",
+          "classes": "_4nY56G_item",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 43.078125,
+            "y": 230.453125,
+            "width": 289.453125,
+            "height": 368,
+            "top": 230.453125,
+            "right": 332.53125,
+            "bottom": 598.453125,
+            "left": 43.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_art",
+          "transform": "none",
+          "opacity": "0.55",
+          "transition": "opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), color 0.26s",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 132.625,
+            "y": 391.546875,
+            "width": 209.90625,
+            "height": 209.90625,
+            "top": 391.546875,
+            "right": 342.53125,
+            "bottom": 601.453125,
+            "left": 132.625
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_bottom",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 233.453125,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 304.53125,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_description",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 71.078125,
+            "y": 550.15625,
+            "width": 163.984375,
+            "height": 20.296875,
+            "top": 550.15625,
+            "right": 235.0625,
+            "bottom": 570.453125,
+            "left": 71.078125
+          }
+        },
+        {
+          "tag": "SPAN",
+          "classes": "_4nY56G_arrow",
+          "transform": "matrix(1, 0, 0, 1, 5, 0)",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 293.53125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 309.53125,
+            "bottom": 568.296875,
+            "left": 293.53125
+          }
+        },
+        {
+          "tag": "svg",
+          "classes": "[object SVGAnimatedString]",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 293.53125,
+            "y": 552.296875,
+            "width": 16,
+            "height": 16,
+            "top": 552.296875,
+            "right": 309.53125,
+            "bottom": 568.296875,
+            "left": 293.53125
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Flight booking\nFlight reservation services"
+}

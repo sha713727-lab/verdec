@@ -1,0 +1,456 @@
+{
+  "routes": [
+    {
+      "slug": "truck-dispatch",
+      "viewport": "1440x900",
+      "geom": {
+        "hero": {
+          "w": 1440,
+          "h": 900,
+          "top": 0
+        },
+        "intro": {
+          "w": 1440,
+          "h": 459,
+          "top": 900
+        },
+        "editorial-intro": {
+          "w": 1440,
+          "h": 1241,
+          "top": 1359
+        },
+        "capabilities": {
+          "w": 1440,
+          "h": 1573,
+          "top": 2600
+        },
+        "story-one": {
+          "w": 1440,
+          "h": 1471,
+          "top": 4173
+        },
+        "story-two": {
+          "w": 1440,
+          "h": 1471,
+          "top": 5644
+        },
+        "outcome": {
+          "w": 1440,
+          "h": 648,
+          "top": 7115
+        },
+        "enquiry": {
+          "w": 1440,
+          "h": 396,
+          "top": 7763
+        }
+      },
+      "shellW": 1231,
+      "viewportW": 1440,
+      "b01": {
+        "w": 492,
+        "h": 657,
+        "ratio": 0.75
+      },
+      "b02": {
+        "w": 616,
+        "h": 462,
+        "ratio": 1.333
+      },
+      "b03": {
+        "w": 295,
+        "h": 222,
+        "ratio": 1.333
+      },
+      "carousel": {
+        "w": 1061,
+        "h": 597,
+        "ratio": 1.778
+      },
+      "related": [
+        "/services/finance-accounting",
+        "/services/technology-services"
+      ],
+      "hasFlightText": false
+    },
+    {
+      "slug": "truck-dispatch",
+      "viewport": "390x844",
+      "geom": {
+        "hero": {
+          "w": 390,
+          "h": 844,
+          "top": 0
+        },
+        "intro": {
+          "w": 390,
+          "h": 403,
+          "top": 844
+        },
+        "editorial-intro": {
+          "w": 390,
+          "h": 1245,
+          "top": 1247
+        },
+        "capabilities": {
+          "w": 390,
+          "h": 713,
+          "top": 2492
+        },
+        "story-one": {
+          "w": 390,
+          "h": 1171,
+          "top": 3205
+        },
+        "story-two": {
+          "w": 390,
+          "h": 1171,
+          "top": 4376
+        },
+        "outcome": {
+          "w": 390,
+          "h": 608,
+          "top": 5547
+        },
+        "enquiry": {
+          "w": 390,
+          "h": 315,
+          "top": 6155
+        }
+      },
+      "shellW": 333,
+      "viewportW": 390,
+      "b01": {
+        "w": 333,
+        "h": 445,
+        "ratio": 0.75
+      },
+      "b02": {
+        "w": 333,
+        "h": 250,
+        "ratio": 1.333
+      },
+      "b03": {
+        "w": 240,
+        "h": 180,
+        "ratio": 1.333
+      },
+      "carousel": {
+        "w": 343,
+        "h": 193,
+        "ratio": 1.778
+      },
+      "related": [
+        "/services/finance-accounting",
+        "/services/technology-services"
+      ],
+      "hasFlightText": false
+    },
+    {
+      "slug": "finance-accounting",
+      "viewport": "1440x900",
+      "geom": {
+        "hero": {
+          "w": 1440,
+          "h": 900,
+          "top": 0
+        },
+        "intro": {
+          "w": 1440,
+          "h": 459,
+          "top": 900
+        },
+        "editorial-intro": {
+          "w": 1440,
+          "h": 1241,
+          "top": 1359
+        },
+        "capabilities": {
+          "w": 1440,
+          "h": 1573,
+          "top": 2600
+        },
+        "story-one": {
+          "w": 1440,
+          "h": 1471,
+          "top": 4173
+        },
+        "story-two": {
+          "w": 1440,
+          "h": 1471,
+          "top": 5644
+        },
+        "outcome": {
+          "w": 1440,
+          "h": 648,
+          "top": 7115
+        },
+        "enquiry": {
+          "w": 1440,
+          "h": 396,
+          "top": 7763
+        }
+      },
+      "shellW": 1231,
+      "viewportW": 1440,
+      "b01": {
+        "w": 492,
+        "h": 657,
+        "ratio": 0.75
+      },
+      "b02": {
+        "w": 616,
+        "h": 462,
+        "ratio": 1.333
+      },
+      "b03": {
+        "w": 295,
+        "h": 222,
+        "ratio": 1.333
+      },
+      "carousel": {
+        "w": 1061,
+        "h": 597,
+        "ratio": 1.778
+      },
+      "related": [
+        "/services/truck-dispatch",
+        "/services/technology-services"
+      ],
+      "hasFlightText": false
+    },
+    {
+      "slug": "finance-accounting",
+      "viewport": "390x844",
+      "geom": {
+        "hero": {
+          "w": 390,
+          "h": 844,
+          "top": 0
+        },
+        "intro": {
+          "w": 390,
+          "h": 371,
+          "top": 844
+        },
+        "editorial-intro": {
+          "w": 390,
+          "h": 1245,
+          "top": 1215
+        },
+        "capabilities": {
+          "w": 390,
+          "h": 713,
+          "top": 2460
+        },
+        "story-one": {
+          "w": 390,
+          "h": 1171,
+          "top": 3172
+        },
+        "story-two": {
+          "w": 390,
+          "h": 1171,
+          "top": 4344
+        },
+        "outcome": {
+          "w": 390,
+          "h": 608,
+          "top": 5515
+        },
+        "enquiry": {
+          "w": 390,
+          "h": 315,
+          "top": 6122
+        }
+      },
+      "shellW": 333,
+      "viewportW": 390,
+      "b01": {
+        "w": 333,
+        "h": 445,
+        "ratio": 0.75
+      },
+      "b02": {
+        "w": 333,
+        "h": 250,
+        "ratio": 1.333
+      },
+      "b03": {
+        "w": 240,
+        "h": 180,
+        "ratio": 1.333
+      },
+      "carousel": {
+        "w": 343,
+        "h": 193,
+        "ratio": 1.778
+      },
+      "related": [
+        "/services/truck-dispatch",
+        "/services/technology-services"
+      ],
+      "hasFlightText": false
+    },
+    {
+      "slug": "technology-services",
+      "viewport": "1440x900",
+      "geom": {
+        "hero": {
+          "w": 1440,
+          "h": 900,
+          "top": 0
+        },
+        "intro": {
+          "w": 1440,
+          "h": 459,
+          "top": 900
+        },
+        "editorial-intro": {
+          "w": 1440,
+          "h": 1241,
+          "top": 1359
+        },
+        "capabilities": {
+          "w": 1440,
+          "h": 1573,
+          "top": 2600
+        },
+        "story-one": {
+          "w": 1440,
+          "h": 1471,
+          "top": 4173
+        },
+        "story-two": {
+          "w": 1440,
+          "h": 1471,
+          "top": 5644
+        },
+        "outcome": {
+          "w": 1440,
+          "h": 648,
+          "top": 7115
+        },
+        "enquiry": {
+          "w": 1440,
+          "h": 396,
+          "top": 7763
+        }
+      },
+      "shellW": 1231,
+      "viewportW": 1440,
+      "b01": {
+        "w": 492,
+        "h": 657,
+        "ratio": 0.75
+      },
+      "b02": {
+        "w": 616,
+        "h": 462,
+        "ratio": 1.333
+      },
+      "b03": {
+        "w": 295,
+        "h": 222,
+        "ratio": 1.333
+      },
+      "carousel": {
+        "w": 1061,
+        "h": 597,
+        "ratio": 1.778
+      },
+      "related": [
+        "/services/truck-dispatch",
+        "/services/finance-accounting"
+      ],
+      "hasFlightText": false
+    },
+    {
+      "slug": "technology-services",
+      "viewport": "390x844",
+      "geom": {
+        "hero": {
+          "w": 390,
+          "h": 844,
+          "top": 0
+        },
+        "intro": {
+          "w": 390,
+          "h": 371,
+          "top": 844
+        },
+        "editorial-intro": {
+          "w": 390,
+          "h": 1245,
+          "top": 1215
+        },
+        "capabilities": {
+          "w": 390,
+          "h": 689,
+          "top": 2460
+        },
+        "story-one": {
+          "w": 390,
+          "h": 1171,
+          "top": 3148
+        },
+        "story-two": {
+          "w": 390,
+          "h": 1171,
+          "top": 4320
+        },
+        "outcome": {
+          "w": 390,
+          "h": 608,
+          "top": 5491
+        },
+        "enquiry": {
+          "w": 390,
+          "h": 291,
+          "top": 6098
+        }
+      },
+      "shellW": 333,
+      "viewportW": 390,
+      "b01": {
+        "w": 333,
+        "h": 445,
+        "ratio": 0.75
+      },
+      "b02": {
+        "w": 333,
+        "h": 250,
+        "ratio": 1.333
+      },
+      "b03": {
+        "w": 240,
+        "h": 180,
+        "ratio": 1.333
+      },
+      "carousel": {
+        "w": 343,
+        "h": 193,
+        "ratio": 1.778
+      },
+      "related": [
+        "/services/truck-dispatch",
+        "/services/finance-accounting"
+      ],
+      "hasFlightText": false
+    }
+  ],
+  "flight404": {
+    "status": 200,
+    "url": "http://localhost:3000/services/flight-booking"
+  },
+  "errors": [],
+  "listingHrefs": [
+    "/services/truck-dispatch",
+    "/services/finance-accounting",
+    "/services/technology-services"
+  ],
+  "reducedMotion": {
+    "revealVisible": true,
+    "carouselPresent": true
+  }
+}

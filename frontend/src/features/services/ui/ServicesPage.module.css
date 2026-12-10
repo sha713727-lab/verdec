@@ -1,0 +1,6 @@
+.page {
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 60svh;
+  padding-block-start: max(5.5rem, 86px);
+}

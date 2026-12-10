@@ -1,0 +1,9 @@
+.page {
+  --work-lime: #b4de2c;
+  --work-depth: #27346b;
+  --work-ink: #0f1322;
+  --work-paper: #f8f6f0;
+  --work-message-ink: #191a1e;
+  --work-muted: #6d6a60;
+  background: var(--paper);
+}

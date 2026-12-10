@@ -1,0 +1,65 @@
+.chart {
+  --growth-accent: #9cc41c;
+  --growth-grid: #d7d3c7;
+  --growth-fill-flat: #e6e9ce;
+  --growth-marker-fill: #f8f6f0;
+  --growth-muted: #77756b;
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.grid {
+  stroke: var(--growth-grid);
+  stroke-width: 2;
+}
+
+.area {
+  fill: var(--growth-fill-flat);
+}
+
+.line {
+  fill: none;
+  stroke: var(--growth-accent);
+  stroke-width: 5;
+  stroke-linecap: butt;
+  stroke-linejoin: round;
+}
+
+.point {
+  fill: var(--growth-marker-fill);
+  stroke: var(--growth-accent);
+  stroke-width: 4;
+}
+
+.end {
+  fill: var(--growth-accent);
+  stroke: none;
+}
+
+.labels {
+  fill: var(--growth-muted);
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 767px) {
+  .grid {
+    stroke-width: 1;
+  }
+
+  .line {
+    stroke-width: 2.5;
+  }
+
+  .point {
+    stroke-width: 1.5;
+  }
+
+  .labels {
+    font-size: 11px;
+  }
+}

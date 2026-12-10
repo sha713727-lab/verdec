@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="vd-art vd-art--flight" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--flight .vd-plane,.vd-art--flight .vd-slash,.vd-art--flight .vd-wheel{transform-box:fill-box;transform-origin:center}
+.vd-art--flight .vd-plane{transform:translate(0,0);transition:transform 640ms cubic-bezier(.22,1,.36,1)}
+.vd-art--flight .vd-trail{opacity:.48;stroke-dashoffset:0;transition:opacity 740ms cubic-bezier(.22,1,.36,1),stroke-dashoffset 740ms cubic-bezier(.22,1,.36,1)}
+.vd-art--flight .vd-accent{opacity:0;transition:opacity 320ms cubic-bezier(.22,1,.36,1)}
+.vd-art--flight .vd-loop{animation:vd-flight-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-flight-signal{0%{transform:translate(6px,-6px);opacity:.15} 45%{opacity:1} 100%{transform:translate(-12px,12px);opacity:.15}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--flight:hover .vd-plane,.service-card:hover .vd-art--flight .vd-plane{transform:translate(9px,-15px) rotate(-6deg);}
+.vd-art--flight:hover .vd-trail,.service-card:hover .vd-art--flight .vd-trail{opacity:1;stroke-dashoffset:-24;}
+.vd-art--flight:hover .vd-accent,.service-card:hover .vd-art--flight .vd-accent{opacity:1;}
+.vd-art--flight:hover .vd-loop,.service-card:hover .vd-art--flight .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+.service-card:focus-visible .vd-art--flight .vd-plane{transform:translate(9px,-15px) rotate(-6deg);}
+.service-card:focus-visible .vd-art--flight .vd-trail{opacity:1;stroke-dashoffset:-24;}
+.service-card:focus-visible .vd-art--flight .vd-accent{opacity:1;}
+.service-card:focus-visible .vd-art--flight .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--flight *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-trail" stroke-width="3.5" stroke-dasharray="6 9"><path d="M13 190 C28 144 64 151 84 119"/></g>
+<g class="vd-plane"><path d="M24 93 81 77 101 22Q106 9 113 18L128 77 184 93V107L129 101 123 156 145 172V184L108 174 71 184V172L92 156 86 101 24 107Z" transform="rotate(38 104 104)"/><path d="M132 51l-11 14" stroke-width="4"/></g>
+<g class="vd-accent" stroke-width="4"><g class="vd-loop"><path d="M30 117l-13 14M47 133l-18 19M61 153l-13 14"/></g></g>
+</svg>

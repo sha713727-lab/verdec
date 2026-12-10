@@ -1,0 +1,112 @@
+[
+  {
+    "service": "flight-booking",
+    "role": "hero",
+    "src": "/vordec-services/flight-booking/hero.webp",
+    "width": 1672,
+    "height": 941,
+    "alt": "Airport traveller seated beside terminal windows, with aircraft outside",
+    "position": "68% 50%",
+    "sha256": "e45191e9e6218b21f87fd731263bbc3a8124ea473baa1caeec7e790c9698306b"
+  },
+  {
+    "service": "flight-booking",
+    "role": "overview",
+    "src": "/vordec-services/flight-booking/overview.webp",
+    "width": 826,
+    "height": 458,
+    "alt": "Traveller standing with luggage in an airport terminal",
+    "position": "35% 50%",
+    "sha256": "8fa6a0b96880659b3673b60df68807fdd1eb88a5a9263fa05e006ec572a3ed34"
+  },
+  {
+    "service": "flight-booking",
+    "role": "story",
+    "src": "/vordec-services/flight-booking/story.webp",
+    "width": 826,
+    "height": 458,
+    "alt": "Airport passenger and aircraft at the gate",
+    "position": "55% 50%",
+    "sha256": "af4df3583c37888aa1abb2a6d264309666a137d69cbe3f44947bd896ca88d3bc"
+  },
+  {
+    "service": "truck-dispatch",
+    "role": "hero",
+    "src": "/vordec-services/truck-dispatch/hero.webp",
+    "width": 1672,
+    "height": 941,
+    "alt": "White semi-truck travelling along a highway near a logistics warehouse",
+    "position": "64% 50%",
+    "sha256": "bbe1386637c7098c49b0e223ec09f85c11519f3b5f64c50097cfbfe029a1a419"
+  },
+  {
+    "service": "truck-dispatch",
+    "role": "overview",
+    "src": "/vordec-services/truck-dispatch/overview.webp",
+    "width": 826,
+    "height": 458,
+    "alt": "Freight truck on an open highway",
+    "position": "62% 50%",
+    "sha256": "85f2c79da252739004da07d58ad48311aaf2e77211c38a7773381c653433fc3b"
+  },
+  {
+    "service": "truck-dispatch",
+    "role": "story",
+    "src": "/vordec-services/truck-dispatch/story.webp",
+    "width": 826,
+    "height": 458,
+    "alt": "Commercial truck approaching on a curved highway",
+    "position": "63% 50%",
+    "sha256": "f6069d4a44b482d77ba832573d8c92773f669e207d122fadb0b54deec0a2bbba"
+  },
+  {
+    "service": "web-hosting",
+    "role": "hero",
+    "src": "/vordec-services/web-hosting/hero.webp",
+    "width": 1672,
+    "height": 941,
+    "alt": "Modern data centre corridor with server racks and blue status lights",
+    "position": "75% 50%",
+    "sha256": "fb43ebfa9e9c6f1357730b38cc9ce7544a74ca175e6cb5a195e600477eb80ade"
+  },
+  {
+    "service": "web-hosting",
+    "role": "overview",
+    "src": "/vordec-services/web-hosting/overview.webp",
+    "width": 826,
+    "height": 459,
+    "alt": "Server racks lining a data centre aisle",
+    "position": "50% 50%",
+    "sha256": "933443367f189fcb7e19e08488819fe3259556c161d079beb2dbbc2820853381"
+  },
+  {
+    "service": "web-hosting",
+    "role": "story",
+    "src": "/vordec-services/web-hosting/story.webp",
+    "width": 826,
+    "height": 459,
+    "alt": "Network equipment in a server corridor",
+    "position": "50% 50%",
+    "sha256": "ee73d9a5a4bb95cb1cd3f331b7cf9765e651a49ec6b7bc6b1184f7a22ab5b210"
+  },
+  {
+    "service": "technology-services",
+    "role": "hero",
+    "src": "/vordec-services/technology-services/hero.webp",
+    "width": 826,
+    "height": 459,
+    "alt": "Software team collaborating at computers in a modern office",
+    "position": "65% 50%",
+    "sha256": "9e612722bafc2400cf1ff0e452226e81a92c9fd3e53ee87374cf7c71696609b3"
+  },
+  {
+    "service": "technology-services",
+    "role": "story",
+    "src": "/vordec-services/technology-services/story.webp",
+    "width": 826,
+    "height": 459,
+    "alt": "Software engineering team working in a naturally lit studio",
+    "position": "60% 50%",
+    "sha256": "22bbdb7000578112ebaf2de324b518782bb72f463cec88f9a64add2e03fa2cf9"
+  }
+]

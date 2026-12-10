@@ -1,0 +1,149 @@
+.tile {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--w) * var(--u));
+  height: calc(var(--h) * var(--u));
+  z-index: var(--z);
+  /* Centers are applied in JS as translate3d(cx-w/2, cy-h/2); no % translate. */
+  transform-origin: 50% 50%;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  transition: none;
+  opacity: 1;
+  pointer-events: none;
+  cursor: default;
+}
+
+.face {
+  box-sizing: border-box;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: calc(8 * var(--u)) calc(43 * var(--u)) calc(7 * var(--u))
+    calc(14 * var(--u));
+  background: var(--work-paper);
+  color: #191a1e;
+  border-radius: calc(18 * var(--u));
+  box-shadow:
+    0 calc(4 * var(--u)) calc(10 * var(--u)) rgb(15 19 34 / 0.15),
+    0 var(--u) calc(3 * var(--u)) rgb(15 19 34 / 0.07);
+  font-family: var(--work-body);
+  font-size: calc(16 * var(--u));
+  font-weight: 450;
+  line-height: calc(19 * var(--u));
+  opacity: 1;
+  transition: none;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.face::after {
+  content: "";
+  position: absolute;
+  bottom: calc(-5 * var(--u));
+  left: calc(2 * var(--u));
+  width: calc(13 * var(--u));
+  height: calc(12 * var(--u));
+  background: var(--work-paper);
+  clip-path: polygon(15% 0, 100% 0, 0 100%, 28% 55%);
+  pointer-events: auto;
+}
+
+.tile[data-type="S"] .message {
+  white-space: nowrap;
+}
+
+.tile[data-type="Q"] .face {
+  border-radius: calc(13 * var(--u));
+  padding: calc(7 * var(--u)) calc(12 * var(--u)) calc(14 * var(--u));
+  font-size: calc(15 * var(--u));
+  line-height: calc(18 * var(--u));
+}
+
+.sender {
+  display: block;
+  padding-left: calc(6 * var(--u));
+  border-left: calc(2 * var(--u)) solid currentColor;
+  color: var(--work-accent);
+  font-size: calc(13 * var(--u));
+  line-height: calc(17 * var(--u));
+}
+
+.message {
+  white-space: pre-line;
+}
+
+.time {
+  position: absolute;
+  right: calc(9 * var(--u));
+  bottom: calc(6 * var(--u));
+  color: var(--work-muted);
+  font: 400 calc(10 * var(--u)) / 1 var(--work-mono);
+}
+
+.tile[data-state="erased"] {
+  opacity: 0;
+}
+
+.tile[data-state="erasing"] .face,
+.tile[data-state="erasing"] .face::after,
+.tile[data-state="erased"] .face,
+.tile[data-state="erased"] .face::after,
+.tile[data-state="restoring"] .face,
+.tile[data-state="restoring"] .face::after {
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  .tile {
+    left: 0;
+    top: 0;
+    width: calc(var(--w) * 0.58px);
+    height: calc(var(--h) * 0.58px);
+  }
+
+  .face {
+    padding: calc(8 * 0.58px) calc(43 * 0.58px) calc(7 * 0.58px)
+      calc(14 * 0.58px);
+    border-radius: calc(18 * 0.58px);
+    font-size: calc(16 * 0.58px);
+    line-height: calc(19 * 0.58px);
+    box-shadow:
+      0 calc(4 * 0.58px) calc(10 * 0.58px) rgb(15 19 34 / 0.15),
+      0 calc(1 * 0.58px) calc(3 * 0.58px) rgb(15 19 34 / 0.07);
+  }
+
+  .face::after {
+    bottom: calc(-5 * 0.58px);
+    left: calc(2 * 0.58px);
+    width: calc(13 * 0.58px);
+    height: calc(12 * 0.58px);
+  }
+
+  .tile[data-type="Q"] .face {
+    border-radius: calc(13 * 0.58px);
+    padding: calc(7 * 0.58px) calc(12 * 0.58px) calc(14 * 0.58px);
+    font-size: calc(15 * 0.58px);
+    line-height: calc(18 * 0.58px);
+  }
+
+  .sender {
+    padding-left: calc(6 * 0.58px);
+    border-left-width: calc(2 * 0.58px);
+    font-size: calc(13 * 0.58px);
+    line-height: calc(17 * 0.58px);
+  }
+
+  .time {
+    right: calc(9 * 0.58px);
+    bottom: calc(6 * 0.58px);
+    font-size: calc(10 * 0.58px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    display: none;
+  }
+}

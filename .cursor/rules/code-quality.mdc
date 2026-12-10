@@ -1,0 +1,14 @@
+---
+description: File size ceiling, naming conventions, and KISS/SOLID coding standards
+alwaysApply: true
+---
+
+# Code quality
+
+- Every human-maintained code file: at most **300 lines** (including blanks/comments). ESLint `max-lines` error. Split by responsibility, not `Part1`/`Part2`.
+- Naming: camelCase vars/functions; PascalCase components/types/files; hooks `use` + PascalCase; feature folders camelCase; URL segments kebab-case; keep Next.js special file names exact.
+- Booleans: `is`/`has`/`can`/`should`. Handlers: `handle*`. Callback props: `on*`. Prefer named exports except where Next.js requires default.
+- Avoid vague module names (`utils`, `helpers`, `common`, `manager`, `data`).
+- No unused exports/imports/params/assets/packages or commented-out code. Treat input as `unknown` until validated. Avoid `any`, unsafe assertions, and broad suppressions.
+- KISS/YAGNI: no speculative services, DI containers, generic repositories, or pass-through wrappers. Patterns only when the problem needs them.
+- Default to Server Components. `'use client'` at the smallest interactive boundary. Keep render pure; effects sync external systems only.

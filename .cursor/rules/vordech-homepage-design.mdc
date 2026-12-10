@@ -1,0 +1,15 @@
+---
+description: VORDECH homepage fidelity — locked tokens, sections, project fonts, and motion
+alwaysApply: true
+---
+
+# VORDECH homepage design
+
+Canonical specs: `rules/VORDECH_STRICT_DESIGN.md` and `rules/fonts/`.
+
+- **Fonts (project-supplied only):** Panton body, Utendo headings, Astonpoliz display/H1, Big Noodle Titling mono/labels, Lemontea wordmark, Champagne accent/italic lines, Aliens/Eight One available. Self-host via `next/font/local`. Do not load Google fonts.
+- **Colors:** Navy scenes `#0f1322`; paper middle `#f0eee7`; lime signal `#9cc41c`.
+- **Order:** Hero/conversation → gauge → metrics → process → enquiry → four department cards → status → FAQ → closing CTA → asymmetrical footer.
+- **Motion:** GSAP ScrollTrigger + ScrollSmoother (`smooth: 1.15`); five pins on fine pointer; sticky on coarse; skip under `prefers-reduced-motion` with fully readable content.
+- **Honesty:** Charts/gauge/bars are illustrative only. No invented claims or non-functional locale toggles.
+- **No:** photo/video hero, globe, marquee, testimonials, pricing, glow cursor, or hotlinked reference assets.

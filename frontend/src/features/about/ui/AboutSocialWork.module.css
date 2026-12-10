@@ -1,0 +1,218 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  background: var(--about-dark, #0f1322);
+  color: var(--about-on-dark, #f1efe8);
+  padding-block: clamp(96px, 10vw, 150px) clamp(96px, 10vw, 140px);
+}
+
+.glow {
+  position: absolute;
+  left: -10%;
+  top: 0;
+  width: min(70vw, 700px);
+  height: min(70vw, 700px);
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--about-accent, #9cc41c) 28%, transparent),
+    transparent 68%
+  );
+  pointer-events: none;
+}
+
+.rings {
+  position: absolute;
+  right: 4%;
+  top: 28%;
+  width: min(40vw, 420px);
+  color: var(--about-accent, #9cc41c);
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.socialRow {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1600px);
+  margin-inline: auto;
+  padding-inline: var(--about-editorial-inset, clamp(24px, 5.6vw, 112px));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: clamp(72px, 8vw, 105px);
+}
+
+.socialHeading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 2.4vw, 35px);
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+  max-width: 14ch;
+}
+
+.statsWindow {
+  overflow: hidden;
+  width: 100%;
+  margin-bottom: clamp(72px, 8vw, 120px);
+}
+
+.statsTrack {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.statsSet {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: flex-start;
+}
+
+.stat {
+  min-width: clamp(280px, 24vw, 350px);
+  padding-inline: clamp(48px, 4.5vw, 72px);
+  border-right: 1px solid rgba(241, 239, 232, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.statLabel {
+  align-self: flex-start;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+  padding: 6px 14px;
+  min-height: 25px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  background: var(--about-accent, #9cc41c);
+  color: #ffffff;
+  transform: rotate(-6deg);
+  transform-origin: left center;
+}
+
+.statValue {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 4.5vw, 66px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.statsControls {
+  width: min(100%, 1600px);
+  margin: -48px auto 48px;
+  padding-inline: var(--about-editorial-inset, clamp(24px, 5.6vw, 112px));
+}
+
+.pause {
+  border: 0;
+  background: transparent;
+  color: color-mix(in srgb, var(--about-on-dark, #f1efe8) 65%, transparent);
+  font-family: var(--font-mono, var(--font-heading));
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0;
+}
+
+.galleryWindow {
+  overflow: hidden;
+  width: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+  outline: none;
+}
+
+.galleryWindow:active {
+  cursor: grabbing;
+}
+
+.galleryTrack {
+  display: flex;
+  width: max-content;
+  /* Match set-internal gap so clone seam has no empty band. */
+  gap: 40px;
+  will-change: transform;
+}
+
+.gallerySet {
+  display: flex;
+  gap: 40px;
+  padding-inline: 0;
+}
+
+.shot {
+  position: relative;
+  flex: 0 0 auto;
+  height: var(--rail-h, 340px);
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--about-dark-raised, #171c31);
+  margin: 0;
+}
+
+.portrait {
+  width: calc(var(--rail-h, 340px) * 0.75);
+}
+
+.landscape {
+  width: calc(var(--rail-h, 340px) * 1.333);
+}
+
+.wide {
+  width: calc(var(--rail-h, 340px) * 1.5);
+}
+
+.photo {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.shot:hover .photo {
+  transform: scale(1.025);
+}
+
+@media (max-width: 900px) {
+  .socialRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gallerySet {
+    gap: 20px;
+    padding-inline: 0;
+  }
+
+  .galleryTrack {
+    gap: 20px;
+  }
+
+  .shot {
+    --rail-h: 240px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statsWindow,
+  .galleryWindow {
+    overflow-x: auto;
+  }
+
+  .statsTrack,
+  .galleryTrack {
+    transform: none !important;
+  }
+}

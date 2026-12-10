@@ -1,0 +1,50 @@
+.button {
+  position: fixed;
+  z-index: 45;
+  right: clamp(14px, 3vw, 26px);
+  bottom: calc(env(safe-area-inset-bottom, 0px) + clamp(16px, 3vw, 26px));
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(14px) scale(0.9);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out);
+}
+
+.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  border-color: var(--signal);
+  box-shadow: var(--shadow-lg);
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  margin: 0 auto;
+  border-left: 2px solid currentColor;
+  border-top: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 700px) {
+  .button {
+    width: 48px;
+    height: 48px;
+  }
+}

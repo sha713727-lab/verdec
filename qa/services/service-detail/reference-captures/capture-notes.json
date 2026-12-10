@@ -1,0 +1,772 @@
+{
+  "url": "https://www.hotel6000.ch/en",
+  "capturedAt": "2026-12-04T20:14:52.718Z",
+  "viewports": {
+    "desktop-1440": {
+      "w": 1440,
+      "h": 900,
+      "samples": [
+        {
+          "y": 0,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 2761,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 316.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -316.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 5522,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 8283,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 36.342)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(0.971281, -0.237937, 0.237937, 0.971281, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "DEALS & PACKAGES",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 11044,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        }
+      ]
+    },
+    "desktop-1280": {
+      "w": 1280,
+      "h": 800,
+      "samples": [
+        {
+          "y": 0,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "YOUR HOME BASE IN THE CITY OF LUCERNE",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 2614,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "ROOMS &\nSUITES",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 280.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -280.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 5228,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "MEET &\nCHILL",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 7841,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 44.3084)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "DEALS & PACKAGES",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 10455,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        }
+      ]
+    },
+    "tablet-768": {
+      "w": 768,
+      "h": 1024,
+      "samples": [
+        {
+          "y": 0,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "YOUR HOME BASE IN THE CITY OF LUCERNE",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 2954,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, -172.8, 0)",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 5908,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "MEET &\nCHILL",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 8861,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 37.6564)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "DEALS & PACKAGES",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, -35.8987)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "BOOK NOW",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 11815,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        }
+      ]
+    },
+    "mobile-390": {
+      "w": 390,
+      "h": 844,
+      "samples": [
+        {
+          "y": 0,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "YOUR HOME BASE IN THE CITY OF LUCERNE",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 2605,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.4912)",
+              "opacity": "0.9898",
+              "transition": "all"
+            },
+            {
+              "text": "ROOMS &\nSUITES",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 5210,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "MEET &\nCHILL",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 7815,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, -22.4291)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "BOOK NOW",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 10420,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        }
+      ]
+    },
+    "mobile-360": {
+      "w": 360,
+      "h": 800,
+      "samples": [
+        {
+          "y": 0,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "YOUR HOME BASE IN THE CITY OF LUCERNE",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 2585,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0.4832)",
+              "opacity": "0.9899",
+              "transition": "all"
+            },
+            {
+              "text": "ROOMS &\nSUITES",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 5169,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "MEET &\nCHILL",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 7754,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "matrix(1, 0, 0, 1, 0, -22.5899)",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "BOOK NOW",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        },
+        {
+          "y": 10338,
+          "visible": [
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            },
+            {
+              "text": "",
+              "transform": "none",
+              "opacity": "1",
+              "transition": "all"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "selection": {
+    "color": "rgb(0, 0, 0)",
+    "background": "rgb(229, 191, 72)",
+    "text": "YOUR HOME BASE IN THE CITY OF LUCERNE"
+  },
+  "motion": {
+    "gsap": true,
+    "scrollTrigger": true,
+    "webflow": true,
+    "lenis": false
+  }
+}

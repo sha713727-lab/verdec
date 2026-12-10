@@ -1,0 +1,66 @@
+import type { MessageType, WorkPose, WorkTile } from "./workMessageTypes";
+
+type Row = [
+  id: string,
+  type: MessageType,
+  w: number,
+  h: number,
+  z: number,
+  B: WorkPose,
+  A: WorkPose,
+  text: string,
+  sender: string,
+  time: string,
+];
+
+const ROWS: readonly Row[] = [
+  ["01", "Q", 270, 94, 48, [139, 151, -12], [245, 430, 4], "The brief is ready.\nWhat should we prioritize?", "Planning", "09:01"],
+  ["02", "S", 281, 35, 64, [208, 78, -32], [158, 142, -32], "Let’s define the goal", "", "09:02"],
+  ["03", "S", 275, 35, 66, [216, 121, -31], [263, 179, -26], "Everyone has the context", "", "09:03"],
+  ["04", "S", 305, 35, 14, [314, 96, 8], [548, 143, 19], "Map the requirements first", "", "09:04"],
+  ["05", "S", 238, 36, 35, [403, 93, -23], [552, 213, 21], "What needs attention?", "", "09:05"],
+  ["06", "Q", 240, 71, 16, [285, 143, -13], [780, 159, 8], "The next step is clear.\nLet’s review it.", "Strategy", "09:06"],
+  ["07", "S", 236, 35, 32, [255, 184, 12], [668, 183, -19], "Sharing with the team", "", "09:07"],
+  ["08", "S", 251, 35, 36, [419, 164, -17], [626, 228, -12], "We have the full brief", "", "09:08"],
+  ["09", "S", 246, 35, 46, [622, 151, -29], [495, 270, -31], "What is the best approach?", "", "09:09"],
+  ["10", "Q", 298, 75, 65, [432, 192, -20], [302, 281, 13], "We have mapped the plan.\nReady to begin the work.", "Delivery", "09:10"],
+  ["11", "S", 210, 35, 12, [580, 280, 8], [244, 284, 15], "Check the details", "", "09:11"],
+  ["12", "Q", 242, 88, 60, [64, 287, -19], [236, 350, -23], "Keep the scope clear.\nMake each step count.", "Operations", "09:12"],
+  ["13", "S", 220, 35, 38, [74, 376, -20], [170, 424, -28], "We are on the same page", "", "09:13"],
+  ["14", "S", 214, 35, 46, [76, 420, -18], [289, 416, 10], "Let’s get started", "", "09:14"],
+  ["15", "S", 206, 35, 32, [142, 414, -22], [33, 139, 0], "The priorities are clear", "", "09:15"],
+  ["16", "Q", 215, 70, 34, [204, 349, 31], [565, 207, 21], "Review the details.\nAlign on the next step.", "Team", "09:16"],
+  ["17", "Q", 270, 74, 49, [400, 398, 22], [1100, 358, 5], "The plan is in motion.\nWe’ll keep you updated.", "Project", "09:17"],
+  ["18", "S", 278, 36, 63, [379, 386, -29], [794, 355, -15], "What matters most to you?", "", "09:18"],
+  ["19", "Q", 264, 76, 52, [405, 442, 21], [296, 421, 10], "The first checks are done.\nHere is the next step.", "Team", "09:19"],
+  ["20", "S", 210, 35, 67, [673, 274, -2], [678, 237, -13], "Feedback received", "", "09:20"],
+  ["21", "S", 273, 35, 31, [969, 143, -30], [1101, 81, 2], "Do we have everything we need?", "", "09:21"],
+  ["22", "Q", 260, 73, 62, [1014, 181, -28], [1100, 169, 5], "No unnecessary steps.\nFocus on the outcome.", "Strategy", "09:22"],
+  ["23", "S", 230, 35, 48, [1150, 158, -19], [1096, 123, 2], "Let’s do this together", "", "09:23"],
+  ["24", "S", 278, 35, 50, [1033, 228, -25], [1051, 224, 23], "The timeline is agreed", "", "09:24"],
+  ["25", "S", 213, 35, 33, [1172, 238, 23], [1165, 258, 26], "Can you review this?", "", "09:25"],
+  ["26", "S", 200, 35, 46, [1387, 119, -20], [1247, 276, 21], "Ready for review", "", "09:26"],
+  ["27", "S", 267, 35, 37, [1037, 330, 4], [1116, 305, 30], "We’ll send a clear update", "", "09:27"],
+  ["28", "Q", 225, 71, 60, [1323, 313, -7], [856, 270, 2], "All details in place.\nWe know what comes next.", "Operations", "09:28"],
+  ["29", "Q", 252, 70, 18, [1028, 411, 30], [1080, 338, 5], "Let’s confirm the scope.\nThen move forward.", "Planning", "09:29"],
+  ["30", "Q", 231, 70, 51, [1215, 435, 23], [1190, 405, 23], "Review complete.\nReady for handover.", "Delivery", "09:30"],
+  ["31", "S", 205, 36, 66, [1290, 401, -29], [1270, 326, -5], "Keep it simple", "", "09:31"],
+  ["32", "Q", 235, 68, 65, [966, 371, 27], [1095, 424, 23], "We’ve checked the details.\nHere is the progress.", "Project", "09:32"],
+  ["33", "S", 188, 35, 39, [1170, 349, -13], [962, 372, -10], "Clear next steps", "", "09:33"],
+];
+
+/** V3 §6 dual-pose tile manifest — authoritative reconstruction targets. */
+export const TILES: readonly WorkTile[] = ROWS.map(
+  ([id, type, w, h, z, B, A, text, sender, time]) => ({
+    id,
+    type,
+    w,
+    h,
+    z,
+    B,
+    A,
+    text,
+    sender,
+    time,
+  }),
+);

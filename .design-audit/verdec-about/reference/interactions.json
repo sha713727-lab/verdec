@@ -1,0 +1,47 @@
+{
+  "url": "https://mkvision.studio/over-ons/",
+  "capturedAt": "2026-12-07T14:56:36.194Z",
+  "effects": [
+    {
+      "id": "G0-loader",
+      "selector": "intro overlay",
+      "observed": "Dark navy cover with large progress counter bottom-right on cold load",
+      "durationMs": null,
+      "ease": null,
+      "scrub": false,
+      "touch": "skip or short",
+      "reducedMotion": "skip",
+      "screenshots": ["screenshots/desktop-1440/00-initial.png"]
+    },
+    {
+      "id": "A05-benefits-mode",
+      "selector": ".mk-ttm",
+      "observed": "Tall static numbered stack (~1579px @1440); Mode A — no sticky panel handoff confirmed",
+      "durationMs": null,
+      "ease": null,
+      "scrub": false,
+      "pin": false,
+      "screenshots": ["screenshots/desktop-1440/scroll-02.png"]
+    },
+    {
+      "id": "A06-A07-numbers-social",
+      "selector": ".numbers-block",
+      "observed": "Follow CTA + four stats in one composition (~983px @1440)",
+      "durationMs": null,
+      "screenshots": ["screenshots/desktop-1440/scroll-03.png"]
+    },
+    {
+      "id": "A10-reviews",
+      "selector": ".mk-rq",
+      "observed": "Duplicated quote tracks in DOM (marquee-style)",
+      "vordechDecision": "Omit invented quotes until permissioned",
+      "screenshots": ["screenshots/desktop-1440/scroll-04.png"]
+    },
+    {
+      "id": "A11-contact-chips",
+      "selector": ".mk-need",
+      "observed": "Choose/drag service selection present",
+      "screenshots": ["screenshots/desktop-1440/scroll-05.png"]
+    }
+  ]
+}

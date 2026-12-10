@@ -1,0 +1,203 @@
+/* Dark capabilities header + V4 carousel proportions. */
+.vd-detail .vd-capabilities {
+  background: var(--vd-dark);
+  color: #f1efe8;
+  padding: clamp(72px, 10vw, 160px) 0 clamp(64px, 8vw, 120px);
+}
+
+.vd-detail .vd-capabilities-display {
+  color: #f1efe8;
+  margin-bottom: clamp(28px, 4vw, 56px);
+}
+
+.vd-detail .vd-capabilities-body {
+  width: 37.5%;
+  margin-inline: auto;
+  display: grid;
+  gap: 1.1em;
+  text-align: left;
+  margin-bottom: clamp(48px, 7vw, 96px);
+  color: rgb(241 239 232 / 0.88);
+}
+
+.vd-detail .vd-carousel {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+}
+
+.vd-detail .vd-carousel-viewport {
+  overflow: clip;
+  width: 100%;
+  outline: none;
+}
+
+.vd-detail .vd-carousel-track {
+  --vd-slide-w: 73.7%;
+  position: relative;
+  display: grid;
+  grid-template-areas: "stack";
+  align-items: center;
+  min-height: calc(73.7vw * 9 / 16 * 0.75 + 48px);
+  padding-block: 24px;
+}
+
+.vd-detail .vd-carousel-slide {
+  grid-area: stack;
+  position: relative;
+  width: var(--vd-slide-w);
+  margin-inline: auto;
+  border-radius: var(--vd-radius);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--vd-dark);
+  transform: translateX(calc(var(--slide-x, 0) * 1%)) scale(var(--slide-scale, 0.75));
+  opacity: var(--slide-opacity, 0);
+  transition:
+    transform 0.65s var(--vd-ease),
+    opacity 0.65s var(--vd-ease);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.vd-detail .vd-carousel-slide[data-role="active"] {
+  --slide-x: 0;
+  --slide-scale: 1;
+  --slide-opacity: 1;
+  z-index: 3;
+  pointer-events: auto;
+}
+
+.vd-detail .vd-carousel-slide[data-role="near"][data-offset="-1"] {
+  --slide-x: -88;
+  --slide-scale: 0.75;
+  --slide-opacity: 1;
+  z-index: 2;
+}
+
+.vd-detail .vd-carousel-slide[data-role="near"][data-offset="1"] {
+  --slide-x: 88;
+  --slide-scale: 0.75;
+  --slide-opacity: 1;
+  z-index: 2;
+}
+
+.vd-detail .vd-carousel-slide[data-role="far"] {
+  --slide-x: 0;
+  --slide-scale: 0.75;
+  --slide-opacity: 0;
+  z-index: 0;
+}
+
+.vd-detail .vd-carousel-media {
+  width: 100%;
+  border-radius: 0;
+}
+
+.vd-detail .vd-carousel-caption {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: clamp(20px, 4vw, 48px);
+  padding-bottom: clamp(28px, 6%, 56px);
+  text-align: center;
+  color: #f1efe8;
+  background: linear-gradient(180deg, rgb(15 19 34 / 0.2), rgb(15 19 34 / 0.58));
+  pointer-events: none;
+}
+
+.vd-detail .vd-carousel-caption .vd-carousel-cta {
+  pointer-events: auto;
+}
+
+.vd-detail .vd-carousel-caption h3 {
+  font-size: clamp(36px, 5vw, 78px);
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  max-width: 14ch;
+}
+
+.vd-detail .vd-carousel-caption p {
+  max-width: 34ch;
+  font-size: clamp(14px, 1.2vw, 18px);
+  color: rgb(241 239 232 / 0.9);
+}
+
+.vd-detail .vd-carousel-cta {
+  margin-top: auto;
+  pointer-events: auto;
+}
+
+.vd-detail .vd-carousel-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+  translate: 0 -50%;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgb(241 239 232 / 0.55);
+  border-radius: 999px;
+  background: rgb(15 19 34 / 0.35);
+  color: #f1efe8;
+  backdrop-filter: blur(6px);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.vd-detail .vd-carousel-prev {
+  left: calc((100% - 73.7%) / 2 - 28px);
+}
+
+.vd-detail .vd-carousel-next {
+  right: calc((100% - 73.7%) / 2 - 28px);
+}
+
+.vd-detail .vd-carousel-nav:disabled {
+  opacity: 0.28;
+  cursor: not-allowed;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .vd-detail .vd-carousel-nav:not(:disabled):hover {
+    background: #f1efe8;
+    color: var(--vd-dark);
+    transform: scale(1.06);
+  }
+
+}
+
+@media (max-width: 767px) {
+  .vd-detail .vd-capabilities-body {
+    width: min(88%, 28rem);
+  }
+
+  .vd-detail .vd-carousel-track {
+    --vd-slide-w: 88%;
+    min-height: calc(88vw * 9 / 16 + 32px);
+  }
+
+  .vd-detail .vd-carousel-slide[data-role="near"] {
+    --slide-opacity: 0;
+  }
+
+  .vd-detail .vd-carousel-prev {
+    left: 8px;
+  }
+
+  .vd-detail .vd-carousel-next {
+    right: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vd-detail .vd-carousel-slide {
+    transition: none;
+  }
+}

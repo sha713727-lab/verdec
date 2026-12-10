@@ -1,0 +1,236 @@
+{
+  "before": [
+    {
+      "tag": "BUTTON",
+      "classes": "",
+      "transform": "none",
+      "opacity": "0.4",
+      "transition": "all",
+      "rect": {
+        "x": 1097.203125,
+        "y": 376.171875,
+        "width": 48,
+        "height": 48,
+        "top": 376.171875,
+        "right": 1145.203125,
+        "bottom": 424.171875,
+        "left": 1097.203125
+      }
+    },
+    {
+      "tag": "DIV",
+      "classes": "vd-controls",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 76.796875,
+        "y": 376.171875,
+        "width": 1126.40625,
+        "height": 48,
+        "top": 376.171875,
+        "right": 1203.203125,
+        "bottom": 424.171875,
+        "left": 76.796875
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "BUTTON",
+          "classes": "",
+          "transform": "none",
+          "opacity": "0.4",
+          "transition": "all",
+          "rect": {
+            "x": 1097.203125,
+            "y": 376.171875,
+            "width": 48,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1145.203125,
+            "bottom": 424.171875,
+            "left": 1097.203125
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-controls",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 376.171875,
+            "width": 1126.40625,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1203.203125,
+            "bottom": 424.171875,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 112,
+      "state": [
+        {
+          "tag": "BUTTON",
+          "classes": "",
+          "transform": "none",
+          "opacity": "0.4",
+          "transition": "all",
+          "rect": {
+            "x": 1097.203125,
+            "y": 376.171875,
+            "width": 48,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1145.203125,
+            "bottom": 424.171875,
+            "left": 1097.203125
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-controls",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 376.171875,
+            "width": 1126.40625,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1203.203125,
+            "bottom": 424.171875,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 204,
+      "state": [
+        {
+          "tag": "BUTTON",
+          "classes": "",
+          "transform": "none",
+          "opacity": "0.4",
+          "transition": "all",
+          "rect": {
+            "x": 1097.203125,
+            "y": 376.171875,
+            "width": 48,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1145.203125,
+            "bottom": 424.171875,
+            "left": 1097.203125
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-controls",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 376.171875,
+            "width": 1126.40625,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1203.203125,
+            "bottom": 424.171875,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 410,
+      "state": [
+        {
+          "tag": "BUTTON",
+          "classes": "",
+          "transform": "none",
+          "opacity": "0.4",
+          "transition": "all",
+          "rect": {
+            "x": 1097.203125,
+            "y": 376.171875,
+            "width": 48,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1145.203125,
+            "bottom": 424.171875,
+            "left": 1097.203125
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-controls",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 376.171875,
+            "width": 1126.40625,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1203.203125,
+            "bottom": 424.171875,
+            "left": 76.796875
+          }
+        }
+      ]
+    },
+    {
+      "ms": 807,
+      "state": [
+        {
+          "tag": "BUTTON",
+          "classes": "",
+          "transform": "none",
+          "opacity": "0.4",
+          "transition": "all",
+          "rect": {
+            "x": 1097.203125,
+            "y": 376.171875,
+            "width": 48,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1145.203125,
+            "bottom": 424.171875,
+            "left": 1097.203125
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-controls",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 76.796875,
+            "y": 376.171875,
+            "width": 1126.40625,
+            "height": 48,
+            "top": 376.171875,
+            "right": 1203.203125,
+            "bottom": 424.171875,
+            "left": 76.796875
+          }
+        }
+      ]
+    }
+  ],
+  "text": "←"
+}

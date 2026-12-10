@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vordec — Services section preview</title><style>/* Standalone preview tokens only. Production must bind the existing rules/ tokens
+   and local font families, never import these root defaults into the app. */
+:root {
+  --svc-page: #F8F6F0;
+  --svc-surface: #EDECE7;
+  --svc-ink: #0F1322;
+  --svc-heading-ink: #27346B;
+  --svc-art-ink: #27346B;
+  --svc-hover: #B4DE2C;
+  --svc-hover-ink: #0F1322;
+  --svc-focus: #27346B;
+  --svc-display: Fraunces, Georgia, serif;
+  --svc-body: system-ui, sans-serif;
+  --svc-ease: cubic-bezier(.22,1,.36,1);
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--svc-page); color:var(--svc-ink); font-family:var(--svc-body); }
+.services-page { min-height:100svh; }
+.services-picker { max-width:1920px; margin-inline:auto; padding:0 clamp(20px,3.366vw,64px) 96px; }
+.services-heading { margin:0 0 clamp(36px,3.225vw,54px); font-family:var(--svc-display); font-size:clamp(68px,7.714vw,128px); font-weight:560; line-height:1.025; letter-spacing:-.055em; color:var(--svc-heading-ink); }
+.services-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; list-style:none; padding:0; margin:0; }
+.service-item { min-width:0; }
+.service-card { display:block; position:relative; isolation:isolate; overflow:hidden; height:clamp(330px,28.75vw,460px); border-radius:28px; padding:28px; background:var(--svc-surface); color:var(--svc-ink); text-decoration:none; -webkit-tap-highlight-color:transparent; transition:background-color 320ms var(--svc-ease),color 260ms ease; }
+.service-card__title { position:relative; z-index:2; font-family:var(--svc-body); margin:0; max-width:100%; font-size:clamp(21px,1.75vw,28px); font-weight:600; line-height:1.08; letter-spacing:-.035em; }
+.service-card__art { position:absolute; z-index:0; pointer-events:none; width:clamp(165px,14.3vw,228px); height:auto; right:-10px; bottom:-3px; color:var(--svc-art-ink); opacity:.16; transition:opacity 320ms var(--svc-ease),color 260ms ease; }
+.service-card__bottom { position:absolute; z-index:2; bottom:28px; left:28px; right:28px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.service-card__description { font-size:14px; line-height:1.45; font-weight:400; letter-spacing:-.01em; }
+.service-card__arrow { flex:none; width:16px; height:16px; transition:transform 360ms var(--svc-ease); }
+@media (hover:hover) and (pointer:fine) {
+  .service-card:hover { background:var(--svc-hover); color:var(--svc-hover-ink); }
+  .service-card:hover .service-card__art { color:var(--svc-hover-ink); opacity:.27; }
+  .service-card:hover .service-card__arrow { transform:translate3d(5px,0,0); }
+}
+.service-card:focus-visible { outline:2px solid var(--svc-focus); outline-offset:4px; background:var(--svc-hover); color:var(--svc-hover-ink); }
+.service-card:focus-visible .service-card__art { color:var(--svc-hover-ink); opacity:.27; }
+.service-card:active { background:var(--svc-hover); color:var(--svc-hover-ink); }
+/* Entrance uses wrappers, so it never competes with hover transform. */
+.services-picker[data-motion="armed"] .services-heading,
+.services-picker[data-motion="armed"] .service-item { opacity:0; transform:translate3d(0,18px,0); }
+.services-picker[data-motion="revealed"] .services-heading { animation:svc-in 620ms var(--svc-ease) both; }
+.services-picker[data-motion="revealed"] .service-item { animation:svc-in 650ms var(--svc-ease) both; animation-delay:calc(110ms + var(--order)*65ms); }
+@keyframes svc-in { from {opacity:0; transform:translate3d(0,18px,0);} to {opacity:1; transform:translate3d(0,0,0);} }
+@media(max-width:1023px) { .services-picker{padding-bottom:72px;} .services-heading{font-size:clamp(60px,9vw,92px);} .services-grid{grid-template-columns:repeat(2,minmax(0,1fr));} .service-card{height:360px;} .service-card__art{width:190px;} }
+@media(max-width:599px) { .services-picker{padding:0 20px 48px;} .services-heading{font-size:clamp(44px,10.8vw,64px);line-height:1.04;margin-bottom:28px;} .services-grid{grid-template-columns:minmax(0,1fr);gap:12px;} .service-card{height:268px;padding:22px;border-radius:24px;} .service-card__title{font-size:23px;} .service-card__art{width:155px;right:-6px;bottom:-5px;} .service-card__bottom{left:22px;right:22px;bottom:22px;} .service-card__description{font-size:14px;} }
+@media(prefers-reduced-motion:reduce) { .services-picker *, .services-picker *::before,.services-picker *::after{animation:none!important;transition:none!important;} .services-picker[data-motion] .services-heading,.services-picker[data-motion] .service-item {opacity:1;transform:none;} .service-card__art,.service-card__arrow{transform:none!important;} }
+</style><script>document.addEventListener("DOMContentLoaded",()=>{/* One-shot local observer. No global scroll handler; no duplicate Lenis/GSAP ticker. */
+(() => {
+  const section = document.querySelector('.services-picker');
+  if (!section || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let observer;
+  const reveal = () => {
+    section.dataset.motion = 'revealed';
+    observer?.disconnect();
+    section.removeEventListener('focusin', reveal);
+  };
+  // Never hide content already visible on first paint (the Services route begins here).
+  const rect = section.getBoundingClientRect();
+  if (rect.top < innerHeight && rect.bottom > 0) { reveal(); return; }
+  observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) reveal();
+  }, { root: null, rootMargin: '0px 0px -48px 0px', threshold: 0 });
+  section.dataset.motion = 'armed';
+  section.addEventListener('focusin', reveal, { once: true });
+  observer.observe(section);
+  addEventListener('pagehide', () => { observer.disconnect(); delete section.dataset.motion; }, { once:true });
+})();
+});</script></head>
+<body><main class="services-page"><section class="services-picker" aria-labelledby="services-heading">
+  <h1 id="services-heading" class="services-heading">Pick a service.</h1>
+  <ul class="services-grid" role="list">
+      <li class="service-item" style="--order:0">
+        <a class="service-card" href="/travel">
+          <h2 class="service-card__title">Flight booking</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" class="service-card__art vd-art vd-art--flight" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--flight .vd-plane,.vd-art--flight .vd-slash,.vd-art--flight .vd-wheel{transform-box:fill-box;transform-origin:center}
+.vd-art--flight .vd-plane{transform:translate(0,0);transition:transform 640ms cubic-bezier(.22,1,.36,1)}
+.vd-art--flight .vd-trail{opacity:.48;stroke-dashoffset:0;transition:opacity 740ms cubic-bezier(.22,1,.36,1),stroke-dashoffset 740ms cubic-bezier(.22,1,.36,1)}
+.vd-art--flight .vd-accent{opacity:0;transition:opacity 320ms cubic-bezier(.22,1,.36,1)}
+.vd-art--flight .vd-loop{animation:vd-flight-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-flight-signal{0%{transform:translate(6px,-6px);opacity:.15} 45%{opacity:1} 100%{transform:translate(-12px,12px);opacity:.15}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--flight:hover .vd-plane,.service-card:hover .vd-art--flight .vd-plane{transform:translate(9px,-15px) rotate(-6deg);}
+.vd-art--flight:hover .vd-trail,.service-card:hover .vd-art--flight .vd-trail{opacity:1;stroke-dashoffset:-24;}
+.vd-art--flight:hover .vd-accent,.service-card:hover .vd-art--flight .vd-accent{opacity:1;}
+.vd-art--flight:hover .vd-loop,.service-card:hover .vd-art--flight .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+.service-card:focus-visible .vd-art--flight .vd-plane{transform:translate(9px,-15px) rotate(-6deg);}
+.service-card:focus-visible .vd-art--flight .vd-trail{opacity:1;stroke-dashoffset:-24;}
+.service-card:focus-visible .vd-art--flight .vd-accent{opacity:1;}
+.service-card:focus-visible .vd-art--flight .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--flight *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-trail" stroke-width="3.5" stroke-dasharray="6 9"><path d="M13 190 C28 144 64 151 84 119"/></g>
+<g class="vd-plane"><path d="M24 93 81 77 101 22Q106 9 113 18L128 77 184 93V107L129 101 123 156 145 172V184L108 174 71 184V172L92 156 86 101 24 107Z" transform="rotate(38 104 104)"/><path d="M132 51l-11 14" stroke-width="4"/></g>
+<g class="vd-accent" stroke-width="4"><g class="vd-loop"><path d="M30 117l-13 14M47 133l-18 19M61 153l-13 14"/></g></g>
+</svg>
+          <span class="service-card__bottom"><span class="service-card__description">Flight reservation services</span><svg class="service-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
+        </a>
+      </li>
+      <li class="service-item" style="--order:1">
+        <a class="service-card" href="/dispatch">
+          <h2 class="service-card__title">Dispatch</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" class="service-card__art vd-art vd-art--dispatch" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--dispatch .vd-plane,.vd-art--dispatch .vd-slash,.vd-art--dispatch .vd-wheel{transform-box:fill-box;transform-origin:center}
+.vd-art--dispatch .vd-truck{transform:translate(0,0);transition:transform 560ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-road{opacity:.5;stroke-dashoffset:0;transition:opacity 760ms cubic-bezier(.22,1,.36,1),stroke-dashoffset 760ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-wheel{transform:rotate(0deg);transition:transform 760ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-accent{opacity:0;transition:opacity 300ms cubic-bezier(.22,1,.36,1)}
+.vd-art--dispatch .vd-loop{animation:vd-dispatch-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-dispatch-signal{0%{transform:translate(9px,0);opacity:.1} 45%{opacity:1} 100%{transform:translate(-12px,0);opacity:.1}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--dispatch:hover .vd-truck,.service-card:hover .vd-art--dispatch .vd-truck{transform:translate(7px,-5px);}
+.vd-art--dispatch:hover .vd-road,.service-card:hover .vd-art--dispatch .vd-road{opacity:1;stroke-dashoffset:35;}
+.vd-art--dispatch:hover .vd-wheel,.service-card:hover .vd-art--dispatch .vd-wheel{transform:rotate(135deg);}
+.vd-art--dispatch:hover .vd-accent,.service-card:hover .vd-art--dispatch .vd-accent{opacity:1;}
+.vd-art--dispatch:hover .vd-loop,.service-card:hover .vd-art--dispatch .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+.service-card:focus-visible .vd-art--dispatch .vd-truck{transform:translate(7px,-5px);}
+.service-card:focus-visible .vd-art--dispatch .vd-road{opacity:1;stroke-dashoffset:35;}
+.service-card:focus-visible .vd-art--dispatch .vd-wheel{transform:rotate(135deg);}
+.service-card:focus-visible .vd-art--dispatch .vd-accent{opacity:1;}
+.service-card:focus-visible .vd-art--dispatch .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--dispatch *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-road" stroke-width="4"><path d="M7 181H201" stroke-dasharray="16 11"/></g>
+<g class="vd-truck"><path d="M31 151H12V43H125V151H69M125 77H162L195 115V151H181M125 151H143M158 77V115H195"/><path d="M29 66H105M29 82H83" stroke-width="4"/>
+<g class="vd-wheel vd-wheel-a"><circle cx="50" cy="151" r="19"/><path d="M50 140v22M39 151h22" stroke-width="4"/></g><g class="vd-wheel vd-wheel-b"><circle cx="162" cy="151" r="19"/><path d="M162 140v22M151 151h22" stroke-width="4"/></g></g>
+<g class="vd-accent" stroke-width="4"><g class="vd-loop"><path d="M3 103h21M2 119h12"/></g></g>
+</svg>
+          <span class="service-card__bottom"><span class="service-card__description">Logistics &amp; coordination</span><svg class="service-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
+        </a>
+      </li>
+      <li class="service-item" style="--order:2">
+        <a class="service-card" href="/hosting">
+          <h2 class="service-card__title">Web hosting</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" class="service-card__art vd-art vd-art--hosting" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--hosting .vd-plane,.vd-art--hosting .vd-slash,.vd-art--hosting .vd-wheel{transform-box:fill-box;transform-origin:center}
+.vd-art--hosting .vd-rack-top{transform:translate(0,0);transition:transform 540ms cubic-bezier(.22,1,.36,1)}
+.vd-art--hosting .vd-rack-mid{transform:translate(0,0);transition:transform 600ms cubic-bezier(.22,1,.36,1)}
+.vd-art--hosting .vd-rack-bottom{transform:translate(0,0);transition:transform 660ms cubic-bezier(.22,1,.36,1)}
+.vd-art--hosting .vd-led{opacity:.65;transition:opacity 300ms cubic-bezier(.22,1,.36,1)}
+.vd-art--hosting .vd-accent{opacity:0;transition:opacity 320ms cubic-bezier(.22,1,.36,1)}
+.vd-art--hosting .vd-loop{animation:vd-hosting-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-hosting-signal{0%{stroke-dashoffset:0;opacity:.4} 50%{opacity:1} 100%{stroke-dashoffset:-28;opacity:.4}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--hosting:hover .vd-rack-top,.service-card:hover .vd-art--hosting .vd-rack-top{transform:translate(-5px,-9px);}
+.vd-art--hosting:hover .vd-rack-mid,.service-card:hover .vd-art--hosting .vd-rack-mid{transform:translate(3px,0);}
+.vd-art--hosting:hover .vd-rack-bottom,.service-card:hover .vd-art--hosting .vd-rack-bottom{transform:translate(-5px,9px);}
+.vd-art--hosting:hover .vd-led,.service-card:hover .vd-art--hosting .vd-led{opacity:1;}
+.vd-art--hosting:hover .vd-accent,.service-card:hover .vd-art--hosting .vd-accent{opacity:1;}
+.vd-art--hosting:hover .vd-loop,.service-card:hover .vd-art--hosting .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+.service-card:focus-visible .vd-art--hosting .vd-rack-top{transform:translate(-5px,-9px);}
+.service-card:focus-visible .vd-art--hosting .vd-rack-mid{transform:translate(3px,0);}
+.service-card:focus-visible .vd-art--hosting .vd-rack-bottom{transform:translate(-5px,9px);}
+.service-card:focus-visible .vd-art--hosting .vd-led{opacity:1;}
+.service-card:focus-visible .vd-art--hosting .vd-accent{opacity:1;}
+.service-card:focus-visible .vd-art--hosting .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--hosting *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-rack vd-rack-top"><rect x="13" y="20" width="181" height="48" rx="12"/><circle class="vd-led" cx="38" cy="44" r="5" fill="currentColor" stroke="none"/><path d="M133 44h11m12 0h11" stroke-width="4"/></g>
+<g class="vd-rack vd-rack-mid"><rect x="13" y="80" width="181" height="48" rx="12"/><circle class="vd-led" cx="38" cy="104" r="5" fill="currentColor" stroke="none"/><path d="M133 104h11m12 0h11" stroke-width="4"/></g>
+<g class="vd-rack vd-rack-bottom"><rect x="13" y="140" width="181" height="48" rx="12"/><circle class="vd-led" cx="38" cy="164" r="5" fill="currentColor" stroke="none"/><path d="M133 164h11m12 0h11" stroke-width="4"/></g>
+<g class="vd-accent" stroke-width="3"><g class="vd-loop"><path d="M58 44h54M58 104h54M58 164h54" stroke-dasharray="7 7"/></g></g>
+</svg>
+          <span class="service-card__bottom"><span class="service-card__description">Hosting &amp; infrastructure</span><svg class="service-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
+        </a>
+      </li>
+      <li class="service-item" style="--order:3">
+        <a class="service-card" href="/technology">
+          <h2 class="service-card__title">Tech services</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" class="service-card__art vd-art vd-art--tech" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--tech .vd-plane,.vd-art--tech .vd-slash,.vd-art--tech .vd-wheel{transform-box:fill-box;transform-origin:center}
+.vd-art--tech .vd-left{transform:translate(0,0);transition:transform 520ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-right{transform:translate(0,0);transition:transform 520ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-slash{transform:rotate(0deg);transition:transform 600ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-circuit{opacity:.3;stroke-dashoffset:0;transition:opacity 700ms cubic-bezier(.22,1,.36,1),stroke-dashoffset 700ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-accent{opacity:0;transition:opacity 320ms cubic-bezier(.22,1,.36,1)}
+.vd-art--tech .vd-loop{animation:vd-tech-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-tech-signal{0%,100%{opacity:.1} 50%{opacity:1}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--tech:hover .vd-left,.service-card:hover .vd-art--tech .vd-left{transform:translate(-9px,0);}
+.vd-art--tech:hover .vd-right,.service-card:hover .vd-art--tech .vd-right{transform:translate(9px,0);}
+.vd-art--tech:hover .vd-slash,.service-card:hover .vd-art--tech .vd-slash{transform:rotate(12deg);}
+.vd-art--tech:hover .vd-circuit,.service-card:hover .vd-art--tech .vd-circuit{opacity:1;stroke-dashoffset:-24;}
+.vd-art--tech:hover .vd-accent,.service-card:hover .vd-art--tech .vd-accent{opacity:1;}
+.vd-art--tech:hover .vd-loop,.service-card:hover .vd-art--tech .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+.service-card:focus-visible .vd-art--tech .vd-left{transform:translate(-9px,0);}
+.service-card:focus-visible .vd-art--tech .vd-right{transform:translate(9px,0);}
+.service-card:focus-visible .vd-art--tech .vd-slash{transform:rotate(12deg);}
+.service-card:focus-visible .vd-art--tech .vd-circuit{opacity:1;stroke-dashoffset:-24;}
+.service-card:focus-visible .vd-art--tech .vd-accent{opacity:1;}
+.service-card:focus-visible .vd-art--tech .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--tech *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-left"><path d="M76 43 16 104 76 165"/></g><g class="vd-right"><path d="M132 43 192 104 132 165"/></g><g class="vd-slash"><path d="M124 23 84 185"/></g>
+<g class="vd-circuit" stroke-width="3.5" stroke-dasharray="5 7"><path d="M17 36H45L64 17H87M123 191h23l19-19h25"/><circle cx="17" cy="36" r="3" fill="currentColor" stroke="none"/><circle cx="190" cy="172" r="3" fill="currentColor" stroke="none"/></g>
+<g class="vd-accent" stroke-width="4"><g class="vd-loop"><path d="M96 104h17"/></g></g>
+</svg>
+          <span class="service-card__bottom"><span class="service-card__description">Digital &amp; software solutions</span><svg class="service-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
+        </a>
+      </li>
+  </ul>
+</section></main></body></html>

@@ -1,0 +1,25 @@
+.label {
+  margin: 0;
+  display: inline-flex;
+  line-height: 0;
+}
+
+.label span {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+  padding: 6px 14px;
+  min-height: 25px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: var(--about-accent, #9cc41c);
+  color: #ffffff;
+  transform: rotate(-6deg);
+  transform-origin: left center;
+}

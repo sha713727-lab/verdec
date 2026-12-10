@@ -1,0 +1,48 @@
+/* Standalone preview tokens only. Production must bind the existing rules/ tokens
+   and local font families, never import these root defaults into the app. */
+:root {
+  --svc-page: #F8F6F0;
+  --svc-surface: #EDECE7;
+  --svc-ink: #0F1322;
+  --svc-heading-ink: #27346B;
+  --svc-art-ink: #27346B;
+  --svc-hover: #B4DE2C;
+  --svc-hover-ink: #0F1322;
+  --svc-focus: #27346B;
+  --svc-display: Fraunces, Georgia, serif;
+  --svc-body: system-ui, sans-serif;
+  --svc-ease: cubic-bezier(.22,1,.36,1);
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--svc-page); color:var(--svc-ink); font-family:var(--svc-body); }
+.services-page { min-height:100svh; }
+.services-picker { max-width:1920px; margin-inline:auto; padding:0 clamp(20px,3.366vw,64px) 96px; }
+.services-heading { margin:0 0 clamp(36px,3.225vw,54px); font-family:var(--svc-display); font-size:clamp(68px,7.714vw,128px); font-weight:560; line-height:1.025; letter-spacing:-.055em; color:var(--svc-heading-ink); }
+.services-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; list-style:none; padding:0; margin:0; }
+.service-item { min-width:0; }
+.service-card { display:block; position:relative; isolation:isolate; overflow:hidden; height:clamp(330px,28.75vw,460px); border-radius:28px; padding:28px; background:var(--svc-surface); color:var(--svc-ink); text-decoration:none; -webkit-tap-highlight-color:transparent; transition:background-color 320ms var(--svc-ease),color 260ms ease; }
+.service-card__title { position:relative; z-index:2; font-family:var(--svc-body); margin:0; max-width:100%; font-size:clamp(21px,1.75vw,28px); font-weight:600; line-height:1.08; letter-spacing:-.035em; }
+.service-card__art { position:absolute; z-index:0; pointer-events:none; width:clamp(185px,16.4vw,258px); height:auto; right:-10px; bottom:-3px; color:var(--svc-art-ink); opacity:.30; transition:opacity 320ms var(--svc-ease),color 260ms ease; }
+.service-card__bottom { position:absolute; z-index:2; bottom:28px; left:28px; right:28px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.service-card__description { font-size:14px; line-height:1.45; font-weight:400; letter-spacing:-.01em; }
+.service-card__arrow { flex:none; width:16px; height:16px; transition:transform 360ms var(--svc-ease); }
+@media (hover:hover) and (pointer:fine) {
+  .service-card:hover { background:var(--svc-hover); color:var(--svc-hover-ink); }
+  .service-card:hover .service-card__art { color:var(--svc-hover-ink); opacity:.55; }
+  .service-card:hover .service-card__arrow { transform:translate3d(5px,0,0); }
+}
+.service-card:focus-visible { outline:2px solid var(--svc-focus); outline-offset:4px; background:var(--svc-hover); color:var(--svc-hover-ink); }
+.service-card:focus-visible .service-card__art { color:var(--svc-hover-ink); opacity:.55; }
+.service-card:active { background:var(--svc-hover); color:var(--svc-hover-ink); }
+/* Entrance uses wrappers, so it never competes with hover transform. */
+.services-picker[data-motion="armed"] .services-heading,
+.services-picker[data-motion="armed"] .service-item { opacity:0; transform:translate3d(0,18px,0); }
+.services-picker[data-motion="revealed"] .services-heading { animation:svc-in 620ms var(--svc-ease) both; }
+.services-picker[data-motion="revealed"] .service-item { animation:svc-in 650ms var(--svc-ease) both; animation-delay:calc(110ms + var(--order)*65ms); }
+@keyframes svc-in { from {opacity:0; transform:translate3d(0,18px,0);} to {opacity:1; transform:translate3d(0,0,0);} }
+@media(max-width:1023px) { .services-picker{padding-bottom:72px;} .services-heading{font-size:clamp(60px,9vw,92px);} .services-grid{grid-template-columns:repeat(2,minmax(0,1fr));} .service-card{height:360px;} .service-card__art{width:215px;} }
+@media(max-width:599px) { .services-picker{padding:0 20px 48px;} .services-heading{font-size:clamp(44px,10.8vw,64px);line-height:1.04;margin-bottom:28px;} .services-grid{grid-template-columns:minmax(0,1fr);gap:12px;} .service-card{height:268px;padding:22px;border-radius:24px;} .service-card__title{font-size:23px;} .service-card__art{width:174px;right:-6px;bottom:-5px;} .service-card__bottom{left:22px;right:22px;bottom:22px;} .service-card__description{font-size:14px;} }
+@media(prefers-reduced-motion:reduce) { .services-picker *, .services-picker *::before,.services-picker *::after{animation:none!important;transition:none!important;} .services-picker[data-motion] .services-heading,.services-picker[data-motion] .service-item {opacity:1;transform:none;} .service-card__art,.service-card__arrow{transform:none!important;} }
+
+.service-card{--v3-paper:var(--svc-surface)}
+.service-card:hover,.service-card:focus-visible{--v3-paper:var(--svc-hover)}

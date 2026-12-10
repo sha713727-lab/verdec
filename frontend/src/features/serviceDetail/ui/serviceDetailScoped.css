@@ -1,0 +1,153 @@
+/* Tokens, type, CTA, discover, motion baselines — layout in sibling CSS files. */
+.vd-detail {
+  --vd-display: var(--font-display);
+  --vd-body: var(--font-body);
+  --vd-mark: var(--font-mark);
+  --vd-bg: var(--paper);
+  --vd-ink: var(--ink);
+  --vd-dark: #0f1322;
+  --vd-light: var(--paper);
+  --vd-accent: var(--signal);
+  --vd-line: var(--line);
+  --vd-c: 85.5%;
+  --vd-radius: clamp(6px, 0.45vw, 10px);
+  --vd-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  background: var(--vd-bg);
+  color: var(--vd-ink);
+  font: 400 clamp(16px, 1.25vw, 19px) / 1.5 var(--vd-body);
+  overflow-x: clip;
+}
+
+.vd-detail :where(h1, h2, h3, p, figure, nav) {
+  margin: 0;
+}
+
+.vd-detail :where(h1, h2, h3) {
+  font-family: var(--vd-display);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.vd-detail a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.vd-detail button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.vd-detail a:focus-visible,
+.vd-detail button:focus-visible,
+.vd-detail [tabindex]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+.vd-detail .vd-shell {
+  width: var(--vd-c);
+  margin-inline: auto;
+  container-type: inline-size;
+}
+
+.vd-detail .vd-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.vd-detail .vd-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 4px;
+  font-size: 15px;
+  font-weight: 650;
+  width: fit-content;
+}
+
+.vd-detail .vd-display {
+  margin: 0;
+  line-height: 0.9;
+  font-size: clamp(64px, 15vw, 280px);
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
+}
+
+.vd-detail .vd-display-line {
+  display: block;
+  overflow: hidden;
+  width: max-content;
+  max-width: 100%;
+}
+
+.vd-detail .vd-display-line:last-child {
+  margin-inline-start: auto;
+}
+
+.vd-detail .vd-display-line > [data-reveal-line] {
+  display: block;
+}
+
+.vd-detail .vd-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.vd-detail .vd-discover {
+  padding: clamp(64px, 9vw, 144px) calc((100% - var(--vd-c)) / 2);
+}
+
+.vd-detail .vd-discover a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--vd-display);
+  font-size: clamp(28px, 4vw, 66px);
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--vd-line);
+}
+
+.vd-detail .vd-discover .vd-kicker {
+  margin-bottom: 20px;
+}
+
+.vd-detail .vd-back {
+  display: inline-flex;
+  margin-top: 28px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vd-detail [data-reveal],
+  .vd-detail [data-reveal-line],
+  .vd-detail .vd-hero-copy,
+  .vd-detail .vd-hero-callout,
+  .vd-detail .vd-anchors a,
+  .vd-detail .vd-discover a,
+  .vd-detail .vd-carousel {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}

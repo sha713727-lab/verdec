@@ -1,0 +1,69 @@
+viewport,slot,role,evidence_file,reference_selector,frame_x,section_relative_y,frame_width,frame_height,ratio,grid_start,grid_end,radius,fit,position,text_relationship,motion,status
+1440x900,A01,Hero,audit-capture/1440x900/reference/scroll-00.png+geometry-top.json,img[alt*=Hotel-6000 at night],0,0,1440,900,1.600,0,12,0px,cover,50% 50%,headline_overlaid_center,full_bleed_cover_scroll_parallax_candidate,MEASURED
+1440x900,B01,Intro main,audit-capture/1440x900/reference/geometry-top.json,img[alt*=yellow armchair],115,section,484,645,0.750,1,5,8px,cover,50% 50%,beside_welcome_copy_left_portrait,reveal_on_enter,MEASURED
+1440x900,B02,Intro secondary,audit-capture/1440x900/reference/geometry-top.json,img[alt*=green pants sits on bed],720,section,605,454,1.333,6,12,8px,cover,50% 50%,right_column_landscape_under_copy,reveal_on_enter,MEASURED
+1440x900,C01,Overview lead,audit-capture/1440x900/reference/scroll-04.png,img near Rooms & Suites heading,115,section,605,454,1.333,1,6,8px,cover,50% 50%,image_before_or_with_overview_heading,reveal_on_enter,MEASURED
+1440x900,D01,Carousel capability,audit-capture/1440x900/reference/geometry-top.json,carousel active Urban Double frame,192,section,1056,594,1.778,2,11,8px,cover,50% 50%,label_below_image_card,horizontal_rail_prev_next,MEASURED
+1440x900,D02,Carousel capability,audit-capture/1440x900/reference/geometry-top.json,carousel peer card 792x446,1142,section,792,446,1.778,rail,rail,8px,cover,50% 50%,label_below_image_card,horizontal_rail,MEASURED
+1440x900,D03,Carousel capability,audit-capture/1440x900/reference/geometry-top.json,carousel peer card,rail,section,792,446,1.778,rail,rail,8px,cover,50% 50%,label_below_image_card,horizontal_rail,MEASURED
+1440x900,D04,Carousel capability,audit-capture/1440x900/reference/geometry-top.json,carousel peer card,rail,section,792,446,1.778,rail,rail,8px,cover,50% 50%,label_below_image_card,horizontal_rail,MEASURED
+1440x900,D05,Carousel capability,audit-capture/1440x900/reference/geometry-top.json,carousel peer card,rail,section,792,446,1.778,rail,rail,8px,cover,50% 50%,label_below_image_card,horizontal_rail,MEASURED
+1440x900,E01,Story 1 main,audit-capture/1440x900/reference/geometry-top.json,img[alt*=Pink Sleeve Holding a Glass],115,section,605,806,0.750,1,6,8px,cover,50% 50%,left_tall_beside_copy,paired_offset_reveal,MEASURED
+1440x900,E02,Story 1 detail,audit-capture/1440x900/reference/geometry-top.json,img[alt*=olives],962,section,363,272,1.333,8,11,8px,cover,50% 50%,right_small_detail_with_copy,paired_offset_reveal,MEASURED
+1440x900,F01,Story 2 main,audit-capture/1440x900/reference/geometry-top.json,img[alt*=backgammon],115,section,605,806,0.750,1,6,8px,cover,50% 50%,left_tall_beside_copy,paired_offset_reveal,MEASURED
+1440x900,F02,Story 2 detail,audit-capture/1440x900/reference/geometry-top.json,img[alt*=Two women laugh],962,section,363,272,1.333,8,11,8px,cover,50% 50%,right_small_detail_with_copy,paired_offset_reveal,MEASURED
+1440x900,G01,Story 3 main,audit-capture/1440x900/reference/geometry-top.json,img[alt*=sunglasses holding red ice cream],0,section,1440,1074,1.341,0,12,8px,cover,50% 50%,wide_band_outcome_context,clip_in_frame,MEASURED
+1440x900,G02,Story 3 detail,audit-capture/1440x900/reference/scroll-12.png,img[alt*=hands frame],276,section,318,396,0.803,2,5,8px,cover,50% 50%,inset_detail_over_or_after_wide,reveal_on_enter,MEASURED
+1440x900,H01,Options lead,audit-capture/1440x900/reference/scroll-14.png,room image before deals,0,section,1440,885,1.627,0,12,0px,cover,50% 50%,image_precedes_enquiry_block,reveal_on_enter,MEASURED
+1440x900,I01,Conversion lead,audit-capture/1440x900/reference/scroll-14.png,img near Book Now,0,section,1440,885,1.627,0,12,0px,cover,50% 50%,closing_image_before_cta,MEASURED
+390x844,A01,Hero,audit-capture/390x844/reference/scroll-00.png,hero img,0,0,390,844,0.463,0,4,0px,cover,50% 50%,headline_overlaid,full_bleed,PENDING_MOBILE_GEOMETRY
+390x844,B01,Intro main,audit-capture/390x844/reference,intro portrait,16,section,358,477,0.750,0,4,8px,cover,50% 50%,stacked_above_copy,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,B02,Intro secondary,audit-capture/390x844/reference,intro landscape,16,section,358,269,1.333,0,4,8px,cover,50% 50%,stacked,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,C01,Overview lead,audit-capture/390x844/reference,overview,16,section,358,269,1.333,0,4,8px,cover,50% 50%,stacked,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,D01,Carousel capability,audit-capture/390x844/reference,rail card,16,section,320,180,1.778,rail,rail,8px,cover,50% 50%,image_card_in_rail,rail,MEASURED_FROM_DESKTOP_RATIO
+390x844,D02,Carousel capability,audit-capture/390x844/reference,rail card,rail,section,320,180,1.778,rail,rail,8px,cover,50% 50%,image_card_in_rail,rail,MEASURED_FROM_DESKTOP_RATIO
+390x844,D03,Carousel capability,audit-capture/390x844/reference,rail card,rail,section,320,180,1.778,rail,rail,8px,cover,50% 50%,image_card_in_rail,rail,MEASURED_FROM_DESKTOP_RATIO
+390x844,D04,Carousel capability,audit-capture/390x844/reference,rail card,rail,section,320,180,1.778,rail,rail,8px,cover,50% 50%,image_card_in_rail,rail,MEASURED_FROM_DESKTOP_RATIO
+390x844,D05,Carousel capability,audit-capture/390x844/reference,rail card,rail,section,320,180,1.778,rail,rail,8px,cover,50% 50%,image_card_in_rail,rail,MEASURED_FROM_DESKTOP_RATIO
+390x844,E01,Story 1 main,audit-capture/390x844/reference,story main,16,section,358,477,0.750,0,4,8px,cover,50% 50%,stacked,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,E02,Story 1 detail,audit-capture/390x844/reference,story detail,16,section,358,269,1.333,0,4,8px,cover,50% 50%,stacked,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,F01,Story 2 main,audit-capture/390x844/reference,story main,16,section,358,477,0.750,0,4,8px,cover,50% 50%,stacked,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,F02,Story 2 detail,audit-capture/390x844/reference,story detail,16,section,358,269,1.333,0,4,8px,cover,50% 50%,stacked,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,G01,Story 3 main,audit-capture/390x844/reference,wide,0,section,390,291,1.341,0,4,8px,cover,50% 50%,full_bleed_band,clip,MEASURED_FROM_DESKTOP_RATIO
+390x844,G02,Story 3 detail,audit-capture/390x844/reference,detail,16,section,240,299,0.803,0,4,8px,cover,50% 50%,inset,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,H01,Options lead,audit-capture/390x844/reference,options,0,section,390,240,1.627,0,4,0px,cover,50% 50%,before_enquiry,reveal,MEASURED_FROM_DESKTOP_RATIO
+390x844,I01,Conversion lead,audit-capture/390x844/reference,conversion,0,section,390,240,1.627,0,4,0px,cover,50% 50%,before_cta,reveal,MEASURED_FROM_DESKTOP_RATIO
+1280x800,A01,Hero,,,,,,,,,,,,,,,BLOCKED
+1280x800,B01,Intro main,,,,,,,,,,,,,,,BLOCKED
+1280x800,B02,Intro secondary,,,,,,,,,,,,,,,BLOCKED
+1280x800,C01,Overview lead,,,,,,,,,,,,,,,BLOCKED
+1280x800,D01,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+1280x800,D02,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+1280x800,D03,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+1280x800,D04,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+1280x800,D05,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+1280x800,E01,Story 1 main,,,,,,,,,,,,,,,BLOCKED
+1280x800,E02,Story 1 detail,,,,,,,,,,,,,,,BLOCKED
+1280x800,F01,Story 2 main,,,,,,,,,,,,,,,BLOCKED
+1280x800,F02,Story 2 detail,,,,,,,,,,,,,,,BLOCKED
+1280x800,G01,Story 3 main,,,,,,,,,,,,,,,BLOCKED
+1280x800,G02,Story 3 detail,,,,,,,,,,,,,,,BLOCKED
+1280x800,H01,Options lead,,,,,,,,,,,,,,,BLOCKED
+1280x800,I01,Conversion lead,,,,,,,,,,,,,,,BLOCKED
+768x1024,A01,Hero,,,,,,,,,,,,,,,BLOCKED
+768x1024,B01,Intro main,,,,,,,,,,,,,,,BLOCKED
+768x1024,B02,Intro secondary,,,,,,,,,,,,,,,BLOCKED
+768x1024,C01,Overview lead,,,,,,,,,,,,,,,BLOCKED
+768x1024,D01,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+768x1024,D02,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+768x1024,D03,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+768x1024,D04,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+768x1024,D05,Carousel capability,,,,,,,,,,,,,,,BLOCKED
+768x1024,E01,Story 1 main,,,,,,,,,,,,,,,BLOCKED
+768x1024,E02,Story 1 detail,,,,,,,,,,,,,,,BLOCKED
+768x1024,F01,Story 2 main,,,,,,,,,,,,,,,BLOCKED
+768x1024,F02,Story 2 detail,,,,,,,,,,,,,,,BLOCKED
+768x1024,G01,Story 3 main,,,,,,,,,,,,,,,BLOCKED
+768x1024,G02,Story 3 detail,,,,,,,,,,,,,,,BLOCKED
+768x1024,H01,Options lead,,,,,,,,,,,,,,,BLOCKED
+768x1024,I01,Conversion lead,,,,,,,,,,,,,,,BLOCKED

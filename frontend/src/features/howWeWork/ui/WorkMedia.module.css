@@ -1,0 +1,118 @@
+.media {
+  position: absolute;
+  left: calc(72 * var(--u));
+  top: calc(465 * var(--u));
+  z-index: 4;
+  width: calc(575 * var(--u));
+  margin: 0;
+  pointer-events: auto;
+}
+
+.frame {
+  position: relative;
+  width: calc(216 * var(--u));
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0;
+  background: var(--work-ink);
+}
+
+.visual {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.soundButton {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--work-paper);
+  cursor: pointer;
+}
+
+.soundButton:focus,
+.soundButton:focus-visible {
+  z-index: 80;
+  outline: 2px solid var(--work-lime);
+  outline-offset: -4px;
+}
+
+.soundIcon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgb(15 19 34 / 0.62);
+}
+
+.soundIcon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.caption {
+  display: block;
+  margin-top: calc(16 * var(--u));
+  color: var(--work-ink);
+  font: 600 calc(14 * var(--u)) / 1.2 var(--work-body);
+}
+
+.note {
+  display: block;
+  max-width: calc(575 * var(--u));
+  margin: calc(9 * var(--u)) 0 0;
+  color: rgb(15 19 34 / 0.82);
+  font: 400 calc(10 * var(--u)) / 1.35 var(--work-mono);
+  letter-spacing: 0.12em;
+}
+
+@media (max-width: 767px) {
+  .media {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    margin: 0;
+  }
+
+  .frame {
+    width: min(100%, 220px);
+  }
+
+  .caption {
+    margin-top: 12px;
+    font-size: 13px;
+  }
+
+  .note {
+    max-width: 100%;
+    margin-top: 8px;
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    max-width: 42rem;
+    margin: 0 24px 24px;
+  }
+
+  .frame {
+    width: min(216px, 70vw);
+  }
+}

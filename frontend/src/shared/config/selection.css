@@ -1,0 +1,12 @@
+/* Install once at the app root AFTER theme tokens. Native selection only. */
+::selection {
+  background-color: var(--site-selection-bg, #c7e56b);
+  color: var(--site-selection-fg, #182017);
+  text-shadow: none;
+}
+
+::-moz-selection {
+  background-color: var(--site-selection-bg, #c7e56b);
+  color: var(--site-selection-fg, #182017);
+  text-shadow: none;
+}

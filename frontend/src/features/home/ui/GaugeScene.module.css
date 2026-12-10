@@ -1,0 +1,158 @@
+.section {
+  --scene-dark: #0f1322;
+  --scene-light: #f0eee7;
+  --scene-lime: #9cc41c;
+  --scene-ink: #191a1e;
+  --gauge-track: #e7e4da;
+  --scene-muted: #77756b;
+  --gauge-tick: #bfbcae;
+  --scene-body: #494943;
+  position: relative;
+  width: 100%;
+  isolation: isolate;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  /* SSR / no-JS: final light canvas. Motion boot paints dark entry. */
+  background: var(--scene-light);
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--scene-lime);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--scene-lime) 16%, transparent);
+  opacity: 0;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 100svh;
+  padding: 78px 24px 64px;
+  color: var(--scene-ink);
+  text-align: center;
+}
+
+.meterWrap {
+  width: min(420px, 100%);
+  flex: none;
+  transform-origin: 50% 58%;
+}
+
+.meter {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.heading {
+  max-width: 440px;
+  margin: 70px 0 0;
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.description {
+  max-width: 390px;
+  margin: 18px 0 0;
+  font-size: 17px;
+  line-height: 28px;
+  color: var(--scene-body);
+}
+
+.honesty {
+  max-width: 390px;
+  margin: 12px 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--scene-muted);
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .meterWrap {
+    width: min(390px, 100%);
+  }
+
+  .heading {
+    font-size: 42px;
+    margin-top: 54px;
+  }
+}
+
+@media (max-width: 767px) {
+  .content {
+    padding: 84px 24px 48px;
+  }
+
+  .meterWrap {
+    width: min(320px, 100%);
+  }
+
+  .heading {
+    font-size: 34px;
+    margin-top: 36px;
+  }
+
+  .description {
+    font-size: 16px;
+    line-height: 25px;
+  }
+}
+
+@media (max-width: 389px) {
+  .content {
+    padding-inline: 20px;
+  }
+
+  .meterWrap {
+    width: min(280px, 100%);
+  }
+
+  .heading {
+    font-size: 30px;
+    margin-top: 30px;
+  }
+
+  .description {
+    font-size: 15px;
+    line-height: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .particles {
+    display: none;
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "base": "http://localhost:3000",
+  "deps": {
+    "matter-js": "0.20.0",
+    "gsap": "3.15.1"
+  },
+  "tokens": {
+    "panel": "--about-accent / --signal #9cc41c",
+    "ink": "--about-navy #0f1322",
+    "paper": "--about-paper / --paper #f0eee7"
+  },
+  "results": [
+    {
+      "id": "desktop-layout",
+      "pass": true,
+      "detail": "tiles=6 cols=526.312px 697.688px overflow=false physicsReady=1"
+    },
+    {
+      "id": "click-select",
+      "pass": true,
+      "detail": "pressed=true status=Selected: Finance & Accounting href=/contact?service=finance"
+    },
+    {
+      "id": "drag-move",
+      "pass": true,
+      "detail": "before=translate3d(15.0059px, 227.447px, 0px) rotate(-0.4908rad) after=translate3d(59.8961px, 207.992px, 0px) rotate(-0.261233rad) pressed=true"
+    },
+    {
+      "id": "collision",
+      "pass": true,
+      "detail": "techBefore=translate3d(354.117px, 209.597px, 0px) rotate(0.003899rad) techAfter=translate3d(439.855px, 206.176px, 0px) rotate(0.648606rad)"
+    },
+    {
+      "id": "bounds",
+      "pass": false,
+      "detail": "inBounds=false"
+    },
+    {
+      "id": "mobile-390",
+      "pass": true,
+      "detail": "{\"overflowX\":false,\"tiles\":6,\"stacked\":true}"
+    },
+    {
+      "id": "reduced-motion",
+      "pass": true,
+      "detail": "physicsReady=0 tiles=6 href=/contact?service=hosting"
+    }
+  ],
+  "passed": false
+}

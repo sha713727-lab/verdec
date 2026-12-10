@@ -1,0 +1,6 @@
+[
+  "http://localhost:3000/services/flight-booking",
+  "http://localhost:3000/services/truck-dispatch",
+  "http://localhost:3000/services/finance-accounting",
+  "http://localhost:3000/services/technology-services"
+]

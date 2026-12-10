@@ -1,0 +1,17 @@
+{
+  "contactBits": {
+    "title": "LET’S BUILDSOMETHING SMART",
+    "email": "hello@vordec.com",
+    "hasForm": false,
+    "hasFooter": false,
+    "circleW": 179,
+    "links": [
+      "Services↗"
+    ]
+  },
+  "submitState": {
+    "alert": "Full name is required.",
+    "step": "details"
+  },
+  "errors": []
+}

@@ -1,0 +1,19 @@
+:root {
+  --admin-sidebar: #111f2c;
+  --admin-sidebar-text: #e6ebef;
+  --admin-sidebar-muted: #a7b2bd;
+  --admin-sidebar-active: #465d35;
+  --admin-background: #f7f8f9;
+  --admin-surface: #ffffff;
+  --admin-text: #141c25;
+  --admin-muted: #606a75;
+  --admin-border: #e3e7eb;
+  --admin-primary: #405b33;
+  --admin-primary-hover: #32492a;
+  --admin-lime: #c9f34c;
+  --admin-focus: #6e943c;
+  --admin-radius: 10px;
+  --admin-sidebar-width: 240px;
+  --admin-topbar-height: 64px;
+  --admin-font: system-ui, -apple-system, "Segoe UI", sans-serif;
+}

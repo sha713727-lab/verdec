@@ -1,0 +1,15 @@
+---
+description: Performance budgets, caching, security, and serverless discipline
+alwaysApply: true
+---
+
+# Performance and security
+
+- Fonts: `next/font` self-hosted only; necessary weights/subsets; initial route fonts ≤ 80 KiB transferred. No runtime font-provider CSS.
+- Budgets (initial): LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1; JS ≤ 150 KiB compressed; CSS ≤ 40 KiB; total ≤ 500 KiB; HTML+RSC ≤ 100 KiB.
+- Caching: document public vs request-specific reads. No shared public cache for sessions/personalized data. Use `'use cache'` with explicit `cacheLife`/tags when appropriate.
+- Data: server features call owning APIs directly (not own Route Handlers). Validate payloads; abortable deadlines (5s read / 10s write); no automatic retries by default.
+- Mutations: validate input, authorize, return typed safe results. Honest empty/error/loading states — never merge them.
+- Secrets stay server-side. `NEXT_PUBLIC_*` is public. Mark secret modules `server-only`. Minimal serializable props across the boundary.
+- Serverless: stateless correctness; no process-local sessions/rate counters. Fail closed when required config or limiters are missing.
+- Images: `next/image`, real dimensions/sizes/alt; LCP image not lazy-loaded. Asset budgets: mobile LCP ≤ 120 KiB, desktop ≤ 200 KiB.

@@ -1,0 +1,606 @@
+{
+  "url": "https://mkvision.studio/over-ons/",
+  "capturedAt": "2026-12-07T14:56:36.194Z",
+  "viewports": {
+    "desktop-1440": {
+      "w": 1440,
+      "h": 900,
+      "scrollHeight": 10504,
+      "bodyBg": "rgb(11, 20, 35)",
+      "h1": "Wij helpen merkendie graag anders zijn",
+      "h1Style": {
+        "font": "Geist, Aeonik, sans-serif",
+        "size": "106.56px",
+        "weight": "600",
+        "lineHeight": "106.56px",
+        "letterSpacing": "-6.3936px"
+      },
+      "libs": {
+        "gsap": false,
+        "scrollTrigger": false
+      },
+      "sections": [
+        {
+          "id": "mk-s0",
+          "cls": "mk-hv mk-hv--card section",
+          "text": "STUDIO IN BEVERWIJK · WERKT DOOR HEEL NEDERLAND\n\nWij helpen merkendie graag ande",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 963
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "144px 57.6px 63px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s1",
+          "cls": "text-block section",
+          "text": "ONS\nVERHAAL\n\nWe\nwerken\npersoonlijk,\nduidelijk\nen\nzonder\ngedoe\n\nOntwerp en techni",
+          "box": {
+            "x": 0,
+            "y": 1073,
+            "w": 1440,
+            "h": 355.9375
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "100px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s2",
+          "cls": "image-block section",
+          "text": "",
+          "box": {
+            "x": 0,
+            "y": 1428.9375,
+            "w": 1440,
+            "h": 200
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "100px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s3",
+          "cls": "mk-values section",
+          "text": "DIT VINDEN WE BELANGRIJK\n\nEen goede website voelt logisch,\nwerkt snel en past bi",
+          "box": {
+            "x": 0,
+            "y": 1727.9375,
+            "w": 1440,
+            "h": 1282.078125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "120px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s4",
+          "cls": "mk-team section",
+          "text": "De makers achter MK Vision\nMarvin Koren\nOwner · Design & Development\nMarvin Kore",
+          "box": {
+            "x": 0,
+            "y": 3010.015625,
+            "w": 1440,
+            "h": 899.921875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "120px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s5",
+          "cls": "mk-ttm section",
+          "text": "WAAROM EEN STUDIO MET KORTE LIJNEN?\n\nSneller schakelen,\nmet mensen die je\nprojec",
+          "box": {
+            "x": 0,
+            "y": 4008.9375,
+            "w": 1440,
+            "h": 1578.671875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "126px 0px 162px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "id": "mk-s6",
+          "cls": "numbers-block section",
+          "text": "Volg\nons\nvoor\nhet\nlaatste\nwerk\nInstagram\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST A",
+          "box": {
+            "x": 0,
+            "y": 5587.609375,
+            "w": 1440,
+            "h": 983.21875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "150px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s7",
+          "cls": "mk-logos mk-plogos section",
+          "text": "JE BENT IN GOED GEZELSCHAP\n\nWerk waar we\nachter staan\nBekijk projecten",
+          "box": {
+            "x": 0,
+            "y": 6669.828125,
+            "w": 1440,
+            "h": 1213.109375
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "140px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s8",
+          "cls": "mk-rq section",
+          "text": "“De foto's die Marvin heeft gemaakt zijn echt schitterend. Er zijn al diverse ou",
+          "box": {
+            "x": 0,
+            "y": 7981.9375,
+            "w": 1440,
+            "h": 846.96875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "120px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": null,
+          "cls": "mk-need section",
+          "text": "Vertel ons wat je nodig hebt.\nIk zoek\nkies of sleep hieronder wat je nodig hebt\n",
+          "box": {
+            "x": 0,
+            "y": 8718.90625,
+            "w": 1440,
+            "h": 885.125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "140px 0px 110px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": null,
+          "cls": "footer section mk-ft mk-ft--tib",
+          "text": "WE ZIJN ONLINE\n\nZeg gerust hi.\nStart een project\n\nOf mail ons op hello@mkvision.",
+          "box": {
+            "x": 0,
+            "y": 9604.03125,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "0px",
+          "background": "rgb(11, 20, 35)",
+          "color": "rgb(244, 241, 237)"
+        }
+      ],
+      "hasNeed": true,
+      "hasTtm": true,
+      "hasRq": true,
+      "numbersText": "Volg\nons\nvoor\nhet\nlaatste\nwerk\nInstagram\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7"
+    },
+    "desktop-1280": {
+      "w": 1280,
+      "h": 800,
+      "scrollHeight": 9364,
+      "bodyBg": "rgb(11, 20, 35)",
+      "h1": "Wij helpen merkendie graag anders zijn",
+      "h1Style": {
+        "font": "Geist, Aeonik, sans-serif",
+        "size": "94.72px",
+        "weight": "600",
+        "lineHeight": "94.72px",
+        "letterSpacing": "-5.6832px"
+      },
+      "libs": {
+        "gsap": false,
+        "scrollTrigger": false
+      },
+      "sections": [
+        {
+          "id": "mk-s0",
+          "cls": "mk-hv mk-hv--card section",
+          "text": "STUDIO IN BEVERWIJK · WERKT DOOR HEEL NEDERLAND\n\nWij helpen merkendie graag ande",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1280,
+            "h": 856
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "128px 51.2px 56px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s1",
+          "cls": "text-block section",
+          "text": "ONS\nVERHAAL\n\nWe\nwerken\npersoonlijk,\nduidelijk\nen\nzonder\ngedoe\n\nOntwerp en techni",
+          "box": {
+            "x": 0,
+            "y": 966,
+            "w": 1280,
+            "h": 316.375
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "88.8889px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s2",
+          "cls": "image-block section",
+          "text": "",
+          "box": {
+            "x": 0,
+            "y": 1282.375,
+            "w": 1280,
+            "h": 177.75
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "88.8889px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s3",
+          "cls": "mk-values section",
+          "text": "DIT VINDEN WE BELANGRIJK\n\nEen goede website voelt logisch,\nwerkt snel en past bi",
+          "box": {
+            "x": 0,
+            "y": 1548.125,
+            "w": 1280,
+            "h": 1139.4375
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "106.667px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s4",
+          "cls": "mk-team section",
+          "text": "De makers achter MK Vision\nMarvin Koren\nOwner · Design & Development\nMarvin Kore",
+          "box": {
+            "x": 0,
+            "y": 2687.5625,
+            "w": 1280,
+            "h": 799.921875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "106.667px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s5",
+          "cls": "mk-ttm section",
+          "text": "WAAROM EEN STUDIO MET KORTE LIJNEN?\n\nSneller schakelen,\nmet mensen die je\nprojec",
+          "box": {
+            "x": 0,
+            "y": 3575.484375,
+            "w": 1280,
+            "h": 1422.796875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "112px 0px 144px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "id": "mk-s6",
+          "cls": "numbers-block section",
+          "text": "Volg\nons\nvoor\nhet\nlaatste\nwerk\nInstagram\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST A",
+          "box": {
+            "x": 0,
+            "y": 4998.28125,
+            "w": 1280,
+            "h": 881.265625
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "133.333px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s7",
+          "cls": "mk-logos mk-plogos section",
+          "text": "JE BENT IN GOED GEZELSCHAP\n\nWerk waar we\nachter staan\nBekijk projecten",
+          "box": {
+            "x": 0,
+            "y": 5967.546875,
+            "w": 1280,
+            "h": 1078.296875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "124.444px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s8",
+          "cls": "mk-rq section",
+          "text": "“De foto's die Marvin heeft gemaakt zijn echt schitterend. Er zijn al diverse ou",
+          "box": {
+            "x": 0,
+            "y": 7133.84375,
+            "w": 1280,
+            "h": 752.78125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "106.667px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": null,
+          "cls": "mk-need section",
+          "text": "Vertel ons wat je nodig hebt.\nIk zoek\nkies of sleep hieronder wat je nodig hebt\n",
+          "box": {
+            "x": 0,
+            "y": 7776.625,
+            "w": 1280,
+            "h": 787.171875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "124.444px 0px 97.7778px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": null,
+          "cls": "footer section mk-ft mk-ft--tib",
+          "text": "WE ZIJN ONLINE\n\nZeg gerust hi.\nStart een project\n\nOf mail ons op hello@mkvision.",
+          "box": {
+            "x": 0,
+            "y": 8563.796875,
+            "w": 1280,
+            "h": 800
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "0px",
+          "background": "rgb(11, 20, 35)",
+          "color": "rgb(244, 241, 237)"
+        }
+      ],
+      "hasNeed": true,
+      "hasTtm": true,
+      "hasRq": true,
+      "numbersText": "Volg\nons\nvoor\nhet\nlaatste\nwerk\nInstagram\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7"
+    },
+    "mobile-390": {
+      "w": 390,
+      "h": 844,
+      "scrollHeight": 12696,
+      "bodyBg": "rgb(11, 20, 35)",
+      "h1": "Wij helpen merkendie graag anders zijn",
+      "h1Style": {
+        "font": "Geist, Aeonik, sans-serif",
+        "size": "44px",
+        "weight": "600",
+        "lineHeight": "44px",
+        "letterSpacing": "-2.64px"
+      },
+      "libs": {
+        "gsap": false,
+        "scrollTrigger": false
+      },
+      "sections": [
+        {
+          "id": "mk-s0",
+          "cls": "mk-hv mk-hv--card section",
+          "text": "STUDIO IN BEVERWIJK · WERKT DOOR HEEL NEDERLAND\n\nWij helpen merkendie graag ande",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 801.78125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "135.04px 16px 59.08px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s1",
+          "cls": "text-block section",
+          "text": "ONS\nVERHAAL\n\nWe\nwerken\npersoonlijk,\nduidelijk\nen\nzonder\ngedoe\n\nOntwerp en techni",
+          "box": {
+            "x": 0,
+            "y": 801.78125,
+            "w": 390,
+            "h": 474.171875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "63.8646px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s2",
+          "cls": "image-block section",
+          "text": "",
+          "box": {
+            "x": 0,
+            "y": 1385.953125,
+            "w": 390,
+            "h": 170.28125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "85.1528px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s3",
+          "cls": "mk-values section",
+          "text": "DIT VINDEN WE BELANGRIJK\n\nEen goede website voelt logisch,\nwerkt snel en past bi",
+          "box": {
+            "x": 0,
+            "y": 1649.0625,
+            "w": 390,
+            "h": 2547.3125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "102.183px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s4",
+          "cls": "mk-team section",
+          "text": "De makers achter MK Vision\nMarvin Koren\nOwner · Design & Development\nMarvin Kore",
+          "box": {
+            "x": 0,
+            "y": 4196.375,
+            "w": 390,
+            "h": 1710.125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "102.183px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s5",
+          "cls": "mk-ttm section",
+          "text": "WAAROM EEN STUDIO MET KORTE LIJNEN?\n\nSneller schakelen,\nmet mensen die je\nprojec",
+          "box": {
+            "x": 0,
+            "y": 5999.328125,
+            "w": 390,
+            "h": 2293.125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "118.16px 0px 151.92px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)"
+        },
+        {
+          "id": "mk-s6",
+          "cls": "numbers-block section",
+          "text": "Volg\nons\nvoor\nhet\nlaatste\nwerk\nInstagram\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST A",
+          "box": {
+            "x": 0,
+            "y": 8292.453125,
+            "w": 390,
+            "h": 635.078125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "85.1528px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s7",
+          "cls": "mk-logos mk-plogos section",
+          "text": "JE BENT IN GOED GEZELSCHAP\n\nWerk waar we\nachter staan\nBekijk projecten",
+          "box": {
+            "x": 0,
+            "y": 9020.359375,
+            "w": 390,
+            "h": 1044.1875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "119.214px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": "mk-s8",
+          "cls": "mk-rq section",
+          "text": "“De foto's die Marvin heeft gemaakt zijn echt schitterend. Er zijn al diverse ou",
+          "box": {
+            "x": 0,
+            "y": 10157.375,
+            "w": 390,
+            "h": 773.125
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "102.183px 0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": null,
+          "cls": "mk-need section",
+          "text": "Vertel ons wat je nodig hebt.\nIk zoek\nkies of sleep hieronder wat je nodig hebt\n",
+          "box": {
+            "x": 0,
+            "y": 10820.5,
+            "w": 390,
+            "h": 789.75
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "76.6376px 0px 59.607px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 241, 237)"
+        },
+        {
+          "id": null,
+          "cls": "footer section mk-ft mk-ft--tib",
+          "text": "WE ZIJN ONLINE\n\nZeg gerust hi.\nStart een project\n\nOf mail ons op hello@mkvision.",
+          "box": {
+            "x": 0,
+            "y": 11610.25,
+            "w": 390,
+            "h": 1085.875
+          },
+          "display": "block",
+          "position": "relative",
+          "padding": "0px",
+          "background": "rgb(11, 20, 35)",
+          "color": "rgb(244, 241, 237)"
+        }
+      ],
+      "hasNeed": true,
+      "hasTtm": true,
+      "hasRq": true,
+      "numbersText": "Volg\nons\nvoor\nhet\nlaatste\nwerk\nInstagram\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7\n\nPROJECTEN IN ONS PORTFOLIO\n\n17\n\nVAST AANSPREEKPUNT\n\n1\n\nDISCIPLINES ONDER ÉÉN DAK\n\n4\n\nMONITORING NA LIVEGANG\n\n24/7"
+    }
+  }
+}

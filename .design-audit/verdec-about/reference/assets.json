@@ -1,0 +1,16 @@
+{
+  "note": "Reference media inspected visually only — do not hotlink.",
+  "slots": {
+    "hero": "/images/about/about-hero.jpg",
+    "story": "/images/about/gallery/gallery-01-office.webp",
+    "person1": "/images/about/team/vordech-team-male.webp",
+    "person2": "/images/about/team/vordech-team-02.webp",
+    "gallery": [
+      "/images/about/gallery/gallery-01-office.webp",
+      "/images/about/gallery/gallery-02-pitch.webp",
+      "/images/about/gallery/gallery-03-entrance.webp",
+      "/images/about/gallery/gallery-04-team-male.webp",
+      "/images/about/gallery/gallery-05-team-female.webp"
+    ]
+  }
+}

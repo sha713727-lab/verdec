@@ -1,0 +1,135 @@
+/* Intro anchors/statement + B01/B02/B03 editorial stagger. */
+.vd-detail .vd-intro {
+  background: var(--vd-light);
+  padding: clamp(48px, 7vw, 96px) 0 clamp(24px, 3vw, 40px);
+  display: grid;
+  gap: 0;
+  justify-items: center;
+}
+
+.vd-detail .vd-anchors {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 12px;
+  width: var(--vd-c);
+}
+
+.vd-detail .vd-anchors a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border: 1px solid var(--vd-ink);
+  border-radius: var(--r-pill);
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.vd-detail .vd-statement {
+  width: min(56%, 42rem);
+  margin-block-start: clamp(64px, 0.11 * 85.5vw, 160px);
+  text-align: center;
+  display: grid;
+  gap: 18px;
+  justify-items: center;
+}
+
+.vd-detail .vd-statement-text {
+  font-family: var(--vd-display);
+  font-size: clamp(27px, 2.2vw, 44px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-weight: 550;
+}
+
+.vd-detail .vd-editorial {
+  background: var(--vd-light);
+  padding-block: 0 clamp(48px, 10cqw, 120px);
+}
+
+.vd-detail .vd-editorial-grid {
+  display: grid;
+  grid-template-columns: 40% 10% 50%;
+  align-items: stretch;
+  padding-block-start: clamp(40px, 0.1 * 85.5vw, 120px);
+}
+
+.vd-detail .vd-editorial-left {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10cqw;
+}
+
+.vd-detail .vd-b01 {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+}
+
+.vd-detail .vd-b03 {
+  width: 60%;
+  margin-inline: auto;
+  aspect-ratio: 4 / 3;
+}
+
+.vd-detail .vd-editorial-right {
+  grid-column: 3;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.vd-detail .vd-editorial-copy {
+  width: 76%;
+  padding-block-start: clamp(0px, 5cqw, 100px);
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  margin-bottom: clamp(24px, 4cqw, 48px);
+}
+
+.vd-detail .vd-editorial-copy a {
+  width: fit-content;
+  max-width: 100%;
+  justify-self: start;
+}
+
+.vd-detail .vd-editorial-copy h2 {
+  font-size: clamp(28px, 3.2vw, 48px);
+  max-width: 14ch;
+}
+
+.vd-detail .vd-b02 {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  margin-block-start: auto;
+}
+
+@media (max-width: 767px) {
+  .vd-detail .vd-statement {
+    width: min(88%, 36rem);
+    margin-block-start: clamp(48px, 12vw, 96px);
+  }
+
+  .vd-detail .vd-editorial-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .vd-detail .vd-editorial-left,
+  .vd-detail .vd-editorial-right {
+    grid-column: 1;
+    gap: 20px;
+  }
+
+  .vd-detail .vd-b03 {
+    width: 72%;
+    margin-inline: 0;
+  }
+
+  .vd-detail .vd-editorial-copy {
+    width: 100%;
+    padding-block-start: 0;
+  }
+}

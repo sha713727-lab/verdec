@@ -1,0 +1,27 @@
+.note {
+  border: 1px solid var(--admin-border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--admin-surface) 92%, #9cc41c 8%);
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--admin-muted);
+  line-height: 1.45;
+}
+
+.summary {
+  color: var(--admin-text);
+  margin: 0 0 6px;
+}
+
+.meta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.link {
+  color: var(--admin-accent, #556e0d);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

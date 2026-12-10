@@ -1,0 +1,84 @@
+{
+  "viewport": {
+    "w": 1431,
+    "h": 771
+  },
+  "effects": [
+    {
+      "id": "cta-geometry",
+      "note": "Accent filled rect CTAs with circular icon disc — DEFAULT hover 240-320ms"
+    },
+    {
+      "id": "benefits-asymmetric",
+      "note": "Four-track 3+2 empty grid confirmed in F04/F05 screenshots"
+    },
+    {
+      "id": "stats-gallery",
+      "note": "Combined dark composition; stats loop + photo drag rail independent"
+    },
+    {
+      "id": "logo-slider",
+      "note": "Two-row geometric shapes with drag cue — implement Draggable"
+    }
+  ],
+  "geometry": {
+    "scrollHeight": 10082,
+    "h1": {
+      "sel": "h1",
+      "box": {
+        "x": 114.46875,
+        "y": 495.625,
+        "w": 980,
+        "h": 218.125
+      },
+      "padding": "0px",
+      "radius": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "Geist, Aeonik, sans-serif",
+      "size": "105.894px",
+      "weight": "600",
+      "tracking": "-6.35364px",
+      "leading": "105.894px"
+    },
+    "need": true,
+    "ttm": true,
+    "plogos": true,
+    "numbers": {
+      "sel": ".numbers-block",
+      "box": {
+        "x": 0,
+        "y": 5237.09375,
+        "w": 1431,
+        "h": 977.40625
+      },
+      "padding": "149.062px 0px",
+      "radius": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(244, 241, 237)",
+      "font": "Inter, Aeonik, sans-serif",
+      "size": "12px",
+      "weight": "300",
+      "tracking": "normal",
+      "leading": "19.68px"
+    },
+    "values": {
+      "sel": ".mk-values",
+      "box": {
+        "x": 0,
+        "y": 1462.203125,
+        "w": 1431,
+        "h": 1274.015625
+      },
+      "padding": "119.25px 0px",
+      "radius": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(244, 241, 237)",
+      "font": "Inter, Aeonik, sans-serif",
+      "size": "12px",
+      "weight": "300",
+      "tracking": "normal",
+      "leading": "19.68px"
+    }
+  }
+}

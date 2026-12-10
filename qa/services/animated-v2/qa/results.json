@@ -1,0 +1,141 @@
+[
+  {
+    "width": 1440,
+    "columns": 4,
+    "cardWidth": 326.765625,
+    "cardHeight": 414,
+    "gutter": 48.46875,
+    "cardTop": 160.28125,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 1426,
+    "columns": 4,
+    "cardWidth": 323.5,
+    "cardHeight": 409.96875,
+    "gutter": 47.984375,
+    "cardTop": 158.734375,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 1280,
+    "columns": 4,
+    "cardWidth": 289.453125,
+    "cardHeight": 368,
+    "gutter": 43.078125,
+    "cardTop": 142.453125,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 1024,
+    "columns": 4,
+    "cardWidth": 229.765625,
+    "cardHeight": 330,
+    "gutter": 34.453125,
+    "cardTop": 116.953125,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 1023,
+    "columns": 2,
+    "cardWidth": 471.078125,
+    "cardHeight": 360,
+    "gutter": 34.421875,
+    "cardTop": 130.296875,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 768,
+    "columns": 2,
+    "cardWidth": 352.15625,
+    "cardHeight": 360,
+    "gutter": 25.84375,
+    "cardTop": 106.84375,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 600,
+    "columns": 2,
+    "cardWidth": 273.8125,
+    "cardHeight": 360,
+    "gutter": 20.1875,
+    "cardTop": 97.5,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 599,
+    "columns": 1,
+    "cardWidth": 559,
+    "cardHeight": 268,
+    "gutter": 20,
+    "cardTop": 94.546875,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 390,
+    "columns": 1,
+    "cardWidth": 350,
+    "cardHeight": 268,
+    "gutter": 20,
+    "cardTop": 73.75,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "width": 320,
+    "columns": 1,
+    "cardWidth": 280,
+    "cardHeight": 268,
+    "gutter": 20,
+    "cardTop": 73.75,
+    "headingTop": 0,
+    "gap": 12,
+    "horizontalOverflow": false,
+    "allVisible": true,
+    "status": "PASS"
+  },
+  {
+    "hover_all_four": "PASS",
+    "rapid_hover_reversal": "PASS",
+    "keyboard_focus_order": "PASS",
+    "one_shot_reveal": "PASS"
+  },
+  {
+    "no_js_content": "PASS"
+  }
+]

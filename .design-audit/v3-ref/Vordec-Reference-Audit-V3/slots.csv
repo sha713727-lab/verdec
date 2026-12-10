@@ -1,0 +1,69 @@
+service,slot,role,suggested_subject,asset_status,orientation,path
+flight-booking,A01,Hero,Airport terminal with aircraft,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/a01.webp
+flight-booking,B01,Intro main,Traveller at terminal,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/b01.webp
+flight-booking,B02,Intro secondary,Hands checking itinerary on phone,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/b02.webp
+flight-booking,C01,Overview lead,Passenger boarding bridge,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/c01.webp
+flight-booking,D01,Carousel capability,Flight search desk,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/d01.webp
+flight-booking,D02,Carousel capability,Domestic flight aircraft,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/d02.webp
+flight-booking,D03,Carousel capability,International terminal,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/d03.webp
+flight-booking,D04,Carousel capability,Luggage preparation,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/d04.webp
+flight-booking,D05,Carousel capability,Travel support agent,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/d05.webp
+flight-booking,E01,Story 1 main,Passenger reviewing itinerary,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/e01.webp
+flight-booking,E02,Story 1 detail,Passport and generic boarding document without personal data,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/e02.webp
+flight-booking,F01,Story 2 main,Travel consultant helping passenger,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/f01.webp
+flight-booking,F02,Story 2 detail,Hands at laptop with itinerary,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/f02.webp
+flight-booking,G01,Story 3 main,Aircraft wing over clouds,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/g01.webp
+flight-booking,G02,Story 3 detail,Arriving traveller with suitcase,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/g02.webp
+flight-booking,H01,Options lead,Traveller comparing routes,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/h01.webp
+flight-booking,I01,Conversion lead,Airport departure hall,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/flight-booking/i01.webp
+truck-dispatch,A01,Hero,Semi-truck on highway,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/a01.webp
+truck-dispatch,B01,Intro main,Dispatcher working at monitors,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/b01.webp
+truck-dispatch,B02,Intro secondary,Driver preparing vehicle,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/b02.webp
+truck-dispatch,C01,Overview lead,Truck at logistics loading dock,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/c01.webp
+truck-dispatch,D01,Carousel capability,Load planning workstation,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/d01.webp
+truck-dispatch,D02,Carousel capability,Route planning map without legible private data,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/d02.webp
+truck-dispatch,D03,Carousel capability,Dispatcher headset call,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/d03.webp
+truck-dispatch,D04,Carousel capability,Freight loading dock,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/d04.webp
+truck-dispatch,D05,Carousel capability,Paperwork review,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/d05.webp
+truck-dispatch,E01,Story 1 main,Truck moving through distribution yard,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/e01.webp
+truck-dispatch,E02,Story 1 detail,Close-up of truck wheel and trailer,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/e02.webp
+truck-dispatch,F01,Story 2 main,Driver talking with dispatcher,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/f01.webp
+truck-dispatch,F02,Story 2 detail,Dispatcher reviewing logistics schedule,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/f02.webp
+truck-dispatch,G01,Story 3 main,Truck on open road,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/g01.webp
+truck-dispatch,G02,Story 3 detail,Warehouse aerial view,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/g02.webp
+truck-dispatch,H01,Options lead,Truck fleet at depot,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/h01.webp
+truck-dispatch,I01,Conversion lead,Truck departing logistics yard,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/truck-dispatch/i01.webp
+web-hosting,A01,Hero,Wide data center corridor,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/a01.webp
+web-hosting,B01,Intro main,Engineer checking equipment,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/b01.webp
+web-hosting,B02,Intro secondary,Close-up server status indicators,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/b02.webp
+web-hosting,C01,Overview lead,Server room aisle,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/c01.webp
+web-hosting,D01,Carousel capability,Web hosting workstation,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/d01.webp
+web-hosting,D02,Carousel capability,Server rack hardware,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/d02.webp
+web-hosting,D03,Carousel capability,Cloud infrastructure operations desk,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/d03.webp
+web-hosting,D04,Carousel capability,Domain configuration workstation,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/d04.webp
+web-hosting,D05,Carousel capability,Security monitoring desk,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/d05.webp
+web-hosting,E01,Story 1 main,Engineer inspecting server rack,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/e01.webp
+web-hosting,E02,Story 1 detail,Network cable detail,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/e02.webp
+web-hosting,F01,Story 2 main,Support team working,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/f01.webp
+web-hosting,F02,Story 2 detail,Hands configuring equipment,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/f02.webp
+web-hosting,G01,Story 3 main,Data center exterior,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/g01.webp
+web-hosting,G02,Story 3 detail,Rack cooling detail,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/g02.webp
+web-hosting,H01,Options lead,Hosting consultation desk,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/h01.webp
+web-hosting,I01,Conversion lead,Server aisle with clear depth,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/web-hosting/i01.webp
+technology-services,A01,Hero,Software team at studio monitors,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/a01.webp
+technology-services,B01,Intro main,Designer working on interface,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/b01.webp
+technology-services,B02,Intro secondary,Close-up sketchbook and stylus,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/b02.webp
+technology-services,C01,Overview lead,Team reviewing digital prototype,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/c01.webp
+technology-services,D01,Carousel capability,Web development workstation,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/d01.webp
+technology-services,D02,Carousel capability,Mobile application design,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/d02.webp
+technology-services,D03,Carousel capability,Software engineering desk,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/d03.webp
+technology-services,D04,Carousel capability,Quality assurance test setup,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/d04.webp
+technology-services,D05,Carousel capability,Technical consultation,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/d05.webp
+technology-services,E01,Story 1 main,Developers reviewing code,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/e01.webp
+technology-services,E02,Story 1 detail,Hands typing at workstation,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/e02.webp
+technology-services,F01,Story 2 main,Team collaboration session,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/f01.webp
+technology-services,F02,Story 2 detail,Interface design detail,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/f02.webp
+technology-services,G01,Story 3 main,Digital product review,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/g01.webp
+technology-services,G02,Story 3 detail,Laptop with abstract interface,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/g02.webp
+technology-services,H01,Options lead,Project planning workspace,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/h01.webp
+technology-services,I01,Conversion lead,Team discussing next project,NOT PROVIDED - assess existing or generate after measurement,MEASURE FIRST,/vordec-services/technology-services/i01.webp

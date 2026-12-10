@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="vd-art vd-art--finance" viewBox="0 0 208 208" color="#27346B" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<style>
+.vd-art--finance .vd-sheet,.vd-art--finance .vd-bar{transform-box:fill-box;transform-origin:center}
+.vd-art--finance .vd-sheet-back{transform:translate(0,0);transition:transform 540ms cubic-bezier(.22,1,.36,1)}
+.vd-art--finance .vd-sheet-front{transform:translate(0,0);transition:transform 600ms cubic-bezier(.22,1,.36,1)}
+.vd-art--finance .vd-bars{transform:translate(0,0);transition:transform 660ms cubic-bezier(.22,1,.36,1)}
+.vd-art--finance .vd-bar{transform:scaleY(1);transform-origin:center bottom;transition:transform 560ms cubic-bezier(.22,1,.36,1)}
+.vd-art--finance .vd-led{opacity:.65;transition:opacity 300ms cubic-bezier(.22,1,.36,1)}
+.vd-art--finance .vd-accent{opacity:0;transition:opacity 320ms cubic-bezier(.22,1,.36,1)}
+.vd-art--finance .vd-loop{animation:vd-finance-signal 1250ms linear infinite;animation-play-state:paused}
+@keyframes vd-finance-signal{0%{stroke-dashoffset:0;opacity:.35} 50%{opacity:1} 100%{stroke-dashoffset:-24;opacity:.35}}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.vd-art--finance:hover .vd-sheet-back,[data-svc-card]:hover .vd-art--finance .vd-sheet-back{transform:translate(-6px,-8px);}
+.vd-art--finance:hover .vd-sheet-front,[data-svc-card]:hover .vd-art--finance .vd-sheet-front{transform:translate(4px,5px);}
+.vd-art--finance:hover .vd-bars,[data-svc-card]:hover .vd-art--finance .vd-bars{transform:translate(0,-4px);}
+.vd-art--finance:hover .vd-bar-a,[data-svc-card]:hover .vd-art--finance .vd-bar-a{transform:scaleY(1.18);}
+.vd-art--finance:hover .vd-bar-b,[data-svc-card]:hover .vd-art--finance .vd-bar-b{transform:scaleY(1.32);}
+.vd-art--finance:hover .vd-bar-c,[data-svc-card]:hover .vd-art--finance .vd-bar-c{transform:scaleY(1.12);}
+.vd-art--finance:hover .vd-led,[data-svc-card]:hover .vd-art--finance .vd-led{opacity:1;}
+.vd-art--finance:hover .vd-accent,[data-svc-card]:hover .vd-art--finance .vd-accent{opacity:1;}
+.vd-art--finance:hover .vd-loop,[data-svc-card]:hover .vd-art--finance .vd-loop{animation-play-state:running}
+}
+@media (prefers-reduced-motion:no-preference){
+[data-svc-card]:focus-visible .vd-art--finance .vd-sheet-back{transform:translate(-6px,-8px);}
+[data-svc-card]:focus-visible .vd-art--finance .vd-sheet-front{transform:translate(4px,5px);}
+[data-svc-card]:focus-visible .vd-art--finance .vd-bars{transform:translate(0,-4px);}
+[data-svc-card]:focus-visible .vd-art--finance .vd-bar-a{transform:scaleY(1.18);}
+[data-svc-card]:focus-visible .vd-art--finance .vd-bar-b{transform:scaleY(1.32);}
+[data-svc-card]:focus-visible .vd-art--finance .vd-bar-c{transform:scaleY(1.12);}
+[data-svc-card]:focus-visible .vd-art--finance .vd-led{opacity:1;}
+[data-svc-card]:focus-visible .vd-art--finance .vd-accent{opacity:1;}
+[data-svc-card]:focus-visible .vd-art--finance .vd-loop{animation-play-state:running}
+}
+@media(prefers-reduced-motion:reduce){.vd-art--finance *{transition:none!important;animation:none!important}}
+</style>
+<g class="vd-sheet vd-sheet-back"><rect x="28" y="24" width="128" height="152" rx="14"/><path d="M48 52h88M48 74h72" stroke-width="4"/></g>
+<g class="vd-sheet vd-sheet-front"><rect x="52" y="40" width="128" height="152" rx="14"/><circle class="vd-led" cx="76" cy="64" r="5" fill="currentColor" stroke="none"/><path d="M96 64h56M72 92h88M72 114h64" stroke-width="4"/></g>
+<g class="vd-bars"><path class="vd-bar vd-bar-a" d="M72 168V132" stroke-width="7"/><path class="vd-bar vd-bar-b" d="M104 168V108" stroke-width="7"/><path class="vd-bar vd-bar-c" d="M136 168V144" stroke-width="7"/></g>
+<g class="vd-accent" stroke-width="3"><g class="vd-loop"><path d="M72 140h88" stroke-dasharray="6 8"/></g></g>
+</svg>

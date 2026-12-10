@@ -1,0 +1,15 @@
+---
+description: Next.js production baseline — stack, Cache Components, TypeScript, CSS, no demos
+alwaysApply: true
+---
+
+# Next.js production baseline
+
+- Build complete, purposeful production functionality only. Never ship demos, fake APIs, fabricated content, sample credentials, no-op handlers, unfinished controls, or TODO-based features.
+- Stack: Next.js App Router, React, strict TypeScript, Node.js LTS. Package manager: pnpm with a pinned version and one committed lockfile. CI uses `--frozen-lockfile`.
+- Enable `cacheComponents: true` and `partialPrefetching: true`. Use Node.js serverless functions. Omit route-level `runtime` exports; do not use Edge with this model.
+- No custom Webpack, Babel, custom server, or experimental runtimes without a documented requirement.
+- TypeScript: `strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`. Never disable build type checking.
+- Styling: CSS Modules + shared CSS custom properties. Do not mix Tailwind or runtime CSS-in-JS unless the project deliberately records that decision.
+- Prefer native Web APIs and framework features. Add a library only when capability, license, serverless fit, and client cost are understood.
+- Missing required config fails build/init. No localhost/demo defaults in production. No silent mock mode or catch-and-ignore.

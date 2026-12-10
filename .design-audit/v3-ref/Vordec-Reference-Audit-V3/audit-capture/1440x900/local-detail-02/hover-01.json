@@ -1,0 +1,236 @@
+{
+  "before": [
+    {
+      "tag": "H1",
+      "classes": "",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 72,
+        "y": 217.078125,
+        "width": 460.8125,
+        "height": 231.328125,
+        "top": 217.078125,
+        "right": 532.8125,
+        "bottom": 448.40625,
+        "left": 72
+      }
+    },
+    {
+      "tag": "DIV",
+      "classes": "vd-hero-copy vd-revealed",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 576,
+        "height": 675,
+        "top": 0,
+        "right": 576,
+        "bottom": 675,
+        "left": 0
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "H1",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 72,
+            "y": 217.078125,
+            "width": 460.8125,
+            "height": 231.328125,
+            "top": 217.078125,
+            "right": 532.8125,
+            "bottom": 448.40625,
+            "left": 72
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-hero-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 576,
+            "height": 675,
+            "top": 0,
+            "right": 576,
+            "bottom": 675,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 125,
+      "state": [
+        {
+          "tag": "H1",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 72,
+            "y": 217.078125,
+            "width": 460.8125,
+            "height": 231.328125,
+            "top": 217.078125,
+            "right": 532.8125,
+            "bottom": 448.40625,
+            "left": 72
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-hero-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 576,
+            "height": 675,
+            "top": 0,
+            "right": 576,
+            "bottom": 675,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 225,
+      "state": [
+        {
+          "tag": "H1",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 72,
+            "y": 217.078125,
+            "width": 460.8125,
+            "height": 231.328125,
+            "top": 217.078125,
+            "right": 532.8125,
+            "bottom": 448.40625,
+            "left": 72
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-hero-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 576,
+            "height": 675,
+            "top": 0,
+            "right": 576,
+            "bottom": 675,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 412,
+      "state": [
+        {
+          "tag": "H1",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 72,
+            "y": 217.078125,
+            "width": 460.8125,
+            "height": 231.328125,
+            "top": 217.078125,
+            "right": 532.8125,
+            "bottom": 448.40625,
+            "left": 72
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-hero-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 576,
+            "height": 675,
+            "top": 0,
+            "right": 576,
+            "bottom": 675,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "ms": 802,
+      "state": [
+        {
+          "tag": "H1",
+          "classes": "",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 72,
+            "y": 217.078125,
+            "width": 460.8125,
+            "height": 231.328125,
+            "top": 217.078125,
+            "right": 532.8125,
+            "bottom": 448.40625,
+            "left": 72
+          }
+        },
+        {
+          "tag": "DIV",
+          "classes": "vd-hero-copy vd-revealed",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 576,
+            "height": 675,
+            "top": 0,
+            "right": 576,
+            "bottom": 675,
+            "left": 0
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Keep your business moving."
+}

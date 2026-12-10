@@ -1,0 +1,128 @@
+{
+  "routes": {
+    "flight-booking": {
+      "dataService": "flight-booking",
+      "h1": "Every journey begins somewhere.",
+      "overflow": false,
+      "imgs": [
+        {
+          "slot": "hero",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Fflight-booking%2Fhero.webp&w=1920&q=75",
+          "naturalWidth": 1254,
+          "complete": true
+        },
+        {
+          "slot": "overview",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Fflight-booking%2Foverview.webp&w=640&q=75",
+          "naturalWidth": 576,
+          "complete": true
+        },
+        {
+          "slot": "story",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Fflight-booking%2Fstory.webp&w=1200&q=75",
+          "naturalWidth": 773,
+          "complete": true
+        }
+      ],
+      "wrongDecoded": [],
+      "cta": "/contact?service=travel",
+      "consoleErrors": []
+    },
+    "truck-dispatch": {
+      "dataService": "truck-dispatch",
+      "h1": "Keep your business moving.",
+      "overflow": false,
+      "imgs": [
+        {
+          "slot": "hero",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ftruck-dispatch%2Fhero.webp&w=1080&q=75",
+          "naturalWidth": 864,
+          "complete": true
+        },
+        {
+          "slot": "overview",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ftruck-dispatch%2Foverview.webp&w=750&q=75",
+          "naturalWidth": 720,
+          "complete": true
+        },
+        {
+          "slot": "story",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ftruck-dispatch%2Fstory.webp&w=1920&q=75",
+          "naturalWidth": 619,
+          "complete": true
+        }
+      ],
+      "wrongDecoded": [],
+      "cta": "/contact?service=dispatch",
+      "consoleErrors": []
+    },
+    "finance-accounting": {
+      "dataService": "finance-accounting",
+      "h1": "Books that stay clear.",
+      "overflow": false,
+      "imgs": [
+        {
+          "slot": "hero",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ffinance-accounting%2Fhero.webp&w=1920&q=75",
+          "naturalWidth": 1254,
+          "complete": true
+        },
+        {
+          "slot": "overview",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ffinance-accounting%2Foverview.webp&w=640&q=75",
+          "naturalWidth": 576,
+          "complete": true
+        },
+        {
+          "slot": "story",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ffinance-accounting%2Fstory.webp&w=750&q=75",
+          "naturalWidth": 720,
+          "complete": true
+        }
+      ],
+      "wrongDecoded": [],
+      "cta": "/contact?service=finance",
+      "consoleErrors": []
+    },
+    "technology-services": {
+      "dataService": "technology-services",
+      "h1": "Build what comes next.",
+      "overflow": false,
+      "imgs": [
+        {
+          "slot": "hero",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ftechnology-services%2Fhero.webp&w=828&q=75",
+          "naturalWidth": 758,
+          "complete": true
+        },
+        {
+          "slot": "story",
+          "src": "http://localhost:3010/_next/image?url=%2Fvordec-services%2Ftechnology-services%2Fstory.webp&w=750&q=75",
+          "naturalWidth": 720,
+          "complete": true
+        }
+      ],
+      "wrongDecoded": [],
+      "cta": "/contact?service=technology",
+      "consoleErrors": []
+    }
+  },
+  "unknown": {
+    "status": 200,
+    "h1": "404"
+  },
+  "picker": [
+    "/services/flight-booking",
+    "/services/truck-dispatch",
+    "/services/finance-accounting",
+    "/services/technology-services"
+  ],
+  "home": {
+    "title": "VORDECH",
+    "ok": true
+  },
+  "contact": {
+    "title": "Contact · VORDECH",
+    "form": true
+  }
+}

@@ -1,0 +1,6 @@
+reference/
+actual/
+*.png
+*.jpg
+*.webp
+!measurement-lock.json

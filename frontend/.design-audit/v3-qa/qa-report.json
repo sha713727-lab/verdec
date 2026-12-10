@@ -1,0 +1,36 @@
+{
+  "pass": true,
+  "errors": [],
+  "report": [
+    {
+      "label": "desk-truck-dispatch",
+      "slug": "truck-dispatch",
+      "h1": "Loads that stay coordinated.",
+      "service": "truck-dispatch",
+      "slotCount": 17,
+      "railCards": 5,
+      "bad": [],
+      "dups": []
+    },
+    {
+      "label": "desk-finance-accounting",
+      "slug": "finance-accounting",
+      "h1": "Numbers you can stand behind.",
+      "service": "finance-accounting",
+      "slotCount": 17,
+      "railCards": 5,
+      "bad": [],
+      "dups": []
+    },
+    {
+      "label": "desk-technology-services",
+      "slug": "technology-services",
+      "h1": "Build with clear milestones.",
+      "service": "technology-services",
+      "slotCount": 17,
+      "railCards": 5,
+      "bad": [],
+      "dups": []
+    }
+  ]
+}

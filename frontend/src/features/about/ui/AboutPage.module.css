@@ -1,0 +1,53 @@
+.page {
+  --about-accent: var(--signal, #9cc41c);
+  --about-on-accent: #0f1322;
+  --about-dark: #0f1322;
+  --about-dark-raised: #171c31;
+  --about-light: var(--paper, #f0eee7);
+  --about-card-light: #f7f5ef;
+  --about-ink: #0f1322;
+  --about-on-dark: #f1efe8;
+  --about-muted-light: #45443f;
+  --about-muted-dark: #b9bdcf;
+  --about-line: rgba(241, 239, 232, 0.14);
+  --about-glow: color-mix(in srgb, var(--about-accent) 40%, transparent);
+  --about-navy: var(--about-dark);
+  --about-deep-card: var(--about-dark-raised);
+  --about-review-card: #10142a;
+  --about-paper: var(--about-light);
+  --about-white: var(--about-on-dark);
+  --about-gutter: clamp(20px, 4.44vw, 96px);
+  --about-max: 1680px;
+  --about-gap: clamp(16px, 2.22vw, 40px);
+  --about-section-y: clamp(72px, 9vw, 172px);
+  --about-hero-type: clamp(58px, 8.9vw, 106px);
+  --about-h2: clamp(40px, 5.5vw, 48px);
+  --about-h3: clamp(23px, 2.1vw, 36px);
+  --about-shell-gutter: clamp(20px, 5.59vw, 80px);
+  --about-hero-gutter: clamp(20px, 4.05vw, 96px);
+  --about-story-gutter: clamp(24px, 10.4vw, 200px);
+  --about-editorial-inset: clamp(24px, 5.6vw, 112px);
+  --about-grid-gap: 18px;
+  --about-card-radius: 16px;
+  background: var(--about-dark);
+  color: var(--about-on-dark);
+  font-family: var(--font-body);
+}
+
+.page :focus-visible {
+  outline: 2px solid var(--about-accent);
+  outline-offset: 4px;
+}
+
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transform-origin: left center;
+  transform: scaleX(0);
+  background: var(--about-accent);
+  z-index: 100;
+  pointer-events: none;
+}

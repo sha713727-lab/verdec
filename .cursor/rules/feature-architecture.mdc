@@ -1,0 +1,26 @@
+---
+description: Feature-based architecture and import boundaries for the Vordech frontend
+alwaysApply: true
+---
+
+# Feature architecture
+
+Create a directory only when real code needs it. `{featureName}` is camelCase.
+
+| Location | Responsibility |
+| --- | --- |
+| `src/app/` | Routes, layouts, metadata, thin HTTP entry points |
+| `src/features/{featureName}/ui/` | Feature React components + colocated styles |
+| `src/features/{featureName}/model/` | Types, pure transforms, validation schemas |
+| `src/features/{featureName}/server/` | Server-only API adapters and use cases |
+| `src/features/{featureName}/actions/` | Server Action entry points only |
+| `src/features/{featureName}/hooks/` | Feature hooks that truly need React |
+| `src/shared/ui/` | Domain-independent UI primitives |
+| `src/shared/lib/` | Small pure utilities |
+| `src/shared/server/` | Server-only transport, session, config adapters |
+| `src/shared/config/` | Public config and design tokens; no secrets |
+
+- Dependency direction: `app` → `features` → `shared`. Never reverse. Features never import `app`. No circular feature imports; compose at app level.
+- Pure model code stays free of React/Next request APIs. Browser UI never imports ordinary server modules (`import 'server-only'`).
+- Prefer direct imports with `@/` from `src`. No deep cross-feature internals or barrels that mix client UI and server secrets.
+- Persistence, migrations, and authoritative business rules stay in the Backend. Frontend server layer adapts APIs only.

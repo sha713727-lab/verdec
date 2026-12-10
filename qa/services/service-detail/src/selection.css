@@ -1,0 +1,4 @@
+/* Install once at the app root AFTER theme tokens. Native selection, no DOM rewriting, no pointer listeners. */
+::selection{background-color:var(--site-selection-bg,#c7e56b);color:var(--site-selection-fg,#182017);text-shadow:none}
+::-moz-selection{background-color:var(--site-selection-bg,#c7e56b);color:var(--site-selection-fg,#182017);text-shadow:none}
+/* Keep selectable text native; do not animate ::selection (not reliably animatable). Theme may use a scoped override for contrast. */

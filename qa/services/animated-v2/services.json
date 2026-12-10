@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Flight booking",
+    "description": "Flight reservation services",
+    "provisionalHref": "/travel",
+    "icon": "assets/icons/flight-booking.svg"
+  },
+  {
+    "title": "Dispatch",
+    "description": "Logistics & coordination",
+    "provisionalHref": "/dispatch",
+    "icon": "assets/icons/dispatch.svg"
+  },
+  {
+    "title": "Web hosting",
+    "description": "Hosting & infrastructure",
+    "provisionalHref": "/hosting",
+    "icon": "assets/icons/web-hosting.svg"
+  },
+  {
+    "title": "Tech services",
+    "description": "Digital & software solutions",
+    "provisionalHref": "/technology",
+    "icon": "assets/icons/tech-services.svg"
+  }
+]

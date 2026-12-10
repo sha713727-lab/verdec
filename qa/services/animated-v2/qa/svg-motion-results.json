@@ -1,0 +1,44 @@
+[
+  {
+    "svg": "flight-booking",
+    "mid_motion": "matrix(0.995295, -0.0968948, 0.0968948, 0.995295, 8.34058, -13.901)",
+    "active": "matrix(0.994522, -0.104528, 0.104528, 0.994522, 9, -15)",
+    "rest": "matrix(1, 0, 0, 1, 0, 0)",
+    "loop_active_only": true,
+    "reversal": true,
+    "card_geometry_unchanged": true
+  },
+  {
+    "svg": "dispatch",
+    "mid_motion": "matrix(-0.274734, 0.96152, -0.96152, -0.274734, 0, 0)",
+    "active": "matrix(-0.707107, 0.707107, -0.707107, -0.707107, 0, 0)",
+    "rest": "matrix(1, 0, 0, 1, 0, 0)",
+    "loop_active_only": true,
+    "reversal": true,
+    "card_geometry_unchanged": true
+  },
+  {
+    "svg": "web-hosting",
+    "mid_motion": "matrix(1, 0, 0, 1, -4.48743, -8.07737)",
+    "active": "matrix(1, 0, 0, 1, -5, -9)",
+    "rest": "matrix(1, 0, 0, 1, 0, 0)",
+    "loop_active_only": true,
+    "reversal": true,
+    "card_geometry_unchanged": true
+  },
+  {
+    "svg": "tech-services",
+    "mid_motion": "-19.5623px",
+    "active": "-24px",
+    "rest": "0px",
+    "loop_active_only": true,
+    "reversal": true,
+    "card_geometry_unchanged": true
+  },
+  {
+    "isolated_svg_hover_all_four": "PASS",
+    "keyboard_svg_activation_all_four": "PASS",
+    "reduced_motion_all_four": "PASS",
+    "console_errors": []
+  }
+]

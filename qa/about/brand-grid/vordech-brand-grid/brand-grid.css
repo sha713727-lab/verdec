@@ -1,0 +1,34 @@
+/* VORDECH brand grid. Scope all styles to the component. */
+.vb-section { --vb-background:#f4f0ed; --vb-tile:#fff; --vb-hover:var(--vordech-brand-dark,#242424); --vb-ease:cubic-bezier(.22,1,.36,1); --vb-cell:clamp(144px,14.72vw,212px); background:var(--vb-background); padding:24px 0 32px; }
+.vb-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); grid-auto-rows:var(--vb-cell); row-gap:clamp(24px,3.68vw,53px); width:92.22%; max-width:1328px; margin:0 auto; padding:0; list-style:none; align-items:center; justify-items:center; }
+.vb-item { width:var(--vb-cell); height:var(--vb-cell); display:grid; place-items:center; min-width:0; }
+.vb-link { width:100%; height:100%; position:relative; display:grid; place-items:center; isolation:isolate; color:inherit; text-decoration:none; -webkit-tap-highlight-color:transparent; }
+.vb-tile { width:100%; height:100%; position:relative; display:grid; place-items:center; transform:scale(1); transition:transform 440ms var(--vb-ease); }
+.vb-shape { position:absolute; inset:0; background:var(--vb-tile); transition:background-color 360ms var(--vb-ease); }
+.vb-circle .vb-shape { inset:2.83%; border-radius:50%; }
+.vb-square .vb-shape { inset:8.25%; }
+.vb-hexagon .vb-shape { inset:2.83% 8.25%; clip-path:polygon(50% 0,100% 22.5%,100% 77.5%,50% 100%,0 77.5%,0 22.5%); }
+.vb-diamond .vb-shape { clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%); }
+.vb-pentagon .vb-shape { inset:2.83%; clip-path:polygon(50% 0,100% 37%,80% 94%,20% 94%,0 37%); }
+.vb-logo { position:absolute; inset:0; display:grid; place-items:center; pointer-events:none; }
+.vb-logo img { grid-area:1/1; width:53%; height:53%; object-fit:contain; display:block; transition:opacity 220ms ease,transform 440ms var(--vb-ease); }
+.vb-wordmark .vb-logo img { width:69%; height:43%; }
+.vb-logo .vb-white { opacity:0; transform:translateY(5px) scale(.97); }
+.vb-link:focus-visible { outline:2px solid var(--vb-hover); outline-offset:4px; border-radius:4px; }
+@media (hover:hover) and (pointer:fine) {
+ .vb-link:hover .vb-tile { transform:scale(1.035); }
+ .vb-link:hover .vb-shape { background:var(--vb-hover); }
+ .vb-link:hover .vb-color { opacity:0; transform:translateY(-5px) scale(.97); }
+ .vb-link:hover .vb-white { opacity:1; transform:translateY(0) scale(1); }
+}
+.vb-link:focus-visible .vb-tile { transform:scale(1.035); }
+.vb-link:focus-visible .vb-shape { background:var(--vb-hover); }
+.vb-link:focus-visible .vb-color { opacity:0; transform:translateY(-5px) scale(.97); }
+.vb-link:focus-visible .vb-white { opacity:1; transform:translateY(0) scale(1); }
+/* Only hide elements when JS has explicitly enabled the reveal. */
+.vb-grid[data-motion='ready'] .vb-item { opacity:0; transform:translateY(24px) scale(.97); }
+.vb-grid[data-motion='ready'] .vb-item.vb-entered { opacity:1; transform:none; transition:opacity 600ms var(--vb-ease),transform 600ms var(--vb-ease); transition-delay:var(--vb-delay,0ms); }
+@media(max-width:1023px) { .vb-section { --vb-cell:clamp(140px,22vw,200px); } .vb-grid { grid-template-columns:repeat(3,minmax(0,1fr)); width:92%; } }
+@media(max-width:599px) { .vb-section { --vb-cell:clamp(112px,39vw,180px); padding:20px 0 24px; } .vb-grid { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:22px; width:94%; } }
+@media(prefers-reduced-motion:reduce) { .vb-section *, .vb-section *::before,.vb-section *::after { transition:none!important; animation:none!important; } .vb-grid[data-motion='ready'] .vb-item { opacity:1;transform:none; } .vb-link:focus-visible .vb-tile { transform:none; } }
+.vb-sr-only { position:absolute; width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0; }

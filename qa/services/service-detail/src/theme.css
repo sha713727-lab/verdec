@@ -1,0 +1,2 @@
+/* DEMO TOKENS ONLY. In production replace with existing Rules mappings, never override the app theme. No font files supplied. */
+:root{--vd-bg:#f5f3ee;--vd-ink:#22251f;--vd-accent:#c7e56b;--vd-accent-ink:#182017;--vd-line:#c6c8bd;--vd-dark:#283126;--vd-light:#f9faf3;--vd-display:var(--font-display,Arial);--vd-body:var(--font-body,Arial);--site-selection-bg:var(--vd-accent);--site-selection-fg:var(--vd-accent-ink)}

@@ -1,0 +1,19 @@
+{
+  "name": "service-detail",
+  "version": "1.0.0",
+  "description": "1. Open `DESIGN.md` first: strict implementation and evidence boundaries. 2. Run `python -m http.server 8080` from this directory, then open http://localhost:8080/ to preview the four service templates. No npm dependencies, no CDN, no font downloads. The preview uses provisional system fonts and palette, not the unseen Rules folder. 3. Run the reference capture locally with internet: `pip install playwright`, `playwright install chromium`, then `python tools/capture-reference.py .`. Compare actual screenshots and computed properties before claiming parity. Do not deploy screenshots from the reference. 4. Paste `CURSOR_PROMPT.md` into Cursor from the actual Vordec repository. Place this package in a temporary reference folder rather than replacing existing files. Use Rules and existing routes/components as authoritative. The demo is a runnable illustration, not a patch against the unseen repository.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

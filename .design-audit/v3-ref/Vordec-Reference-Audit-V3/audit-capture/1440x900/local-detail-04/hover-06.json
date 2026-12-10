@@ -1,0 +1,236 @@
+{
+  "before": [
+    {
+      "tag": "IMG",
+      "classes": "",
+      "transform": "matrix(1.08, 0, 0, 1.08, 0, -5.29815)",
+      "opacity": "1",
+      "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+      "rect": {
+        "x": 747.0618896484375,
+        "y": 439.9243469238281,
+        "width": 629.876220703125,
+        "height": 472.3987731933594,
+        "top": 439.9243469238281,
+        "right": 1376.9381103515625,
+        "bottom": 912.3231201171875,
+        "left": 747.0618896484375
+      }
+    },
+    {
+      "tag": "FIGURE",
+      "classes": "vd-media vd-landscape",
+      "transform": "none",
+      "opacity": "1",
+      "transition": "all",
+      "rect": {
+        "x": 770.390625,
+        "y": 462.71875,
+        "width": 583.21875,
+        "height": 437.40625,
+        "top": 462.71875,
+        "right": 1353.609375,
+        "bottom": 900.125,
+        "left": 770.390625
+      }
+    }
+  ],
+  "samples": [
+    {
+      "ms": 0,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -5.29815)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 745.746337890625,
+            "y": 438.9155578613281,
+            "width": 632.50732421875,
+            "height": 474.3720397949219,
+            "top": 438.9155578613281,
+            "right": 1378.253662109375,
+            "bottom": 913.28759765625,
+            "left": 745.746337890625
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-landscape",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 770.390625,
+            "y": 462.71875,
+            "width": 583.21875,
+            "height": 437.40625,
+            "top": 462.71875,
+            "right": 1353.609375,
+            "bottom": 900.125,
+            "left": 770.390625
+          }
+        }
+      ]
+    },
+    {
+      "ms": 106,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -5.29815)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 739.3748779296875,
+            "y": 434.0299072265625,
+            "width": 645.250244140625,
+            "height": 483.92901611328125,
+            "top": 434.0299072265625,
+            "right": 1384.6251220703125,
+            "bottom": 917.9589233398438,
+            "left": 739.3748779296875
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-landscape",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 770.390625,
+            "y": 462.71875,
+            "width": 583.21875,
+            "height": 437.40625,
+            "top": 462.71875,
+            "right": 1353.609375,
+            "bottom": 900.125,
+            "left": 770.390625
+          }
+        }
+      ]
+    },
+    {
+      "ms": 201,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -5.29815)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 735.7879638671875,
+            "y": 431.2794189453125,
+            "width": 652.424072265625,
+            "height": 489.309326171875,
+            "top": 431.2794189453125,
+            "right": 1388.2120361328125,
+            "bottom": 920.5887451171875,
+            "left": 735.7879638671875
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-landscape",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 770.390625,
+            "y": 462.71875,
+            "width": 583.21875,
+            "height": 437.40625,
+            "top": 462.71875,
+            "right": 1353.609375,
+            "bottom": 900.125,
+            "left": 770.390625
+          }
+        }
+      ]
+    },
+    {
+      "ms": 407,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -5.29815)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 733.3515014648438,
+            "y": 429.4111328125,
+            "width": 657.2969360351562,
+            "height": 492.96392822265625,
+            "top": 429.4111328125,
+            "right": 1390.6484375,
+            "bottom": 922.3750610351562,
+            "left": 733.3515014648438
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-landscape",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 770.390625,
+            "y": 462.71875,
+            "width": 583.21875,
+            "height": 437.40625,
+            "top": 462.71875,
+            "right": 1353.609375,
+            "bottom": 900.125,
+            "left": 770.390625
+          }
+        }
+      ]
+    },
+    {
+      "ms": 816,
+      "state": [
+        {
+          "tag": "IMG",
+          "classes": "",
+          "transform": "matrix(1.08, 0, 0, 1.08, 0, -5.29815)",
+          "opacity": "1",
+          "transition": "scale 0.8s cubic-bezier(0.22, 1, 0.36, 1)",
+          "rect": {
+            "x": 732.8896484375,
+            "y": 429.05694580078125,
+            "width": 658.220703125,
+            "height": 493.65673828125,
+            "top": 429.05694580078125,
+            "right": 1391.1103515625,
+            "bottom": 922.7136840820312,
+            "left": 732.8896484375
+          }
+        },
+        {
+          "tag": "FIGURE",
+          "classes": "vd-media vd-landscape",
+          "transform": "none",
+          "opacity": "1",
+          "transition": "all",
+          "rect": {
+            "x": 770.390625,
+            "y": 462.71875,
+            "width": 583.21875,
+            "height": 437.40625,
+            "top": 462.71875,
+            "right": 1353.609375,
+            "bottom": 900.125,
+            "left": 770.390625
+          }
+        }
+      ]
+    }
+  ],
+  "text": ""
+}

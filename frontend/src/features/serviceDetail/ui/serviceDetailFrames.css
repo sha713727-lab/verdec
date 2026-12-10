@@ -1,0 +1,170 @@
+/* Frames + hero — V4 geometry. */
+.vd-detail .vd-frame {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-width: 0;
+  margin: 0;
+  background: var(--vd-dark);
+  aspect-ratio: var(--frame-ratio, 4 / 3);
+  border-radius: var(--vd-radius);
+}
+
+.vd-detail .vd-frame-hero {
+  border-radius: 0;
+}
+
+.vd-detail .vd-frame-parallax {
+  position: absolute;
+  inset: -8% 0;
+  width: 100%;
+}
+
+.vd-detail .vd-frame-img {
+  object-fit: cover;
+  object-position: var(--focal, 50% 50%);
+  transition: transform 0.45s var(--vd-ease);
+  transform: scale(var(--hover-scale, 1));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .vd-detail .vd-frame:hover .vd-frame-img {
+    --hover-scale: 1.035;
+  }
+}
+
+.vd-detail .vd-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  color: #f1efe8;
+  background: var(--vd-dark);
+  overflow: clip;
+}
+
+.vd-detail .vd-hero-media {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  z-index: 0;
+  border-radius: 0;
+}
+
+.vd-detail .vd-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 55% 42% at 50% 46%, rgb(15 19 34 / 0.55), transparent 70%),
+    linear-gradient(180deg, rgb(15 19 34 / 0.35), transparent 38%),
+    linear-gradient(0deg, rgb(15 19 34 / 0.58), transparent 42%);
+}
+
+.vd-detail .vd-hero-callout {
+  position: absolute;
+  z-index: 3;
+  top: 19%;
+  left: 7%;
+  rotate: -9deg;
+  padding: 10px 16px;
+  background: var(--vd-accent);
+  color: #14170a;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+
+.vd-detail .vd-hero-copy {
+  position: relative;
+  z-index: 2;
+  width: min(45%, 36rem);
+  text-align: center;
+  display: grid;
+  gap: clamp(18px, 2vw, 26px);
+  justify-items: center;
+  margin-block-start: -4vh;
+}
+
+.vd-detail .vd-hero-copy h1 {
+  font-size: clamp(30px, 2.6vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  max-width: none;
+  color: #f1efe8;
+}
+
+.vd-detail .vd-hero-copy h1 span {
+  display: block;
+}
+
+.vd-detail .vd-hero-sub {
+  font-size: clamp(15px, 1.2vw, 18px);
+  line-height: 1.4;
+  color: rgb(241 239 232 / 0.88);
+  max-width: 34ch;
+}
+
+.vd-detail .vd-hero-wordmark {
+  position: absolute;
+  z-index: 2;
+  left: 4%;
+  right: 4%;
+  bottom: -0.18em;
+  margin: 0;
+  font-family: var(--vd-mark);
+  font-size: clamp(72px, 18vw, 280px);
+  line-height: 0.75;
+  letter-spacing: -0.04em;
+  text-align: center;
+  color: rgb(241 239 232 / 0.78);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.vd-detail .vd-outcome {
+  position: relative;
+  isolation: isolate;
+  min-height: min(72svh, 820px);
+  background: var(--vd-dark);
+}
+
+.vd-detail .vd-outcome-media {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+
+@media (max-width: 767px) {
+  .vd-detail .vd-hero-copy {
+    width: min(88%, 28rem);
+  }
+
+  .vd-detail .vd-hero-callout {
+    top: 14%;
+    left: 4%;
+    rotate: -6deg;
+  }
+
+  .vd-detail .vd-hero-wordmark {
+    font-size: clamp(56px, 22vw, 120px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vd-detail .vd-frame-img {
+    transition: none;
+    transform: none;
+  }
+
+  .vd-detail .vd-frame-parallax {
+    inset: 0;
+  }
+}
