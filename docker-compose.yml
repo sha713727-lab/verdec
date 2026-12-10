@@ -31,7 +31,7 @@ services:
       OWNER_BOOTSTRAP_PASSWORD: ${OWNER_BOOTSTRAP_PASSWORD:?OWNER_BOOTSTRAP_PASSWORD is required}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
     ports:
-      - "4000:4000"
+      - "8009:4000"
     depends_on:
       postgres:
         condition: service_healthy
@@ -46,7 +46,7 @@ services:
       PUBLIC_CMS_SOURCE: ${PUBLIC_CMS_SOURCE:-backend}
       CONTACT_ENQUIRY_WEBHOOK_URL: ${CONTACT_ENQUIRY_WEBHOOK_URL:-}
     ports:
-      - "3000:3000"
+      - "8008:3000"
     depends_on:
       - backend
 
