@@ -6,11 +6,11 @@ export const privacyDocument: LegalPageDocument = {
   title: "Privacy Policy",
   metaTitle: "Privacy Policy",
   metaDescription:
-    "Learn how VORDECH handles personal information, project enquiries and privacy choices.",
+    "Learn how Verdechgroup handles personal information, project enquiries and privacy choices.",
   h1Lead: "Privacy",
   h1Accent: "Policy",
   intro:
-    "This policy explains how VORDECH handles personal information when you visit our website, contact us or submit a project enquiry.",
+    "This policy explains how Verdechgroup handles personal information when you visit our website, contact us or submit a project enquiry.",
   otherLegalLabel: "Terms & Conditions",
   otherLegalHref: "/terms-and-conditions",
   sections: [
@@ -20,7 +20,7 @@ export const privacyDocument: LegalPageDocument = {
       title: "Who we are",
       blocks: [
         p(
-          "This website is operated under the trading name VORDECH. The registered legal entity name, verified business address, and formal privacy role for website and enquiry data are pending owner verification and will be published when approved. You can reach us at ",
+          "This website is operated under the trading name Verdechgroup. The registered legal entity name, verified business address, and formal privacy role for website and enquiry data are pending owner verification and will be published when approved. You can reach us at ",
           { href: "mailto:hello@vordec.com", label: "hello@vordec.com" },
           ".",
         ),
@@ -208,7 +208,7 @@ export const privacyDocument: LegalPageDocument = {
       title: "Contact and complaints",
       blocks: [
         p(
-          "If you have questions about this policy or how your information is handled, or wish to exercise an applicable privacy right, contact VORDECH at ",
+          "If you have questions about this policy or how your information is handled, or wish to exercise an applicable privacy right, contact Verdechgroup at ",
           { href: "mailto:hello@vordec.com", label: "hello@vordec.com" },
           ". The registered entity name, postal address, and any required data-protection officer or supervisory-authority details will be published when verified.",
         ),

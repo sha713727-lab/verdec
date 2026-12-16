@@ -5,7 +5,7 @@ export const technologyServicesContent: ServiceDetailContent = {
   slug: "technology-services",
   heroLines: ["TECHNOLOGY", "SERVICES"],
   heroSubline: "Design, build and support with milestones you can track.",
-  heroWordmark: "VORDECH",
+  heroWordmark: "Verdechgroup",
   heroCalloutLabel: "Discuss technology",
   heroCalloutHref: serviceContacts["technology-services"],
   anchors: [

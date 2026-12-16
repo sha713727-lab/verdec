@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 
 import { ServicesOverlay } from "@/features/servicesNav/ui/ServicesOverlay";
+import { siteConfig } from "@/shared/config/site";
 import { BrandLogo } from "@/shared/ui/BrandLogo";
 import { CurvedUnderline } from "@/shared/ui/CurvedUnderline";
 import { WaveRevealButton } from "@/shared/ui/WaveRevealButton";
@@ -90,8 +91,12 @@ export function SiteHeader() {
         className={`${styles.header} ${collapsed ? styles.collapsed : ""}`}
       >
         <div className={styles.inner}>
-          <Link href="/" className={styles.brand} aria-label="VORDECH home">
-            <BrandLogo className={styles.brandLogo} priority sizes="120px" />
+          <Link
+            href="/"
+            className={styles.brand}
+            aria-label={`${siteConfig.name} home`}
+          >
+            <BrandLogo className={styles.brandLogo} priority sizes="160px" />
           </Link>
           <nav className={styles.nav} aria-label="Primary">
             {navLinks.map((link) => {
@@ -157,29 +162,31 @@ export function SiteHeader() {
               );
             })}
           </nav>
-          <WaveRevealButton
-            href="/contact"
-            geometry="secondary"
-            className={styles.consult}
-          >
-            Contact
-          </WaveRevealButton>
-          <WaveRevealButton
-            as="button"
-            geometry="menu"
-            className={`${styles.menuButton} ${menuOpen ? styles.menuOpen : ""}`}
-            aria-expanded={menuOpen}
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
-            onClick={() => setMenuOpen((value) => !value)}
-          >
-            <span
-              className={`${styles.menuIcon} ${menuOpen ? styles.menuOpen : ""}`}
+          <div className={styles.actions}>
+            <WaveRevealButton
+              href="/contact"
+              geometry="button"
+              className={styles.consult}
             >
-              <span />
-              <span />
-              <span />
-            </span>
-          </WaveRevealButton>
+              Contact
+            </WaveRevealButton>
+            <WaveRevealButton
+              as="button"
+              geometry="menu"
+              className={`${styles.menuButton} ${menuOpen ? styles.menuOpen : ""}`}
+              aria-expanded={menuOpen}
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
+              onClick={() => setMenuOpen((value) => !value)}
+            >
+              <span
+                className={`${styles.menuIcon} ${menuOpen ? styles.menuOpen : ""}`}
+              >
+                <span />
+                <span />
+                <span />
+              </span>
+            </WaveRevealButton>
+          </div>
         </div>
       </header>
       <MobileMenu

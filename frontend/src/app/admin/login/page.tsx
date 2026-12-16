@@ -17,7 +17,7 @@ export default async function AdminLoginPage() {
   return (
     <main className={loginPage.page}>
       <div className={`${styles.card} ${loginPage.panel}`}>
-        <p className={loginPage.brand}>VERDEC</p>
+        <p className={loginPage.brand}>Verdechgroup</p>
         <h1 className={styles.title}>Admin sign in</h1>
         <p className={styles.subtitle}>Invite-only corporate access</p>
         <LoginForm />

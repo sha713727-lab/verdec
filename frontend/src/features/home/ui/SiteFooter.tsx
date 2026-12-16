@@ -23,7 +23,7 @@ export function SiteFooter() {
         </p>
         <div className={styles.brandRow}>
           <div className={styles.brand}>
-            <BrandLogo className={styles.brandLogo} sizes="180px" />
+            <BrandLogo className={styles.brandLogo} sizes="220px" />
           </div>
           <p className={styles.claim}>{footerContent.claim}</p>
         </div>
@@ -45,7 +45,7 @@ export function SiteFooter() {
           ))}
         </div>
         <p className={styles.copyright}>
-          © <CopyrightYear /> VORDECH. All rights reserved.
+          © <CopyrightYear /> Verdechgroup. All rights reserved.
         </p>
         <div className={styles.floatingCta}>
           <FooterDiscussCta />

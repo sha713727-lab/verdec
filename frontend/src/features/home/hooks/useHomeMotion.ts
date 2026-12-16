@@ -242,7 +242,7 @@ export function useHomeMotion(rootSelector = "[data-home-root]") {
         disposeResize = dispose;
       })
       .catch((error: unknown) => {
-        console.error("VORDECH motion failed to initialize", error);
+        console.error("Verdechgroup motion failed to initialize", error);
       });
 
     return () => {

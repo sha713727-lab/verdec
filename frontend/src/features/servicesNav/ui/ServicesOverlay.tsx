@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useMemo, type RefObject } from "react";
 
+import { siteConfig } from "@/shared/config/site";
 import { BrandLogo } from "@/shared/ui/BrandLogo";
 
 import { useServicesOverlay } from "../hooks/useServicesOverlay";
@@ -67,10 +68,10 @@ export function ServicesOverlay({
         <Link
           href="/"
           className={styles.brand}
-          aria-label="VORDECH home"
+          aria-label={`${siteConfig.name} home`}
           onClick={onClose}
         >
-          <BrandLogo className={styles.brandLogo} priority sizes="140px" />
+          <BrandLogo className={styles.brandLogo} priority sizes="160px" />
         </Link>
         <div className={styles.chromeActions}>
           <button

@@ -15,7 +15,7 @@ export function AdminSidebar() {
 
   return (
     <aside className={styles.sidebar}>
-      <div className={styles.brand}>VERDEC</div>
+      <div className={styles.brand}>Verdechgroup</div>
       <nav className={styles.nav} aria-label="Admin">
         {adminNavItems.map((item) => {
           const active = isAdminNavActive(pathname, item.href);

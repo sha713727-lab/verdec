@@ -71,7 +71,7 @@ function mapToRecord(item: PublicInsight): InsightRecord {
     name: body.name ?? item.department,
     category: body.category ?? item.format,
     summary: item.summary,
-    author: "VORDECH Editorial",
+    author: "Verdechgroup Editorial",
     sampleDate: "2026-12-03",
     sampleDateLabel: body.sampleDateLabel ?? item.sampleDate ?? "",
     isSample: true,

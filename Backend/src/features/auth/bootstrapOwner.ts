@@ -17,7 +17,7 @@ export async function ensureCorporation(pool: DbPool): Promise<string> {
     `INSERT INTO corporations (slug, name)
      VALUES ($1, $2)
      RETURNING id`,
-    [CORP_SLUG, "Verdec"],
+    [CORP_SLUG, "Verdechgroup"],
   );
   const corp = inserted.rows[0];
   if (!corp) {

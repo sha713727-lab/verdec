@@ -1,7 +1,7 @@
 export const aboutMeta = {
-  title: "About VORDECH",
+  title: "About Verdechgroup",
   description:
-    "VORDECH connects Dispatch, Finance & Accounting, and Tech services — clear communication, practical solutions, reliable execution.",
+    "Verdechgroup connects Dispatch, Finance & Accounting, and Tech services — clear communication, practical solutions, reliable execution.",
 } as const;
 
 export const aboutHeroContent = {
@@ -74,7 +74,7 @@ export const aboutValuesContent = {
 export const aboutPeopleContent = {
   headingBefore: "The ",
   headingAccent: "people",
-  headingAfter: " behind VORDECH",
+  headingAfter: " behind Verdechgroup",
   profiles: [
     {
       id: "p1",
@@ -110,7 +110,7 @@ export const aboutPeopleContent = {
 } as const;
 
 export const aboutBenefitsContent = {
-  label: "WHY WORK WITH VORDECH?",
+  label: "WHY WORK WITH Verdechgroup?",
   headingLine1: "Move faster,",
   headingLine2Before: "with people who ",
   headingLine2Accent: "understand",

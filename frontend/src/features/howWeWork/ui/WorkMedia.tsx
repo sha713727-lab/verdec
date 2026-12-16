@@ -85,7 +85,7 @@ export function WorkMedia({ copy }: WorkMediaProps) {
           <Image
             className={styles.visual}
             src={copy.posterSrc}
-            alt="VORDECH team collaborating on a project plan"
+            alt="Verdechgroup team collaborating on a project plan"
             fill
             sizes="216px"
             unoptimized
@@ -96,7 +96,7 @@ export function WorkMedia({ copy }: WorkMediaProps) {
               ref={videoRef}
               className={styles.visual}
               poster={copy.posterSrc}
-              aria-label="How VORDECH works with clients"
+              aria-label="How Verdechgroup works with clients"
               autoPlay={!isReducedMotion}
               controls={isReducedMotion}
               muted

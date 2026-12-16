@@ -3,7 +3,7 @@ import type { ProjectService } from "./projectTypes";
 export const projectPageMeta = {
   title: "Start a Project",
   description:
-    "Start a VORDECH project enquiry — choose a service, budget range, and share project details.",
+    "Start a Verdechgroup project enquiry — choose a service, budget range, and share project details.",
 } as const;
 
 export const projectServiceLabels: Record<ProjectService, string> = {

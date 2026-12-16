@@ -29,7 +29,7 @@ export type InsightRecord = {
   name: string;
   category: string;
   summary: string;
-  author: "VORDECH Editorial";
+  author: "Verdechgroup Editorial";
   sampleDate: "2026-12-03";
   sampleDateLabel: string;
   isSample: true;

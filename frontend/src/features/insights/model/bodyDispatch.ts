@@ -45,7 +45,7 @@ export const dispatchBody: { intro: string[]; sections: InsightSection[] } = {
       heading: "Review the routine with the people using it",
       paragraphs: [
         "Ask coordinators which questions they repeatedly have to ask. Those questions can reveal a missing field, unclear responsibility or a document that is difficult to find. Adjust the process around the work instead of requiring long notes that nobody has time to maintain.",
-        "For an initial discussion with VORDECH's Truck Dispatch team, explain the existing coordination process, typical handovers and the information that is hardest to track. A specific example helps define the support required and the boundaries of responsibility before work begins.",
+        "For an initial discussion with Verdechgroup's Truck Dispatch team, explain the existing coordination process, typical handovers and the information that is hardest to track. A specific example helps define the support required and the boundaries of responsibility before work begins.",
       ],
     },
   ],

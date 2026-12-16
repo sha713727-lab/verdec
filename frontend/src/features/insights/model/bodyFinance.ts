@@ -44,7 +44,7 @@ export const financeBody: { intro: string[]; sections: InsightSection[] } = {
     {
       heading: "Bring a clear starting point",
       paragraphs: [
-        "For an initial conversation with VORDECH's Finance & Accounting team, describe the business activity, the system currently used, the period needing attention and the reports you want to understand. Share sample document types through the agreed secure process rather than sending sensitive records to an unverified address.",
+        "For an initial conversation with Verdechgroup's Finance & Accounting team, describe the business activity, the system currently used, the period needing attention and the reports you want to understand. Share sample document types through the agreed secure process rather than sending sensitive records to an unverified address.",
         "The first useful outcome is a clear picture of the work: what is available, what is missing, who can answer questions and what the next review should cover.",
       ],
     },

@@ -34,7 +34,7 @@ export const heroContent = {
   h1Before: "Your business deserves more than scattered services. One connected team, built around ",
   h1After: ".",
   supporting:
-    "Finance, technology and dispatch — connected through VORDECH, with the right team for every next step.",
+    "Finance, technology and dispatch — connected through Verdechgroup, with the right team for every next step.",
   primaryCta: { label: "DISCUSS REQUIREMENTS", href: "/contact" },
   secondaryCta: { label: "OUR SERVICES", href: "/#services" },
   scrollLabel: "SCROLL — THAT'S HOW IT BEGINS",
@@ -56,8 +56,8 @@ export const swarmPrompts = [
 export const conversationContent = {
   note: "A CLEAR STARTING POINT",
   question: "who can connect the right services for my business?",
-  answerLabel: "VORDECH",
-  answerIntro: "Start with your requirement. VORDECH connects you with the relevant specialist team:",
+  answerLabel: "Verdechgroup",
+  answerIntro: "Start with your requirement. Verdechgroup connects you with the relevant specialist team:",
   answerItems: [
     "Finance and accounting support.",
     "Technology and digital services.",
@@ -101,21 +101,21 @@ export const evidenceStoryContent = {
       value: "3",
       description:
         "Specialist departments connected through one company: Finance & Accounting, Dispatch and Technology.",
-      source: "VORDECH · SERVICE SCOPE",
+      source: "Verdechgroup · SERVICE SCOPE",
     },
     {
       id: "regions",
       value: "3",
       description:
         "Target regions for service delivery and coordination — the United States, Canada and Europe.",
-      source: "VORDECH · SERVICE SCOPE",
+      source: "Verdechgroup · SERVICE SCOPE",
     },
     {
       id: "brand",
       value: "1",
       description:
         "One unified brand as the starting point for every enquiry, with the right team for the next step.",
-      source: "VORDECH · SERVICE SCOPE",
+      source: "Verdechgroup · SERVICE SCOPE",
     },
   ],
   ranking: {
@@ -213,9 +213,9 @@ export const statusRows = [
 
 export const faqs = [
   {
-    question: "What does VORDECH do?",
+    question: "What does Verdechgroup do?",
     answer:
-      "VORDECH brings together Finance & Accounting, Technology & Digital, and Truck Dispatch. Start with your requirement and we connect you with the relevant team.",
+      "Verdechgroup brings together Finance & Accounting, Technology & Digital, and Truck Dispatch. Start with your requirement and we connect you with the relevant team.",
   },
   {
     question: "Can I enquire about more than one service?",
@@ -243,7 +243,7 @@ export const footerContent = {
   equationLeft: "Your ambition",
   equationRight: "our team.",
   claim:
-    "VORDECH connects specialist departments so your next step starts with the right team — not a scattered set of unrelated services.",
+    "Verdechgroup connects specialist departments so your next step starts with the right team — not a scattered set of unrelated services.",
   columns: [
     {
       label: "SERVICES",
@@ -252,7 +252,7 @@ export const footerContent = {
     {
       label: "COMPANY",
       links: [
-        { label: "About Vordech", href: "/about" },
+        { label: "About Verdechgroup", href: "/about" },
         { label: "Insights", href: "/insights" },
         { label: "How we work", href: "/how-we-work" },
         { label: "Our brands", href: "/about#brands" },

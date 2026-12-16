@@ -32,7 +32,7 @@ export function buildInsightPayload(values: InsightEditorValues) {
     sortOrder: values.sortOrder,
     department: values.department,
     format: values.format,
-    author: "VORDECH Editorial",
+    author: "Verdechgroup Editorial",
     status: values.status,
     body: {
       titleLines: titleLines.length > 0 ? titleLines : [values.title],

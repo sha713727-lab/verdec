@@ -2,7 +2,6 @@ import type { FastifyError, FastifyReply, FastifyRequest } from "fastify";
 import { AppError } from "./errors.js";
 
 export function registerErrorHandler(
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   app: { setErrorHandler: (fn: any) => void },
 ): void {
   app.setErrorHandler(

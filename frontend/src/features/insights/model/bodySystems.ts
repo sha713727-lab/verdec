@@ -38,14 +38,14 @@ export const systemsBody: { intro: string[]; sections: InsightSection[] } = {
       heading: "An illustrative example",
       paragraphs: [
         "Imagine a company with several specialist departments creating a compact website. The first version needs to explain the company, introduce each department, share useful articles and route enquiries to a contact process. A customer account area is discussed but is not part of that initial journey.",
-        "The team records the decision, assigns the required content and agrees how each enquiry is handled. This fictional example demonstrates a way to define scope. It does not describe a completed VORDECH engagement or claim a measured business result.",
+        "The team records the decision, assigns the required content and agrees how each enquiry is handled. This fictional example demonstrates a way to define scope. It does not describe a completed Verdechgroup engagement or claim a measured business result.",
       ],
     },
     {
       heading: "Keep decisions close to the work",
       paragraphs: [
         "Use a short decision log containing the question, the agreed answer, the responsible people and any effect on scope or timing. Update it when the decision changes. A clear record reduces the need to revisit the same conversation with each new person joining the work.",
-        "When approaching VORDECH, bring the goal and the part of the process that feels hardest to explain. The first conversation can identify the relevant departments, clarify the open questions and establish an understandable next step. A useful brief turns a large request into work that people can discuss, review and carry forward.",
+        "When approaching Verdechgroup, bring the goal and the part of the process that feels hardest to explain. The first conversation can identify the relevant departments, clarify the open questions and establish an understandable next step. A useful brief turns a large request into work that people can discuss, review and carry forward.",
       ],
     },
   ],

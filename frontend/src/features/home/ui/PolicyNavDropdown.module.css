@@ -51,7 +51,7 @@
   list-style: none;
   border-radius: 14px;
   border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 96%, transparent);
+  background: var(--paper);
   backdrop-filter: blur(12px);
   box-shadow: 0 14px 32px #1f1d1a24;
   z-index: 50;

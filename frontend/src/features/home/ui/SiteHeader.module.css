@@ -11,17 +11,27 @@
 }
 
 .inner {
+  /* Light frosted pill so the navy logo stays readable on dark heroes. */
+  --ink: #191a1e;
+  --ink-soft: #45443f;
+  --ink-muted: #6d6a60;
+  --line: #d7d3c7;
+  --line-strong: #c3bfb1;
+  --signal-ink: #556e0d;
+  --paper: #f0eee7;
   margin: 0 auto;
   max-width: var(--header-max);
   height: 68px;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  gap: 12px;
-  padding: 0 10px 0 26px;
+  column-gap: 16px;
+  padding: 0 28px 0 22px;
   border-radius: var(--r-pill);
-  border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--paper) 90%, transparent);
-  backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  background: color-mix(in srgb, #f0eee7 82%, transparent);
+  backdrop-filter: blur(14px);
+  color: var(--ink);
   box-shadow: 0 12px 34px #1f1d1a1f;
   transition:
     height var(--dur-base) var(--ease-out),
@@ -32,34 +42,40 @@
 
 .collapsed .inner {
   height: 54px;
-  padding: 0 8px 0 20px;
+  padding: 0 24px 0 18px;
   box-shadow: 0 8px 24px #1f1d1a24;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
+  justify-self: start;
   flex-shrink: 0;
+  min-width: 0;
   line-height: 0;
+  text-decoration: none;
   border-radius: 10px;
-  overflow: hidden;
 }
 
 .brandLogo {
   display: block;
   width: auto;
-  height: 42px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .collapsed .brandLogo {
-  height: 34px;
+  height: 36px;
 }
 
 .nav {
   display: flex;
   align-items: center;
+  justify-content: center;
+  justify-self: center;
   gap: 4px;
-  margin-left: auto;
+  margin: 0;
 }
 
 .link {
@@ -95,8 +111,22 @@
   box-shadow: none;
 }
 
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  justify-self: end;
+  gap: 10px;
+  min-width: 0;
+  padding-right: 6px;
+}
+
 .consult {
   flex-shrink: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 10px 20px;
+  font-size: 0.72rem;
 }
 
 .menuButton {
@@ -108,7 +138,7 @@
   background: transparent;
   align-items: center;
   justify-content: center;
-  margin-left: auto;
+  margin: 0;
   cursor: pointer;
 }
 
@@ -162,13 +192,9 @@
 }
 
 @media (max-width: 1439px) {
-  .consult {
-    display: none;
-  }
-
   .inner {
-    gap: 8px;
-    padding: 0 8px 0 18px;
+    column-gap: 10px;
+    padding: 0 18px 0 18px;
   }
 
   .nav {
@@ -179,12 +205,31 @@
     font-size: 0.82rem;
     padding: 7px 7px;
   }
+
+  .actions {
+    padding-right: 4px;
+  }
+
+  .consult {
+    padding: 9px 16px;
+    font-size: 0.68rem;
+  }
 }
 
 @media (max-width: 1239px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 0 14px 0 18px;
+  }
+
   .nav,
   .consult {
     display: none;
+  }
+
+  .actions {
+    grid-column: 2;
+    padding-right: 2px;
   }
 
   .menuButton {
@@ -200,7 +245,7 @@
 
   .inner {
     height: 52px;
-    padding: 0 7px 0 16px;
+    padding: 0 12px 0 14px;
   }
 
   .brandLogo {

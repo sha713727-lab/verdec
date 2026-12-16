@@ -3,7 +3,7 @@ export type AdminNavItem = {
   label: string;
 };
 
-/** Exact order from Verdec admin plan. */
+/** Exact order from Verdechgroup admin plan. */
 export const adminNavItems: readonly AdminNavItem[] = [
   { href: "/admin", label: "Overview" },
   { href: "/admin/brands", label: "Brands" },

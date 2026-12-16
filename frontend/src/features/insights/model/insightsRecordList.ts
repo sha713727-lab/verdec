@@ -21,15 +21,15 @@ export const insightsRecords: InsightRecord[] = [
     category: "PERSPECTIVE",
     summary:
       "The right tools and specialist support should make everyday work easier to understand, manage and improve.",
-    author: "VORDECH Editorial",
+    author: "Verdechgroup Editorial",
     sampleDate: "2026-12-03",
     sampleDateLabel: "3 December 2026",
     isSample: true,
     wordCount: 630,
     readingTimeMinutes: 4,
-    seoTitle: "Clear goals. Smart systems. Better work. | VORDECH Insights",
+    seoTitle: "Clear goals. Smart systems. Better work. | Verdechgroup Insights",
     seoDescription:
-      "Practical perspective on clarifying workflows before choosing tools across VORDECH's connected services.",
+      "Practical perspective on clarifying workflows before choosing tools across Verdechgroup's connected services.",
     image: {
       src: "/assets/insights/insights-feature-systems.jpg",
       alt: "Monitor and laptop on a desk with a keyboard and desk lamp.",
@@ -58,13 +58,13 @@ export const insightsRecords: InsightRecord[] = [
     name: "Finance & Accounting",
     category: "PRACTICAL GUIDE",
     summary: "Clear books make everyday business decisions easier.",
-    author: "VORDECH Editorial",
+    author: "Verdechgroup Editorial",
     sampleDate: "2026-12-03",
     sampleDateLabel: "3 December 2026",
     isSample: true,
     wordCount: 613,
     readingTimeMinutes: 4,
-    seoTitle: "Know your numbers. | VORDECH Insights",
+    seoTitle: "Know your numbers. | Verdechgroup Insights",
     seoDescription:
       "A practical guide to organizing bookkeeping conversations and everyday financial records.",
     image: {
@@ -95,13 +95,13 @@ export const insightsRecords: InsightRecord[] = [
     name: "Technology & Digital",
     category: "DESIGN NOTES",
     summary: "Keep the experience consistent across every screen.",
-    author: "VORDECH Editorial",
+    author: "Verdechgroup Editorial",
     sampleDate: "2026-12-03",
     sampleDateLabel: "3 December 2026",
     isSample: true,
     wordCount: 616,
     readingTimeMinutes: 4,
-    seoTitle: "One brand. Every screen. | VORDECH Insights",
+    seoTitle: "One brand. Every screen. | Verdechgroup Insights",
     seoDescription:
       "Design notes on keeping language, structure and interaction coherent across devices.",
     image: {
@@ -132,13 +132,13 @@ export const insightsRecords: InsightRecord[] = [
     name: "Truck Dispatch",
     category: "OPERATIONS NOTES",
     summary: "Clear handovers help keep daily operations organized.",
-    author: "VORDECH Editorial",
+    author: "Verdechgroup Editorial",
     sampleDate: "2026-12-03",
     sampleDateLabel: "3 December 2026",
     isSample: true,
     wordCount: 602,
     readingTimeMinutes: 4,
-    seoTitle: "Keep operations moving. | VORDECH Insights",
+    seoTitle: "Keep operations moving. | Verdechgroup Insights",
     seoDescription:
       "Operations notes on communication, current job records and clear dispatch handovers.",
     image: {
@@ -169,13 +169,13 @@ export const insightsRecords: InsightRecord[] = [
     name: "Connected Services",
     category: "PERSPECTIVE",
     summary: "Break a broad business requirement into clear next steps.",
-    author: "VORDECH Editorial",
+    author: "Verdechgroup Editorial",
     sampleDate: "2026-12-03",
     sampleDateLabel: "3 December 2026",
     isSample: true,
     wordCount: 626,
     readingTimeMinutes: 4,
-    seoTitle: "Make complexity clear. | VORDECH Insights",
+    seoTitle: "Make complexity clear. | Verdechgroup Insights",
     seoDescription:
       "How to separate a broad business request into clear responsibilities and a useful first version.",
     image: {

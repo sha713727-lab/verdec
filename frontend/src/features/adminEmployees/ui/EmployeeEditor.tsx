@@ -83,7 +83,7 @@ export function EmployeeEditor({
     setDeptMessage(null);
     const name = deptQuery.trim();
     if (!values.brandId) {
-      setDeptMessage("Select a Verdec brand from the Brand dropdown first.");
+      setDeptMessage("Select a Verdechgroup brand from the Brand dropdown first.");
       return;
     }
     if (!name) {

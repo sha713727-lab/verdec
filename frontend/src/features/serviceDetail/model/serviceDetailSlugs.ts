@@ -38,19 +38,19 @@ export const serviceMeta = {
     name: "Dispatch",
     title: "Dispatch",
     description:
-      "VORDECH dispatch — coordinate load opportunities, schedules and communication around your fleet preferences.",
+      "Verdechgroup dispatch — coordinate load opportunities, schedules and communication around your fleet preferences.",
   },
   "finance-accounting": {
     name: "Finance & Accounting",
     title: "Finance & Accounting",
     description:
-      "VORDECH Finance & Accounting — bookkeeping and accounting support within an agreed scope and reporting cadence.",
+      "Verdechgroup Finance & Accounting — bookkeeping and accounting support within an agreed scope and reporting cadence.",
   },
   "technology-services": {
     name: "Tech services",
     title: "Tech services",
     description:
-      "VORDECH Tech services — design, development and technology planning with clear milestones.",
+      "Verdechgroup Tech services — design, development and technology planning with clear milestones.",
   },
   "oak-rein": {
     name: "Oak & Rein",

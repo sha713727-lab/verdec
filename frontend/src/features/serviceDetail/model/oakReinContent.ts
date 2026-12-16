@@ -5,7 +5,7 @@ export const oakReinContent: ServiceDetailContent = {
   slug: "oak-rein",
   heroLines: ["OAK &", "REIN"],
   heroSubline: "Premium equestrian brand craft — presence, tack and trust.",
-  heroWordmark: "VORDECH",
+  heroWordmark: "Verdechgroup",
   heroCalloutLabel: "Discuss Oak & Rein",
   heroCalloutHref: serviceContacts["oak-rein"],
   anchors: [

@@ -38,14 +38,14 @@ export const featureBody: { intro: string[]; sections: InsightSection[] } = {
       heading: "An illustrative example",
       paragraphs: [
         "Imagine a small service business receiving a request for a website and ongoing digital support. One person records the business goal, existing website, intended features and target launch period. Technology reviews the build requirements; operations confirms who will maintain the site after launch. A shared note records what each team needs before a proposal can be prepared.",
-        "This is an example, not a reported VORDECH client result. Its useful detail is the handover: the customer has one conversation to follow, while each specialist receives the information needed for their part.",
+        "This is an example, not a reported Verdechgroup client result. Its useful detail is the handover: the customer has one conversation to follow, while each specialist receives the information needed for their part.",
       ],
     },
     {
       heading: "Make the next step visible",
       paragraphs: [
         "End every review by recording the next action, its owner and the date for checking progress. Keep a brief note of decisions that change the scope. Revisit the routine when the work changes rather than allowing an old process to become an obstacle.",
-        "For a first discussion with VORDECH, bring one real workflow that feels difficult to manage. A clear example gives the relevant team a practical place to start.",
+        "For a first discussion with Verdechgroup, bring one real workflow that feels difficult to manage. A clear example gives the relevant team a practical place to start.",
       ],
     },
   ],

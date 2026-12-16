@@ -4,7 +4,7 @@ export function AdminShellFallback() {
   return (
     <div className={styles.shell}>
       <aside className={styles.sidebar}>
-        <div className={styles.brand}>VERDEC</div>
+        <div className={styles.brand}>Verdechgroup</div>
       </aside>
       <div className={styles.main}>
         <div className={styles.content}>

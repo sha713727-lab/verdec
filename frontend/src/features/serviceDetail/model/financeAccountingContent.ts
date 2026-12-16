@@ -5,7 +5,7 @@ export const financeAccountingContent: ServiceDetailContent = {
   slug: "finance-accounting",
   heroLines: ["FINANCE &", "ACCOUNTING"],
   heroSubline: "Books, reconciliations and reporting with a steady cadence.",
-  heroWordmark: "VORDECH",
+  heroWordmark: "Verdechgroup",
   heroCalloutLabel: "Discuss finance",
   heroCalloutHref: serviceContacts["finance-accounting"],
   anchors: [

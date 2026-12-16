@@ -6,11 +6,11 @@ export const termsDocument: LegalPageDocument = {
   title: "Terms & Conditions",
   metaTitle: "Terms & Conditions",
   metaDescription:
-    "Read VORDECH's website terms, service enquiry conditions and responsibilities.",
+    "Read Verdechgroup's website terms, service enquiry conditions and responsibilities.",
   h1Lead: "Terms &",
   h1Accent: "Conditions",
   intro:
-    "These terms explain how you may use our website and how enquiries for VORDECH's business services are handled.",
+    "These terms explain how you may use our website and how enquiries for Verdechgroup's business services are handled.",
   otherLegalLabel: "Privacy Policy",
   otherLegalHref: "/privacy-policy",
   sections: [
@@ -20,7 +20,7 @@ export const termsDocument: LegalPageDocument = {
       title: "About these terms",
       blocks: [
         p(
-          "This website is operated under the trading name VORDECH (\"VORDECH\", \"we\", \"us\" or \"our\"). The registered legal entity name and verified business address are pending owner verification and will be published when approved.",
+          "This website is operated under the trading name Verdechgroup (\"Verdechgroup\", \"we\", \"us\" or \"our\"). The registered legal entity name and verified business address are pending owner verification and will be published when approved.",
         ),
         p(
           "These Terms & Conditions govern your use of this website and your interactions with us through its enquiry channels. By using the website, you agree to these website terms to the extent permitted by applicable law. If you do not agree, please discontinue use. These terms do not replace any separate written agreement for services. Nothing in them restricts rights that cannot lawfully be excluded or waived.",
@@ -33,7 +33,7 @@ export const termsDocument: LegalPageDocument = {
       title: "Our services",
       blocks: [
         p(
-          "VORDECH provides business support through three divisions: Truck Dispatch, Finance & Accounting, and Technology Services. The website describes our general capabilities. Actual service availability, deliverables, responsibilities, timelines and fees are subject to assessment and a separate written agreement.",
+          "Verdechgroup provides business support through three divisions: Truck Dispatch, Finance & Accounting, and Technology Services. The website describes our general capabilities. Actual service availability, deliverables, responsibilities, timelines and fees are subject to assessment and a separate written agreement.",
         ),
         p(
           "For truck dispatch, the scope of any dispatch assistance, carrier responsibilities and authority to act will be defined in the applicable service agreement. We do not guarantee loads, freight rates, revenue or carrier performance. For finance and accounting, the exact engagement and any professional qualifications or regulated activities must be expressly confirmed before work begins. General website information is not individualized tax, legal or investment advice. For technology services, the agreed specification, third-party dependencies, deliverables and acceptance process will govern the work.",
@@ -95,7 +95,7 @@ export const termsDocument: LegalPageDocument = {
       title: "Intellectual property",
       blocks: [
         p(
-          "The VORDECH name, brand assets, website design, text and other website materials are owned by VORDECH or used with permission from their respective rights holders. You may view and use the website for legitimate informational and enquiry purposes. You may not reproduce, distribute or commercially exploit protected materials without authorization, except as permitted by law.",
+          "The Verdechgroup name, brand assets, website design, text and other website materials are owned by Verdechgroup or used with permission from their respective rights holders. You may view and use the website for legitimate informational and enquiry purposes. You may not reproduce, distribute or commercially exploit protected materials without authorization, except as permitted by law.",
         ),
         p(
           "Ownership, licensing and permitted use of project deliverables, client materials, third-party software and pre-existing intellectual property will be addressed in the relevant service agreement. Submitting an enquiry does not transfer ownership of your material to us.",
@@ -140,7 +140,7 @@ export const termsDocument: LegalPageDocument = {
       title: "Liability and legal rights",
       blocks: [
         p(
-          "To the extent permitted by applicable law, VORDECH is not responsible for losses caused by unauthorized use of the website, reliance on general website information instead of an agreed professional engagement, or events outside our reasonable control. Any service-specific warranties, allocation of risk and liability limits must be addressed in the applicable written agreement.",
+          "To the extent permitted by applicable law, Verdechgroup is not responsible for losses caused by unauthorized use of the website, reliance on general website information instead of an agreed professional engagement, or events outside our reasonable control. Any service-specific warranties, allocation of risk and liability limits must be addressed in the applicable written agreement.",
         ),
         p(
           "Nothing in these terms excludes or limits liability where doing so is prohibited by law, or overrides mandatory rights or remedies available to you. Additional jurisdiction-specific liability provisions will be published only after legal approval.",
@@ -173,7 +173,7 @@ export const termsDocument: LegalPageDocument = {
       title: "Contact us",
       blocks: [
         p(
-          "For questions about these Terms & Conditions, contact VORDECH by email at ",
+          "For questions about these Terms & Conditions, contact Verdechgroup by email at ",
           { href: "mailto:hello@vordec.com", label: "hello@vordec.com" },
           ". The registered entity name and postal address will be added when verified. You may also contact us through our Contact page.",
         ),

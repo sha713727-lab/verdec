@@ -1,7 +1,7 @@
 export const servicesPickerMeta = {
-  title: "Services · VORDECH",
+  title: "Services · Verdechgroup",
   description:
-    "Pick a VORDECH service — Dispatch, Finance & Accounting, Tech services, or Oak & Rein — and open the service detail page.",
+    "Pick a Verdechgroup service — Dispatch, Finance & Accounting, Tech services, or Oak & Rein — and open the service detail page.",
 } as const;
 
 export const servicesPickerHeading = "Pick a service." as const;

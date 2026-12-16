@@ -8,7 +8,7 @@ import { ThinkForwardCta } from "@/features/thinkForwardCta/ui/ThinkForwardCta";
 export const metadata: Metadata = {
   title: "How we work",
   description:
-    "Every VORDECH project starts with a conversation. We work in clear stages: discovery, planning, execution and review.",
+    "Every Verdechgroup project starts with a conversation. We work in clear stages: discovery, planning, execution and review.",
 };
 
 export default function HowWeWorkRoute() {

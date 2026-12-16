@@ -1,12 +1,12 @@
 export const insightsMeta = {
   title: "Insights",
   description:
-    "Practical thinking for better business decisions. Guides and perspectives from VORDECH's Finance & Accounting, Technology & Digital and Truck Dispatch teams.",
+    "Practical thinking for better business decisions. Guides and perspectives from Verdechgroup's Finance & Accounting, Technology & Digital and Truck Dispatch teams.",
 } as const;
 
 export const insightsHeroCopy = {
   eyebrow: "PERSPECTIVES / PRACTICE / PROGRESS",
-  rightLabel: "VORDECH INSIGHTS",
+  rightLabel: "Verdechgroup INSIGHTS",
   lines: ["IDEAS", "WORTH", "SHARING"],
   supporting: "Practical thinking for better business decisions.",
   ctaLabel: "EXPLORE THE NOTES →",
@@ -15,7 +15,7 @@ export const insightsHeroCopy = {
   strip: [
     "FIVE PRACTICAL READS",
     "THREE SPECIALIST DEPARTMENTS",
-    "FROM THE VORDECH TEAM",
+    "FROM THE Verdechgroup TEAM",
     "CLARITY BEFORE COMPLEXITY",
   ],
 } as const;
@@ -30,7 +30,7 @@ export const readingRail = {
   left: "02 / READING INDEX",
   right: "IDEAS ACROSS OUR DEPARTMENTS",
   headingLines: ["Five ideas", "worth exploring."],
-  note: "PRACTICAL GUIDES AND PERSPECTIVES FROM ACROSS VORDECH.",
+  note: "PRACTICAL GUIDES AND PERSPECTIVES FROM ACROSS Verdechgroup.",
 } as const;
 
 export const statementCopy = {

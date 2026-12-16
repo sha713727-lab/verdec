@@ -45,7 +45,7 @@ export const technologyBody: { intro: string[]; sections: InsightSection[] } = {
       heading: "Review the whole journey",
       paragraphs: [
         "Before calling a design complete, follow one ordinary journey with a mouse, a keyboard and a touch screen. Open the menu, move between pages, return to the index and check the content at a larger text size.",
-        "For a conversation with VORDECH's Technology & Digital team, bring the current website, approved brand assets and the tasks visitors need to complete. Those inputs provide a clearer starting point than a collection of unrelated visual effects.",
+        "For a conversation with Verdechgroup's Technology & Digital team, bring the current website, approved brand assets and the tasks visitors need to complete. Those inputs provide a clearer starting point than a collection of unrelated visual effects.",
       ],
     },
   ],

@@ -5,7 +5,7 @@ export const truckDispatchContent: ServiceDetailContent = {
   slug: "truck-dispatch",
   heroLines: ["TRUCK DISPATCH", "SERVICES"],
   heroSubline: "Loads, routes and communication in one coordinated desk.",
-  heroWordmark: "VORDECH",
+  heroWordmark: "Verdechgroup",
   heroCalloutLabel: "Discuss dispatch",
   heroCalloutHref: serviceContacts["truck-dispatch"],
   anchors: [

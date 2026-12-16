@@ -1,7 +1,7 @@
 export const contactPageMeta = {
   title: "Contact",
   description:
-    "Contact VORDECH — truck dispatch, finance & accounting, and technology services.",
+    "Contact Verdechgroup — truck dispatch, finance & accounting, and technology services.",
 } as const;
 
 export const contactPageCopy = {

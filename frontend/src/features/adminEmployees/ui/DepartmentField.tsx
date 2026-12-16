@@ -55,7 +55,7 @@ export function DepartmentField({
           value={brandId}
           onChange={(e) => onBrandIdChange(e.target.value)}
         >
-          <option value="">Select a Verdec brand…</option>
+          <option value="">Select a Verdechgroup brand…</option>
           {brands.map((brand) => (
             <option key={brand.id} value={brand.id}>
               {brand.name}
@@ -75,7 +75,7 @@ export function DepartmentField({
         </p>
       ) : (
         <p className={styles.muted}>
-          Choose the Verdec brand this employee and department belong to.
+          Choose the Verdechgroup brand this employee and department belong to.
         </p>
       )}
 

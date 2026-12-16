@@ -35,18 +35,22 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.1",
     "@types/node": "^22.13.10",
     "@types/pg": "^8.11.11",
     "embedded-postgres": "19.0.0-beta.20",
     "eslint": "^9.22.0",
+    "globals": "^17.15.0",
     "node-pg-migrate": "^7.9.1",
     "tsx": "^4.19.3",
-    "typescript": "^5.8.2"
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.76.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
       "argon2",
-      "esbuild"
+      "esbuild",
+      "@embedded-postgres/windows-x64"
     ]
   }
 }
